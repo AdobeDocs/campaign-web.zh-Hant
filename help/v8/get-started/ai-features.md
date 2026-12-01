@@ -5,7 +5,6 @@ feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-hide: true
 exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -35,7 +34,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
+source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
 workflow-type: tm+mt
 source-wordcount: '2485'
 ht-degree: 0%
@@ -67,8 +66,8 @@ Adobe同事是Adobe的客戶體驗工作對話體驗。 在Campaign Web中，您
 
 在Co-worker檔案中瞭解更多：
 
-* [開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何存取和瀏覽同事聊天，以及每個體驗都可在何處使用。
-* [同事聊天使用案例](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有行銷活動技能、其背後的工具以及範例提示。
+* [開始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何存取和瀏覽同事聊天，以及每個體驗都可在何處使用。
+* [同事聊天使用案例](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有行銷活動技能、其背後的工具以及範例提示。
 
 ## 存取同事 {#access-coworker}
 
@@ -113,7 +112,7 @@ Adobe同事是Adobe的客戶體驗工作對話體驗。 在Campaign Web中，您
 | **導覽** | 面板控制項以開始新的聊天、展開面板並關閉它 | 導覽邊欄包含&#x200B;**[!UICONTROL 新聊天]**、**[!UICONTROL 首頁]**、**[!UICONTROL 聊天]**、**[!UICONTROL 成品]**&#x200B;和&#x200B;**[!UICONTROL 自訂]**，以及您最近的交談 |
 | **行銷活動技能** | 相同技能 | 相同技能 |
 
-如需存取選項及其可用性的詳細資訊，請參閱[開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"}。
+如需存取選項及其可用性的詳細資訊，請參閱[開始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}。
 
 ## 運作方式 {#how-it-works}
 
@@ -419,6 +418,6 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 
 +++**我可以在哪裡找到Campaign技能和工具的完整清單？**
 
-檢視[同事聊天使用案例：行銷活動](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}。
+檢視[同事聊天使用案例：行銷活動](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}。
 
 +++
