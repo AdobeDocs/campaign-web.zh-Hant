@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
+source-wordcount: '583'
 ht-degree: 5%
 ---
 # 開始並監控工作流程 {#start-monitor}
@@ -23,6 +23,8 @@ ht-degree: 5%
 ## 開始工作流程 {#start}
 
 若要啟動工作流程，請導覽至&#x200B;**[!UICONTROL 工作流程]**&#x200B;功能表或相關的行銷活動，然後按一下畫布右上角的&#x200B;**[!UICONTROL 開始]**&#x200B;按鈕。
+
+如果啟用的活動需要來自已停用活動的資料，則無法啟動工作流程。 [了解更多](orchestrate-activities.md#manage)
 
 工作流程執行後，畫布中的每個活動都會依序執行，直到工作流程結束為止。
 
