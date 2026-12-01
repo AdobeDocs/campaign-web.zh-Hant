@@ -6,10 +6,10 @@ title: Adobe Campaign Web 文件
 description: Campaign Web 文件
 breadcrumb-title: Campaign Web 使用者介面
 nudge: true
-source-git-commit: b1159f7f6d255f739c8344037f1ff1ffa6dc50fa
+source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
 workflow-type: tm+mt
-source-wordcount: '1082'
-ht-degree: 98%
+source-wordcount: '1085'
+ht-degree: 97%
 ---
 
 # Adobe Campaign Web 文件 {#v8}
@@ -34,6 +34,7 @@ ht-degree: 98%
   + [選取屬性並將其加入最愛](get-started/attributes.md)
   + [權限](get-started/permissions.md)
   + [Campaign Web 與用戶端控制台](get-started/capability-matrix.md)
+  + {hide-from-toc}[使用AI](get-started/ai-features.md)
   + [從 Campaign Standard 至 v8](rn/acs-migration.md)
   + {hide-from-toc}[採用 AI 技術的內容說明](get-started/using-ai.md)
   + [常見問答集](get-started/faq.md)
