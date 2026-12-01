@@ -67,8 +67,8 @@ Adobe同事是Adobe的客戶體驗工作對話體驗。 在Campaign Web中，您
 
 在Co-worker檔案中瞭解更多：
 
-* [開始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何存取和瀏覽同事聊天，以及每個體驗都可在何處使用。
-* [同事聊天使用案例](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有行銷活動技能、其背後的工具以及範例提示。
+* [開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何存取和瀏覽同事聊天，以及每個體驗都可在何處使用。
+* [同事聊天使用案例](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有行銷活動技能、其背後的工具以及範例提示。
 
 ## 存取同事 {#access-coworker}
 
@@ -113,7 +113,7 @@ Adobe同事是Adobe的客戶體驗工作對話體驗。 在Campaign Web中，您
 | **導覽** | 面板控制項以開始新的聊天、展開面板並關閉它 | 導覽邊欄包含&#x200B;**[!UICONTROL 新聊天]**、**[!UICONTROL 首頁]**、**[!UICONTROL 聊天]**、**[!UICONTROL 成品]**&#x200B;和&#x200B;**[!UICONTROL 自訂]**，以及您最近的交談 |
 | **行銷活動技能** | 相同技能 | 相同技能 |
 
-如需存取選項及其可用性的詳細資訊，請參閱[開始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}。
+如需存取選項及其可用性的詳細資訊，請參閱[開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"}。
 
 ## 運作方式 {#how-it-works}
 
@@ -419,6 +419,6 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 
 +++**我可以在哪裡找到Campaign技能和工具的完整清單？**
 
-檢視[同事聊天使用案例：行銷活動](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}。
+檢視[同事聊天使用案例：行銷活動](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}。
 
 +++
