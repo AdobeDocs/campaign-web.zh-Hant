@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 19%
+ht-degree: 21%
 ---
 # 開始使用傳遞報告 {#reports}
 
@@ -57,7 +57,7 @@ Adobe Campaign 提供多種報告類型，每個傳遞均可存取。 這些報�
 
    ![報告選取功能表在左側面板](assets/manage_delivery_report_3.png){zoomable="yes"}
 
-1. 如果您的傳遞是週期性的，請按一下&#x200B;**[!UICONTROL 選取傳遞]**&#x200B;來選取要報告的特定傳遞。
+1. 如果您的傳遞是週期性的，請按一下&#x200B;**[!UICONTROL Select傳遞]**，以選取要報告的特定傳遞。
 
    您也可以選取&#x200B;**[!UICONTROL 聯絡日期]**，將時段套用至報告。
 
@@ -71,7 +71,7 @@ Adobe Campaign 提供多種報告類型，每個傳遞均可存取。 這些報�
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="LINE交貨概要"
+>title="LINE 傳遞概觀"
 >abstract="檢視要傳遞的訊息、傳遞的訊息，以及您的LINE傳遞的傳遞錯誤。"
 
 >[!CONTEXTUALHELP]
@@ -91,5 +91,5 @@ Adobe Campaign 提供多種報告類型，每個傳遞均可存取。 這些報�
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
->title="LINE傳遞輸送量"
+>title="LINE 傳遞輸送量"
 >abstract="**傳遞輸送量**&#x200B;報告會顯示指定時間範圍內之LINE訊息的傳遞速度。"
