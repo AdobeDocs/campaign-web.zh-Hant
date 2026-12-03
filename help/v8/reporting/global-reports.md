@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 21%
+ht-degree: 42%
 ---
 # 開始使用全域報告 {#global-report-gs}
 
@@ -68,25 +68,25 @@ ht-degree: 21%
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
->title="LINE交貨概要"
->abstract="檢視LINE要傳遞的訊息、傳遞的訊息及傳遞錯誤。"
+>title="LINE 傳遞概觀"
+>abstract="檢視 LINE 要傳遞的訊息、已傳遞的訊息及傳遞錯誤。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
->title="LINE目標對象"
->abstract="檢視LINE傳遞所定位的對象以及產生的傳遞結果。"
+>title="LINE 目標客群"
+>abstract="檢視 LINE 傳遞所定位的客群以及產生的傳遞結果。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
->title="LINE傳遞統計資料"
->abstract="檢視LINE訊息的主要傳遞結果，包括要傳遞的訊息、傳遞的訊息及傳遞錯誤。"
+>title="LINE 傳遞統計資料"
+>abstract="檢視 LINE 訊息的主要傳遞結果，包括要傳遞的訊息、已傳遞的訊息及傳遞錯誤。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_exclusions"
->title="LINE排除的原因"
->abstract="檢視目標設定檔從LINE傳遞排除的原因，例如適用性、驗證或設定規則。"
+>title="LINE 排除的原因"
+>abstract="檢視目標輪廓從 LINE 傳遞排除的原因，例如適用性、驗證或設定規則。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
->title="LINE傳遞輸送量"
->abstract="檢視LINE訊息在一段時間內的傳送率。"
+>title="LINE 傳遞輸送量"
+>abstract="檢視 LINE 訊息在一段時間內的傳送率。"

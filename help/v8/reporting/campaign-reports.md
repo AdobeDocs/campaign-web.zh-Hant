@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 9%
+ht-degree: 23%
 ---
 # 開始使用行銷活動報告 {#campaign-reports}
 
@@ -49,7 +49,7 @@ ht-degree: 9%
 
    ![熒幕擷圖顯示左側功能表，其中包含管道資料的報告選項和標籤](assets/manage_campaign_report_4.png){zoomable="yes"}
 
-1. 從您的儀表板，按一下&#x200B;**[!UICONTROL 選取傳遞]**，以您的行銷活動中包含的特定傳遞為目標。
+1. 在儀表板中，按一下&#x200B;**[!UICONTROL Select傳遞]**，以定位行銷活動中包含的特定傳遞。
 
 1. 在&#x200B;**[!UICONTROL 傳遞輸送量]**&#x200B;功能表中，選擇&#x200B;**開始**&#x200B;和&#x200B;**[!UICONTROL 結束時間]**&#x200B;以專注於特定資料。
 
@@ -68,19 +68,19 @@ ht-degree: 9%
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_deliveries_overview"
 >title="傳遞概觀"
->abstract="檢視LINE要傳遞的訊息、傳遞的訊息及傳遞錯誤。"
+>abstract="檢視 LINE 要傳遞的訊息、已傳遞的訊息及傳遞錯誤。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
 >title="初始目標對象統計資料"
->abstract="在執行LINE傳遞之前，檢閱初始目標母體以及排除的設定檔。"
+>abstract="在執行 LINE 傳遞之前，檢閱初始目標群體以及排除的輪廓。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_exec_stats"
 >title="執行統計資料"
->abstract="檢閱LINE訊息的處理和傳遞結果，包括傳遞的訊息和錯誤。"
+>abstract="檢閱 LINE 訊息的處理和傳遞結果，包括已傳遞的訊息和錯誤。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="產生的點按資料流"
->abstract="檢視由LINE傳遞的收件者產生的追蹤連結活動。"
+>abstract="檢視由 LINE 傳遞的收件者產生的追蹤連結活動。"
