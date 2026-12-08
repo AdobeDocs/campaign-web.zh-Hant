@@ -59,13 +59,13 @@ _2026年9月22日_
 
 ### 功能改進 {#26-9-improvements}
 
-* **側邊導覽存取**：管理員現在可以在側邊導覽中隱藏特定的功能表專案。 [閱讀更多](../administration/schemas-browse-access.md#screen-def)
-* **其他核准型別**：除了內容和目標核准之外，您現在可以要求行銷活動傳遞的預算與傳遞開始核准。 [閱讀更多](../campaigns/campaign-approvals.md#configure-approvals)
-* **以訪客為基礎的SMS目標定位**：訪客目標對應現在可用於SMS傳遞。 [閱讀更多](../sms/create-sms.md)
-* **工作流程取消按鈕**：新的&#x200B;**取消**&#x200B;按鈕可讓您還原工作流程中未儲存的變更。 [閱讀更多](../workflows/orchestrate-activities.md#save-cancel)
-* **重複資料刪除具有多個值**： **在值清單之後**&#x200B;選項現在支援多個屬性。 [閱讀更多](../workflows/activities/deduplication.md#deduplication-configuration)
-* **行動目標對應**：您現在可以為行動應用程式目標建立目標對應。 [閱讀更多](../administration/target-mappings.md#create-mapping)
-* **外部資料庫擴充**：您現在可以擴充&#x200B;**擴充**&#x200B;或&#x200B;**建立對象**&#x200B;活動中外部資料庫的資料。 [閱讀更多](../workflows/activities/enrichment.md#external-data)
-* **檔案對象調解**：您現在可以設定在從檔案定位對象時，是否將收件者匯入資料庫。 [閱讀更多](../audience/file-audience.md#upload)
-* **集合上的直接聯結**：直接從集合選取屬性時，您現在可以選擇如何建立條件：使用建議的預設選項、彙總函式或進階直接聯結。 [閱讀更多](../query/build-query.md#links)
+* **側邊導覽存取**：管理員現在可以在側邊導覽中隱藏特定的功能表專案。 [深入了解](../administration/schemas-browse-access.md#screen-def)
+* **其他核准型別**：除了內容和目標核准之外，您現在可以要求行銷活動傳遞的預算與傳遞開始核准。 [深入了解](../campaigns/campaign-approvals.md#configure-approvals)
+* **以訪客為基礎的SMS目標定位**：訪客目標對應現在可用於SMS傳遞。 [深入了解](../sms/create-sms.md)
+* **工作流程取消按鈕**：新的&#x200B;**取消**&#x200B;按鈕可讓您還原工作流程中未儲存的變更。 [深入了解](../workflows/orchestrate-activities.md#save-cancel)
+* **重複資料刪除具有多個值**： **在值清單之後**&#x200B;選項現在支援多個屬性。 [深入了解](../workflows/activities/deduplication.md#deduplication-configuration)
+* **行動目標對應**：您現在可以為行動應用程式目標建立目標對應。 [深入了解](../administration/target-mappings.md#create-mapping)
+* **外部資料庫擴充**：您現在可以擴充&#x200B;**擴充**&#x200B;或&#x200B;**建立對象**&#x200B;活動中外部資料庫的資料。 [深入了解](../workflows/activities/enrichment.md#external-data)
+* **檔案對象調解**：您現在可以設定在從檔案定位對象時，是否將收件者匯入資料庫。 [深入了解](../audience/file-audience.md#upload)
+* **集合上的直接聯結**：直接從集合選取屬性時，您現在可以選擇如何建立條件：使用建議的預設選項、彙總函式或進階直接聯結。 [深入了解](../query/build-query.md#links)
 

@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2702'
+source-wordcount: '2734'
 ht-degree: 27%
 ---
 # 擴充 {#enrichment}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn3"
+>title="外部資料庫擴充"
+>abstract="您現在可以在擴充或建立對象活動中，擴充外部資料庫的資料。"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hant" text="請參閱發行說明"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
@@ -144,7 +150,7 @@ ht-degree: 27%
 
 1. 定義調解准則，將來自主要集的資料與連結的結構描述相符。 可用的聯結型別有兩種：
 
-   * **簡單聯結**：選取特定屬性，以比對兩個結構描述中的資料。 按一下&#x200B;**新增聯結**，然後選取要用來作為調解條件的&#x200B;**Source**&#x200B;和&#x200B;**目的地**&#x200B;屬性。
+   * **簡單聯結**： Select會比對兩個結構描述中的資料的特定屬性。 按一下&#x200B;**新增聯結**，然後選取要用來作為調解條件的&#x200B;**Source**&#x200B;和&#x200B;**目的地**&#x200B;屬性。
    * **進階聯結**：使用進階條件建立聯結。 按一下&#x200B;**新增聯結**，然後按一下&#x200B;**建立條件**&#x200B;按鈕以開啟查詢模型工具。
 
 [範例](#link-example)區段提供使用連結的工作流程範例。
@@ -160,8 +166,8 @@ ht-degree: 27%
 若要新增外部資料庫欄位，請執行下列步驟：
 
 1. 在活動窗格的&#x200B;**[!UICONTROL 擴充資料]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL 新增外部資料庫欄位]**。
-1. 選取要使用的FDA外部帳戶，然後瀏覽或輸入要使用的表格名稱。
-1. 選取您需要的資料行，然後按一下[新增]。**&#x200B;**
+1. Select要使用的FDA外部帳戶，然後瀏覽或輸入您要使用之表格的名稱。
+1. Select您需要的欄，然後按一下&#x200B;**新增**。
 
    ![顯示外部資料庫按鈕的熒幕擷圖](../assets/workflow-enrichment8.png)
 
@@ -297,7 +303,7 @@ ht-degree: 27%
 
 1. 按一下「**屬性**」欄位內部。
 1. 按一下「**顯示進階屬性**」。
-1. 從&#x200B;**購買**&#x200B;資料表中選取&#x200B;**價格**&#x200B;欄位。
+1. 從&#x200B;**購買**&#x200B;資料表Select **價格**&#x200B;欄位。
 
 <!-- ![](../assets/workflow-enrichment3.png) -->
 

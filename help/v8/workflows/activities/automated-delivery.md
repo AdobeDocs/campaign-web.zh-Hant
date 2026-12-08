@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 19%
+source-wordcount: '593'
+ht-degree: 12%
 ---
 # 自動化傳遞 {#automated-delivery}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn4"
->title="自動化傳遞活動"
->abstract="工作流程浮動面板現已提供「自動化」傳遞工作流程活動。 您可以使用此功能，直接在工作流程中建立或執行傳遞動作 (準備、傳送校訂、準備並開始等) 。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hant" text="請參閱發行說明"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_automated-delivery"
@@ -37,7 +31,7 @@ ht-degree: 19%
 若要設定此活動，請遵循下列步驟：
 
 1. 定義傳遞設定，[瞭解詳情](#delivery-settings)
-1. 選取要執行的動作，[瞭解詳情](#action-to-execute)
+1. Select要執行的動作，[瞭解詳情](#action-to-execute)
 1. 設定轉換，[瞭解詳情](#transition-to-execute)
 1. 定義修改指令碼，[瞭解詳情](#script)
 
@@ -47,11 +41,11 @@ ht-degree: 19%
 
 ![顯示自動傳遞的熒幕擷圖](../assets/automated-delivery.png){zoomable="yes"}
 
-* 當您要針對現有傳遞（例如獨立傳遞或從行銷活動建立的傳遞）採取行動時，請選取&#x200B;**明確傳遞**。 使用&#x200B;**選取傳遞**&#x200B;按鈕選取傳遞。 每次工作流程執行並到達此活動時，都會對&#x200B;**相同**&#x200B;傳遞採取行動。 每次執行不會建立新的傳遞。 活動會重複使用相同的傳送。 當您想要重複準備或傳送單一傳遞時（例如依排程或在核准步驟後），此功能會很有用。
+* 當您想要對現有傳遞採取行動（例如獨立傳遞或從行銷活動建立的傳遞）時，使用Select **明確傳遞**。 使用&#x200B;**Select傳遞**&#x200B;按鈕挑選傳遞。 每次工作流程執行並到達此活動時，都會對&#x200B;**相同**&#x200B;傳遞採取行動。 每次執行不會建立新的傳遞。 活動會重複使用相同的傳送。 當您想要重複準備或傳送單一傳遞時（例如依排程或在核准步驟後），此功能會很有用。
 
 <!-- by default, the list shows unfinished deliveries in the Deliveries folder. You can browse other folders to select a delivery from another campaign. You choose the action to perform (prepare, prepare and start, send a proof, and so on).-->
 
-* 當您想要在每次活動執行時建立&#x200B;**新的**&#x200B;傳遞時，請選取&#x200B;**新增（從範本**&#x200B;建立）。 使用&#x200B;**選取範本**&#x200B;按鈕選取傳遞範本。 每次執行都會根據該範本產生新的傳遞。 當每個工作流程執行都應產生其自己的不同傳送時（例如每次執行一個電子郵件），請使用此選項。
+* Select **新的，當您想要在每次活動執行時建立**&#x200B;新的&#x200B;**傳遞時，從範本**&#x200B;建立。 使用&#x200B;**Select範本**&#x200B;按鈕挑選傳遞範本。 每次執行都會根據該範本產生新的傳遞。 當每個工作流程執行都應產生其自己的不同傳送時（例如每次執行一個電子郵件），請使用此選項。
 
 <!-- Unlike the Continuous delivery activity, there is no “append” to a previous execution—each run produces a separate delivery. -->
 
@@ -59,7 +53,7 @@ ht-degree: 19%
 >
 >轉換&#x200B;**中指定的**&#x200B;和&#x200B;**由指令碼計算**&#x200B;選項（用於進階使用案例）只能在使用者端主控台中設定。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/workflows/wf-activities/action-activities/delivery){target="_blank"}。
 
-## 選取要執行的動作 {#action-to-execute}
+## Select要執行的動作 {#action-to-execute}
 
 在此區段中，選擇活動對傳送的作用。 可以使用以下選項：
 
