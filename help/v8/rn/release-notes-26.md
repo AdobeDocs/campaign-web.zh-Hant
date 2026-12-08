@@ -42,11 +42,11 @@ _2026 年 8 月 18 日_
 
 ### 功能改進 {#26-8-improvements}
 
-* **開啟追蹤**：您現在可以直接從 Campaign Web 使用者介面啟用或停用開啟追蹤。 這有助於您遵循資料保護法規。 [閱讀更多](../advanced-settings/delivery-settings.md#tracking-tab)
-* **方案清單檢視**：方案現在會以專屬檢視列出，與行銷活動、即時傳遞和工作流程類似。 您可以從此檢視中瀏覽現有計畫並建立新方案。 [閱讀更多](../administration/plans-programs.md#create-program)
-* **自訂結構描述設定**：在&#x200B;**動作資料**&#x200B;區段中，您現在可以禁止對自訂結構描述記錄執行&#x200B;**複製**&#x200B;動作。 [閱讀更多](../administration/schemas-action-data.md#action-data)
-* **自訂篩選器**：在結構描述編輯器中，您現在可以使用新的&#x200B;**連結設定**&#x200B;對話方塊，限制連結類型自訂篩選器選擇器中可用的值。 [閱讀更多](../administration/schemas-custom-filters.md#settings)
-* **結構描述驗證**：您現在可以直接從結構描述編輯器，使用新的&#x200B;**檢查**&#x200B;按鈕來驗證結構描述的結構。 [閱讀更多](../administration/schemas-create-publish.md#create-new)
+* **開啟追蹤**：您現在可以直接從 Campaign Web 使用者介面啟用或停用開啟追蹤。 這有助於您遵循資料保護法規。 [深入了解](../advanced-settings/delivery-settings.md#tracking-tab)
+* **方案清單檢視**：方案現在會以專屬檢視列出，與行銷活動、即時傳遞和工作流程類似。 您可以從此檢視中瀏覽現有計畫並建立新方案。 [深入了解](../administration/plans-programs.md#create-program)
+* **自訂結構描述設定**：在&#x200B;**動作資料**&#x200B;區段中，您現在可以禁止對自訂結構描述記錄執行&#x200B;**複製**&#x200B;動作。 [深入了解](../administration/schemas-action-data.md#action-data)
+* **自訂篩選器**：在結構描述編輯器中，您現在可以使用新的&#x200B;**連結設定**&#x200B;對話方塊，限制連結類型自訂篩選器選擇器中可用的值。 [深入了解](../administration/schemas-custom-filters.md#settings)
+* **結構描述驗證**：您現在可以直接從結構描述編輯器，使用新的&#x200B;**檢查**&#x200B;按鈕來驗證結構描述的結構。 [深入了解](../administration/schemas-create-publish.md#create-new)
 * **資料夾安全性**：資料夾上可用的動作現在會一致地受操作員的權限控制，符合使用者端主控台的行為。 [了解更多資訊](../get-started/work-with-folders.md#about-folders)。
   <!--* **Workflow and delivery templates (only msf???)**: When creating a new workflow or delivery, you must now explicitly select a template. A default template is no longer applied automatically.-->
 
@@ -139,16 +139,16 @@ _2026 年 7 月 28 日_
 ### 功能改進 {#26-7-improvements}
 
 * 已針對&#x200B;**自訂結構描述設定**&#x200B;進行下列改善：
-  * 新的&#x200B;**動作資料**&#x200B;區段可讓您限制自訂結構描述記錄上可用的動作，無論個別資料夾上設定的安全規則為何。 [閱讀更多](../administration/schemas-action-data.md)
-  * 已在&#x200B;**庫存清單設定**&#x200B;區段中新增&#x200B;**自訂篩選器**。 這些篩選器可讓您選擇哪些屬性在清單檢視的篩選器窗格中顯示為快速存取欄位。 [閱讀更多](../administration/schemas-custom-filters.md)
+  * 新的&#x200B;**動作資料**&#x200B;區段可讓您限制自訂結構描述記錄上可用的動作，無論個別資料夾上設定的安全規則為何。 [深入了解](../administration/schemas-action-data.md)
+  * 已在&#x200B;**庫存清單設定**&#x200B;區段中新增&#x200B;**自訂篩選器**。 這些篩選器可讓您選擇哪些屬性在清單檢視的篩選器窗格中顯示為快速存取欄位。 [深入了解](../administration/schemas-custom-filters.md)
 
 * 已針對&#x200B;**工作流程**&#x200B;進行下列改善：
-  * 刪除工作流程活動現在更具彈性：當活動具有後續活動時，您可以選擇全部刪除、僅刪除所選活動，或在保留其後續活動於新分支中的情況下刪除該活動。 [閱讀更多](../workflows/orchestrate-activities.md#delete-activity)
-  * 您現在可以中斷兩個工作流程活動之間的轉換，而無需刪除其中任何一個。 這可讓您重新組織工作流程圖表，例如暫時將一組您想保留的活動擱置一旁，而無需刪除和重新建立它們。 [閱讀更多](../workflows/orchestrate-activities.md#disconnect-transition)
-  * 工作流程畫布現在會顯示水平和垂直捲軸，讓您可以直接拖曳到要檢視的區域，以便瀏覽大型工作流程。 [閱讀更多](../workflows/orchestrate-activities.md)
+  * 刪除工作流程活動現在更具彈性：當活動具有後續活動時，您可以選擇全部刪除、僅刪除所選活動，或在保留其後續活動於新分支中的情況下刪除該活動。 [深入了解](../workflows/orchestrate-activities.md#delete-activity)
+  * 您現在可以中斷兩個工作流程活動之間的轉換，而無需刪除其中任何一個。 這可讓您重新組織工作流程圖表，例如暫時將一組您想保留的活動擱置一旁，而無需刪除和重新建立它們。 [深入了解](../workflows/orchestrate-activities.md#disconnect-transition)
+  * 工作流程畫布現在會顯示水平和垂直捲軸，讓您可以直接拖曳到要檢視的區域，以便瀏覽大型工作流程。 [深入了解](../workflows/orchestrate-activities.md)
   * 儲存或啟動／重新啟動工作流程時，若自您開啟後有其他使用者曾在 Web UI 或用戶端主控台中修改該工作流程，現在會顯示警告。 您可以選擇以您的變更覆寫其他變更、重新載入工作流程以取得最新版本，或取消操作。
 
-* **寄件者電子郵件地址**：您現在可以使用 **NmsDelivery_senderAddressMask** 選項，將即時傳遞的&#x200B;**寄件者電子郵件**&#x200B;欄位限制為預先定義的地址清單。 [閱讀更多](../administration/options.md#restrict-sender-address)
+* **寄件者電子郵件地址**：您現在可以使用 **NmsDelivery_senderAddressMask** 選項，將即時傳遞的&#x200B;**寄件者電子郵件**&#x200B;欄位限制為預先定義的地址清單。 [深入了解](../administration/options.md#restrict-sender-address)
 * **登入錯誤訊息**&#x200B;已獲得改善：當登入嘗試失敗時，Web UI 現在會針對多種情境顯示更具體的錯誤訊息 (例如，當使用者未獲指派安全區域或其 IP 位址受到限制時)。
 
 ## 2026 年 6 月版 {#26-6-release}
