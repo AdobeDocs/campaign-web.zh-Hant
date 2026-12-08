@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Adobe Campaign Web 使用者介面文件 {#campaign-documentation}
 
@@ -66,13 +66,13 @@ ht-degree: 100%
 >[!BEGINTABS]
 
 
->[!TAB 2026 年 3 月發行]
+>[!TAB 2026年9月發行版本]
 
-3 月版本已上線。 新功能和強化現已在 Campaign Web 使用者介面中提供。 重點包括：
+9月版本已上線。 新功能和強化現已在 Campaign Web 使用者介面中提供。 重點包括：
 
-* **結構描述編寫 (正式推出)**，直接在 Campaign Web 使用者介面中建立和管理結構描述。
-* **電子郵件設計工具的主題 (有限開放)**，套用可重複使用的主題樣式和變數，使電子郵件內容與您的品牌保持一致。
-* **工作流程強化**，**自動傳送**&#x200B;和&#x200B;**開始**&#x200B;活動現已可用，且&#x200B;**連接**&#x200B;現在支援 OR 選項。 您現在也可以將多個分支新增至工作流程。
+* **LINE頻道** — 使用文字、影像或視訊內容，在獨立傳遞或工作流程中，連同您的其他頻道，建立並傳送LINE訊息。
+* **其他核准型別** — 您現在除了內容和目標核准之外，還可以要求行銷活動傳遞的預算與傳遞開始核准。
+* **外部資料庫擴充** — 您現在可以擴充&#x200B;**擴充**&#x200B;或&#x200B;**建立對象**&#x200B;活動中外部資料庫的資料。
 
 如需完整概觀，請參閱發行說明。
 

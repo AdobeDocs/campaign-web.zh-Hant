@@ -30,18 +30,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2077'
-ht-degree: 4%
+source-wordcount: '2032'
+ht-degree: 2%
 ---
 # 對您的電子郵件內容套用主題 {#apply-email-themes}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn2"
->title="電子郵件設計工具中的主題 (限制性開放)"
->abstract="套用可重複使用的主題樣式和變數，使電子郵件內容與您的品牌保持一致。 此功能僅適用於一組組織 (限制性開放)"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hant" text="請參閱發行說明"
 
 >[!CONTEXTUALHELP]
 >id="acw_email_apply_theme"
@@ -92,11 +86,11 @@ ht-degree: 4%
 
 1. 若要開始，請建立新的[內容範本](../content/create-email-templates.md)。
 
-1. 選取&#x200B;**[!UICONTROL 建立或編輯主題]**&#x200B;選項。
+1. Select **[!UICONTROL 建立或編輯主題]**&#x200B;選項。
 
    ![內容範本編輯器顯示建立或編輯佈景主題選項](assets/theme-create.png)
 
-1. 選取Adobe主題。 在此範例中，選取&#x200B;**[!UICONTROL 預設主題]**&#x200B;並按一下&#x200B;**[!UICONTROL 建立]**。
+1. Select和Adobe主題。 在此範例中，選取&#x200B;**[!UICONTROL 預設主題]**&#x200B;並按一下&#x200B;**[!UICONTROL 建立]**。
 
    已選取預設主題的![主題選擇器和[建立]按鈕](assets/theme-select.png)
 
@@ -114,7 +108,7 @@ ht-degree: 4%
 
 1. 從&#x200B;**[!UICONTROL 色彩]**&#x200B;索引標籤：
 
-   * 使用&#x200B;**[!UICONTROL 編輯]**&#x200B;按鈕，為您的品牌設定預設顏色的&#x200B;**[!UICONTROL 調色盤]**。 選取&#x200B;**[!UICONTROL 預設集]**&#x200B;以快速建立色彩配置，或個別調整佈景主題的每種顏色。 您也可以使用兩者的組合。
+   * 使用&#x200B;**[!UICONTROL 編輯]**&#x200B;按鈕，為您的品牌設定預設顏色的&#x200B;**[!UICONTROL 調色盤]**。 Select **[!UICONTROL 預設集]**&#x200B;可快速建立色彩配置，或個別調整佈景主題的每種顏色。 您也可以使用兩者的組合。
 
      ![使用預設集和自訂顏色編輯佈景主題調色盤的動畫](assets/theme-colors.gif)
 
@@ -142,7 +136,7 @@ ht-degree: 4%
 
    ![主題編輯器右邊欄中的按鈕樣式控制項](assets/theme-buttons.png)
 
-1. 按一下[儲存]儲存此佈景主題以供日後使用。 **&#x200B;**&#x200B;它現在顯示在&#x200B;**[!UICONTROL 我的主題]**&#x200B;標籤中。
+1. 按一下[儲存]儲存此佈景主題以供日後使用。 ****&#x200B;它現在顯示在&#x200B;**[!UICONTROL 我的主題]**&#x200B;標籤中。
 
 <!--A little strange upon hitting Save, because once the theme is created, you need to hit Close to go back to Design your template screen, then click Cancel if you don't want to proceed with template creation.-->
 
@@ -154,7 +148,7 @@ ht-degree: 4%
 
 1. 您可以選取下列其中一個動作：
 
-   * 選取內建的[電子郵件範本](../content/use-email-templates.md)，以開啟電子郵件Designer。 系統會自動套用每個範本專屬的預設主題。
+   * Select是內建的[電子郵件範本](../content/use-email-templates.md)，可開啟Email Designer。 系統會自動套用每個範本專屬的預設主題。
 
    * 從頭開始設計[新內容](create-email-content.md)，並選取&#x200B;**[!UICONTROL 使用主題]**&#x200B;以預先定義的樣式主題開始。
 
@@ -226,7 +220,7 @@ ht-degree: 4%
 
 1. 在[!DNL Adobe Campaign]中建立視覺化片段，然後按一下&#x200B;**[!UICONTROL 建立]**&#x200B;來設計片段的內容。 [了解做法](../content/create-fragment.md#create-from-scratch)
 
-1. 選取&#x200B;**[!UICONTROL 使用佈景主題]**&#x200B;以預先定義的樣式佈景主題開始。
+1. Select **[!UICONTROL 使用主題]**&#x200B;以預先定義的樣式主題開始。
 
    ![片段電子郵件Designer開始選項，已選取使用主題](assets/fragment-use-themes.png){width="100%"}
 
@@ -240,13 +234,13 @@ ht-degree: 4%
 
    ![電子郵件Designer中的片段內容，主題邊欄顯示預設主題](assets/fragment-default-theme.png){width="100%" align="center" zoomable="yes"}
 
-1. 您可以選取其他主題來預覽片段內容。 若要這麼做，請選取預設主題旁的箭頭，然後按一下&#x200B;**[!UICONTROL 選取主題]**。
+1. 您可以選取其他主題來預覽片段內容。 若要這麼做，請選取預設主題旁的箭頭，然後按一下&#x200B;**[!UICONTROL Select主題]**。
 
-   ![具有箭頭的佈景主題標題和選取片段預覽佈景主題控制項](assets/fragment-select-themes.png){width="40%"}
+   ![帶有箭頭的佈景主題標題和片段預覽的Select佈景主題控制項](assets/fragment-select-themes.png){width="40%"}
 
 1. 您可以在&#x200B;**[!UICONTROL Adobe主題]**&#x200B;和&#x200B;**[!UICONTROL 我的主題]**&#x200B;標籤之間導覽，並為您的片段選取最多5個相容的主題（從這兩個標籤）。
 
-   ![使用Adobe主題和「我的主題」標籤選取相容的主題對話方塊](assets/fragment-select-compatible-themes.png){width=70%}
+   ![與Select相容的主題對話方塊包含Adobe主題和「我的主題」標籤](assets/fragment-select-compatible-themes.png){width=70%}
 
    >[!CAUTION]
    >
@@ -254,11 +248,11 @@ ht-degree: 4%
 
 1. 按一下 **[!UICONTROL 關閉]**。
 
-1. 再次選取&#x200B;**[!UICONTROL 預設佈景主題]**&#x200B;旁的箭頭。 您現在可以在您剛選取的不同主題之間切換，以預覽每個樣式演算。
+1. 再次Select **[!UICONTROL 預設佈景主題]**&#x200B;旁的箭頭。 您現在可以在您剛選取的不同主題之間切換，以預覽每個樣式演算。
 
    已選取多個主題的![片段畫布在主題面板中預覽](assets/fragment-selected-themes.png){width=90%}
 
-1. 再按一下&#x200B;**[!UICONTROL 選取主題]**&#x200B;以新增更多主題或變更您的選擇。
+1. 再按一下&#x200B;**[!UICONTROL Select主題]**&#x200B;以新增更多主題或變更您的選擇。
 
 ## 讓範本與主題相容 {#theme-convertor}
 
@@ -270,7 +264,7 @@ ht-degree: 4%
 
 1. 開啟電子郵件[內容範本](../content/create-email-templates.md)，並使用電子郵件Designer編輯其內容。
 
-1. 選取右側邊欄上的&#x200B;**[!UICONTROL 主題]**&#x200B;圖示，然後按一下&#x200B;**[!UICONTROL 從內容產生主題]**&#x200B;按鈕。
+1. Select右側邊欄上的&#x200B;**[!UICONTROL 主題]**&#x200B;圖示，然後按一下&#x200B;**[!UICONTROL 從內容產生主題]**&#x200B;按鈕。
 
    ![佈景主題面板，其中「從內容產生佈景主題」按鈕反白顯示](assets/generate-theme.png){width=100%}
 
@@ -284,4 +278,4 @@ ht-degree: 4%
 
    ![在編輯器中產生主題，顯示調色盤和變體控制項](assets/generate-theme-colors.png){width=90%}
 
-1. 按一下[儲存]&#x200B;**&#x200B;**&#x200B;儲存此新主題以供重複使用。 您現在可以將此主題套用至您的內容，例如任何其他主題。 [了解做法](#apply-themes-email)
+1. 按一下[儲存]****&#x200B;儲存此新主題以供重複使用。 您現在可以將此主題套用至您的內容，例如任何其他主題。 [了解做法](#apply-themes-email)

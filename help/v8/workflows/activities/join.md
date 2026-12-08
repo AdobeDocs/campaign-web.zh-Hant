@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '489'
-ht-degree: 38%
+source-wordcount: '427'
+ht-degree: 29%
 ---
 # 連接 {#join}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn5"
->title="多個工作流程分支和「加入」活動"
->abstract="現已支援多個分支。 您可以在工具列按一下「新增分支」，無需使用「分岔」。 AND-join 活動同樣已改善。 它現在是通用的「加入」活動，可讓您在「AND」和「OR」加入選項之間選擇。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hant" text="請參閱發行說明"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_and-join"
@@ -33,7 +27,7 @@ ht-degree: 38%
 >title="連接活動"
 >abstract="**連接&#x200B;**&#x200B;活動可讓您合併多個傳入轉變。 選擇在所有傳入轉變完成(AND)時還是任何傳入轉變完成(OR)時繼續。"
 
-**加入**&#x200B;活動是&#x200B;**流量控制**&#x200B;活動。 它會同步工作流程的多個執行分支。
+**加入**&#x200B;活動是&#x200B;**流量控制**活動。 它會同步工作流程的多個執行分支。
 您可以選擇如何評估入站轉變：
 
 * **AND**：僅在啟動所有選取的入站轉變後繼續。
