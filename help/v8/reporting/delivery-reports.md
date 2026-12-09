@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 21%
+ht-degree: 44%
 ---
 # 開始使用傳遞報告 {#reports}
 
@@ -72,24 +72,24 @@ Adobe Campaign 提供多種報告類型，每個傳遞均可存取。 這些報�
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
 >title="LINE 傳遞概觀"
->abstract="檢視要傳遞的訊息、傳遞的訊息，以及您的LINE傳遞的傳遞錯誤。"
+>abstract="檢視 LINE 傳遞中要傳遞的訊息、已傳遞的訊息及傳遞錯誤。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_targeted_population"
->title="LINE目標母體"
->abstract="**目標母體**&#x200B;圖表和表格會顯示與您的LINE對象相關的資料：要傳送的訊息和排除專案。"
+>title="LINE 目標群體"
+>abstract="**目標群體**&#x200B;圖表和資料表顯示與您的 LINE 客群相關的資料：要傳遞的訊息和排除項目。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_overall_stats"
->title="LINE整體統計資料"
->abstract="**整體統計資料**&#x200B;報告會顯示已傳送LINE訊息的資料：成功與錯誤。"
+>title="LINE 整體統計資料"
+>abstract="**整體統計資料**&#x200B;報告顯示已傳送的 LINE 訊息的資料：成功和錯誤。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_exclusions"
->title="LINE排除"
->abstract="**排除專案**&#x200B;圖表和表格會顯示排除的設定檔無法接收LINE訊息的原因。"
+>title="LINE 排除項目"
+>abstract="**排除項目**&#x200B;圖表和表格顯示禁止已排除的輪廓接收 LINE 訊息的多種原因。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
 >title="LINE 傳遞輸送量"
->abstract="**傳遞輸送量**&#x200B;報告會顯示指定時間範圍內之LINE訊息的傳遞速度。"
+>abstract="**傳遞輸送量**&#x200B;報告顯示特定時間範圍內 LINE 訊息的傳遞速度。"

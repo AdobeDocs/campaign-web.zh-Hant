@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 23%
+ht-degree: 24%
 ---
 # 開始使用行銷活動報告 {#campaign-reports}
 
@@ -72,7 +72,7 @@ ht-degree: 23%
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
->title="初始目標對象統計資料"
+>title="初始目標客群統計資料"
 >abstract="在執行 LINE 傳遞之前，檢閱初始目標群體以及排除的輪廓。"
 
 >[!CONTEXTUALHELP]
