@@ -1,11 +1,11 @@
 ---
-title: 使用AI
-description: 在Campaign Web中使用Adobe同事，以探索、建置及監控您的具有自然語言的Adobe Campaign執行個體
+title: 您可以做什麼
+description: 探索Adobe Co-worker在Adobe Campaign中可以做什麼，使用範例提示、在每個頁面上建議的提示以及一個範例
 feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
+exl-id: 5a2eb212-5bd7-48db-9631-849e7920d7e2
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -34,117 +34,32 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '2485'
-ht-degree: 0%
+source-wordcount: '1507'
+ht-degree: 1%
 ---
-# 使用AI {#ai-features}
+# 您可以做什麼 {#what-you-can-do}
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解如何從Campaign網頁開啟Adobe Co-worker、您可以要求它在您的Adobe Campaign執行個體上做什麼、會提示從哪開始，以及哪些護欄可讓您控制。
+**在此頁面上：**&#x200B;瞭解您可以要求同事在Adobe Campaign中執行哪些操作、哪些提示要開始使用，以及單一交談如何從想法變成優惠電子郵件。
 
 >[!ENDSHADEBOX]
 
-Adobe同事是Adobe的客戶體驗工作對話體驗。 在Campaign Web中，您會以日常語言描述您需要的內容，而Co-worker會尋找、建置、檢查及報告真正的Campaign物件，例如工作流程、傳送、報告和您的資料模型。 它會先要求您核准，然後再變更任何專案。
-
-同事會透過Campaign MCP伺服器連線至您的Campaign執行個體，並一律使用您自己的Adobe登入和Campaign許可權。
-
-## 快速導覽 {#quick-navigation}
-
-使用這些群組連結來跳至您需要的主題：
-
-* **對話式AI和同事：** [關於同事](#about-cx-coworker)，[存取同事](#access-coworker)，[運作方式](#how-it-works)，[開始使用](#get-started)
-* **技能：** [您可以做什麼](#what-you-can-do)，[建議的提示](#suggested-prompts)，[範例：從想法到提供電子郵件](#example)
-* **控制與安全性：** [內建護欄](#guardrails)，[目前的範圍](#scope)
-* **說明：** [常見問題](#faq)
-
-## 關於同事 {#about-cx-coworker}
-
-同事是Adobe的對話式體驗，可與您的業務應用程式整合，協助您更有效率地工作，自動化客戶體驗和跨Adobe應用程式的行銷工作流程。 您不必一次執行一個手動設定步驟，而是以自然語言描述業務目標，然後由同事計畫、執行及驗證工作。
-
-在Co-worker檔案中瞭解更多：
-
-* [開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何存取和瀏覽同事聊天，以及每個體驗都可在何處使用。
-* [同事聊天使用案例](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有行銷活動技能、其背後的工具以及範例提示。
-
-## 存取同事 {#access-coworker}
-
-您可以透過兩種方式使用Co-worker with Adobe Campaign：
-
-* **在Campaign Web中：**&#x200B;直接從Campaign Web介面的右側面板中開啟同事。
-* **在同事應用程式中：**&#x200B;請開啟同事做為獨立的全頁體驗。
-
-對於這兩個選項，您都會使用您所連線的Campaign執行個體。
-
-### 從Campaign Web開啟同事 {#access-campaign-web}
-
-1. 在Campaign Web中，按一下頂端列中的&#x200B;**[!UICONTROL 詢問同事]**&#x200B;圖示。
-
-   ![](assets/coworker-ask-icon.png){width="100%"}
-
-1. 畫面的右側會開啟&#x200B;**[!UICONTROL 詢問同事]**&#x200B;面板。 Select是建議的提示之一，或在&#x200B;**[!UICONTROL 向同事詢問任何事項]**&#x200B;欄位中輸入您自己的請求。
-
-   ![](assets/coworker-side-panel.png){width="100%"}
-
-建議的提示視您所在的頁面而定。 檢視[建議的提示](#suggested-prompts)。
-
-### 開啟同事應用程式 {#access-coworker-app}
-
-1. 使用您的Adobe ID登入Adobe CX Enterprise 。
-
-1. 在&#x200B;**[!UICONTROL 快速存取]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL Co-worker]**。
-
-   ![](assets/coworker-quick-access.png){width="100%"}
-
-1. Select是建議的提示之一，或在&#x200B;**[!UICONTROL 向同事詢問任何事項]**&#x200B;欄位中輸入您自己的請求。
-
-   ![](assets/coworker-app.png){width="100%"}
-
-### 比較兩個選項 {#compare-access}
-
-| | 直接在Campaign Web中 | 在同事應用程式中 |
-|---|---|---|
-| **開啟的位置** | 在Campaign Web右側的面板中，使用&#x200B;**[!UICONTROL 詢問同事]**&#x200B;圖示 | 作為CX Enterprise **[!UICONTROL 快速存取]**&#x200B;區段的完整頁面體驗 |
-| **起點** | 您所在的促銷活動網頁 | Co-worker首頁，包含&#x200B;**[!UICONTROL Discover]**&#x200B;建議的提示 |
-| **建議的提示** | 與您所在行銷活動網頁相關 | 一般建議提示 |
-| **導覽** | 面板控制項以開始新的聊天、展開面板並關閉它 | 導覽邊欄包含&#x200B;**[!UICONTROL 新聊天]**、**[!UICONTROL 首頁]**、**[!UICONTROL 聊天]**、**[!UICONTROL 成品]**&#x200B;和&#x200B;**[!UICONTROL 自訂]**，以及您最近的交談 |
-| **行銷活動技能** | 相同技能 | 相同技能 |
-
-如需存取選項及其可用性的詳細資訊，請參閱[開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"}。
-
-## 運作方式 {#how-it-works}
-
-Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe Campaign執行個體。
-
-1. 您以日常語言提出問題或描述任務。
-1. 同事會將要求傳送至Campaign MCP伺服器，以便將其轉換為安全的Campaign動作。
-1. Campaign MCP伺服器會在您的Campaign執行個體上執行這些動作（工作流程、傳送、報告、資料模型），並將結果傳回給同事。
-
-一切都可以在您自己的執行個體上執行。 每項動作都需透過您的Adobe登入和自己的Campaign許可權來執行，因此您只能看見並執行在Campaign中已允許看見和執行的動作。
-
-## 開始使用 {#get-started}
-
-1. **連線：**&#x200B;同事顯示您可以存取的Campaign執行個體。
-1. **探索：**&#x200B;開始提出以下問題：正在執行什麼、失敗了什麼、它如何執行？
-1. **建置：**&#x200B;草稿工作流程和傳遞，並核准每個變更。
-
-## 您可以做什麼 {#what-you-can-do}
-
 在Adobe Campaign中，「同事」可提供多項功能的技能：
 
-* **探索：**&#x200B;尋找行銷活動、工作流程、傳遞和範本，並取得一個物件的完整詳細資料。
-* **建置工作流程：**&#x200B;說明工作流程，並取得驗證草稿以供檢閱。
-* **執行並監視：**&#x200B;控制工作流程，並瞭解執行失敗的原因。
-* **傳遞與內容：**&#x200B;建立和更新電子郵件、簡訊、iOS推播和Android推播傳遞。
-* **Assets：**&#x200B;上傳、發佈和附加影像和檔案。
-* **效能報告：**&#x200B;提取行銷活動的18個內建傳遞報告作為資料。
-* **資料模型：**&#x200B;探索結構描述，並使用自訂表格擴充資料模型。
+* **[探索](#discover)：**&#x200B;尋找行銷活動、工作流程、傳遞和範本，並取得一個物件的完整詳細資料。
+* **[建置工作流程](#build-workflows)：**&#x200B;說明工作流程，並取得驗證草稿以供檢閱。
+* **[執行並監視](#run-monitor)：**&#x200B;控制工作流程，並瞭解執行失敗的原因。
+* **[傳遞與內容](#deliveries)：**&#x200B;建立和更新電子郵件、簡訊、iOS推播與Android推播傳遞。
+* **[Assets](#assets)：**&#x200B;上傳、發佈及附加影像和檔案。
+* **[效能報告](#reporting)：**&#x200B;提取行銷活動的18個內建傳遞報告作為資料。
+* **[資料模型](#data-model)：**&#x200B;探索結構描述，並使用自訂表格擴充資料模型。
 
 以下說明每種功能，以及您可以使用的提示範例。
 
-### 探索 {#discover}
+## 探索 {#discover}
 
 使用商業辭彙搜尋，而不是在主控台中建立查詢。
 
@@ -162,7 +77,7 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 
 +++
 
-### 建立工作流程 {#build-workflows}
+## 建立工作流程 {#build-workflows}
 
 說明您需要的工作流程，並取得草稿以供檢閱。 在您核准草稿之前，不會將任何內容寫入Campaign。
 
@@ -182,7 +97,7 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 
 +++
 
-### 執行和監視工作流程 {#run-monitor}
+## 執行和監視工作流程 {#run-monitor}
 
 讓工作流程保持執行，並瞭解停止的原因。
 
@@ -209,7 +124,7 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 
 +++
 
-### 傳遞與內容 {#deliveries}
+## 傳遞與內容 {#deliveries}
 
 從您的範本建立及調整電子郵件、簡訊、iOS推播和Android推播傳遞。
 
@@ -231,7 +146,7 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 
 +++
 
-### 資產 {#assets}
+## 資產 {#assets}
 
 將影像和檔案放入您的訊息中。
 
@@ -246,7 +161,7 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 
 +++
 
-### 績效報表 {#reporting}
+## 績效報表 {#reporting}
 
 取得Campaign的18個內建傳遞報告作為資料，針對一個傳遞、傳遞清單或整個行銷活動。 匯率是從實際總計中重新計算，因此合併報表會保持準確。
 
@@ -264,7 +179,7 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 
 +++
 
-### 資料模型 {#data-model}
+## 資料模型 {#data-model}
 
 瞭解並擴充您的資料模型。
 
@@ -367,57 +282,3 @@ Campaign MCP伺服器會將AI助理（例如同事）直接連線至您的Adobe 
 1. **報告：**&#x200B;傳送傳遞後，它會提取開啟、點按和退信。
 
 您核准變更專案的每個步驟，並從Campaign傳送傳遞。
-
-## 內建護欄 {#guardrails}
-
-同事功能強大，您可以隨時掌控。
-
-* **您核准每個變更：**&#x200B;寫入至Campaign的任何專案都會先要求您核准。
-* **先預覽：**&#x200B;在真實之前會顯示草稿、模擬和資料庫預覽。
-* **您的許可權適用：**&#x200B;您的Adobe登入與Campaign許可權決定允許的專案。
-* **受保護的物件：**&#x200B;無法編輯內建範本和工作流程以及執行中的工作流程。 只能編輯草稿傳遞和已停止的工作流程。
-* **沒有意外傳送：**&#x200B;同事可以準備傳遞，但無法傳送或排程傳遞。 傳送將保留在Campaign中。
-* **安全編輯：**&#x200B;當您覆寫物件時，會保留備份，如果同時有其他人變更物件，則會拒絕編輯。
-* **寫入前的驗證：**&#x200B;在儲存連結、參考、管道和結構描述定義之前，會先檢查這些連結、參考、管道和結構描述定義。
-* **資料最小化：**&#x200B;記錄範例預設為關閉，因為記錄文字可以引用客戶資料。
-
-## 目前範圍 {#scope}
-
-**今日支援**
-
-* 電子郵件、簡訊、iOS推播和Android推播傳遞。
-* 行銷傳遞與範本。
-* 您可以存取的任何Campaign執行個體。
-
-**尚未支援，或依設計**
-
-* 傳送和排程仍保留在Campaign中。
-* 不支援直接郵件和社交頻道。
-* 即將推出異動（訊息中心）訊息。
-* 檢閱AI產生的草稿：複雜篩選器可能需要Campaign中的最終調整。
-
-## 常見問答集 {#faq}
-
-+++**Co-worker支援哪些促銷活動版本？**
-
-同事技能與Adobe Campaign v8搭配使用。 不支援Campaign Classic v7和Campaign Standard。
-
-+++
-
-+++**同事可以傳送傳遞嗎？**
-
-沒有。 同事可以建立和準備傳遞，檢查目標定位和個人化，但傳送和排程仍保留在Campaign。
-
-+++
-
-+++**同事可以在未經我核准的情況下變更我的資料嗎？**
-
-沒有。 寫入Campaign的任何內容都會先要求您核准，而您的Campaign許可權會套用至每個動作。
-
-+++
-
-+++**我可以在哪裡找到Campaign技能和工具的完整清單？**
-
-檢視[同事聊天使用案例：行銷活動](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}。
-
-+++

@@ -14,7 +14,7 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '740'
 ht-degree: 3%
@@ -51,7 +51,7 @@ ht-degree: 3%
 
 請依照下列步驟建立傳遞並設定其屬性：
 
-1. 選取&#x200B;**[!UICONTROL 傳遞]**&#x200B;功能表並按一下&#x200B;**[!UICONTROL 建立傳遞]**&#x200B;按鈕。
+1. Select **[!UICONTROL 傳遞]**&#x200B;功能表，然後按一下&#x200B;**[!UICONTROL 建立傳遞]**&#x200B;按鈕。
 
 1. 選擇所需的自訂頻道，選取關聯的範本，然後按一下[建立傳遞] **[!UICONTROL 進行確認。]**
 
@@ -67,7 +67,7 @@ ht-degree: 3%
 
 現在，您需要定義將定位的對象。
 
-1. 從傳遞控制面板的&#x200B;**[!UICONTROL 對象]**&#x200B;區段，按一下&#x200B;**[!UICONTROL 選取對象]**。
+1. 從傳遞控制面板的&#x200B;**[!UICONTROL 對象]**&#x200B;區段，按一下&#x200B;**[!UICONTROL Select對象]**。
 
 1. 選擇現有對象或建立您自己的對象。
 

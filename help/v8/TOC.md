@@ -6,9 +6,9 @@ title: Adobe Campaign Web 文件
 description: Campaign Web 文件
 breadcrumb-title: Campaign Web 使用者介面
 nudge: true
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1099'
 ht-degree: 97%
 ---
 
@@ -34,10 +34,14 @@ ht-degree: 97%
   + [選取屬性並將其加入最愛](get-started/attributes.md)
   + [權限](get-started/permissions.md)
   + [Campaign Web 與用戶端控制台](get-started/capability-matrix.md)
-  + [使用AI](get-started/ai-features.md)
   + [從 Campaign Standard 至 v8](rn/acs-migration.md)
   + {hide-from-toc}[採用 AI 技術的內容說明](get-started/using-ai.md)
   + [常見問答集](get-started/faq.md)
++ Coworker {#coworker}
+  + [Campaign Web中的同事](get-started/coworker.md)
+  + [存取同事並開始使用](get-started/coworker-access.md)
+  + [您可以做什麼](get-started/coworker-what-you-can-do.md)
+  + [護欄和常見問答](get-started/coworker-guardrails.md)
 + 訊息 {#msg}
   + [開始使用訊息](msg/gs-messages.md)
   + [存取傳遞內容](msg/gs-deliveries.md)
