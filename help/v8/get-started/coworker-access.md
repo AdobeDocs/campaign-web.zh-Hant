@@ -88,4 +88,4 @@ ht-degree: 0%
 | **導覽** | 面板控制項以開始新的聊天、展開面板並關閉它 | 導覽邊欄包含&#x200B;**[!UICONTROL 新聊天]**、**[!UICONTROL 首頁]**、**[!UICONTROL 聊天]**、**[!UICONTROL 成品]**&#x200B;和&#x200B;**[!UICONTROL 自訂]**，以及您最近的交談 |
 | **行銷活動技能** | 相同技能 | 相同技能 |
 
-如需存取選項及其可用性的詳細資訊，請參閱[開始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}。
+如需存取選項及其可用性的詳細資訊，請參閱[開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"}。

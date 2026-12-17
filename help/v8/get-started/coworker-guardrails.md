@@ -91,4 +91,4 @@ ht-degree: 0%
 
 * **我可以在哪裡找到Campaign技能和工具的完整清單？**
 
-  檢視[同事聊天使用案例：行銷活動](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}。
+  檢視[同事聊天使用案例：行銷活動](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}。
