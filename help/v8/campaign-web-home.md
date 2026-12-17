@@ -79,7 +79,7 @@ ht-degree: 84%
 [![了解更多按鈕](assets/do-not-localize/learn-more-button.svg)](../v8/rn/release-notes.md)
 
 
->Campaign Web中的[!TAB 同事]
+>[!TAB Campaign Web中的 同事]
 
 您現在可以搭配Campaign Web使用&#x200B;**Adobe同事**。 使用日常語言要求尋找行銷活動、工作流程和傳送，建置和監視工作流程、建立和更新傳送，以及探索您的資料模型，並在變更前獲得您的核准。
 
