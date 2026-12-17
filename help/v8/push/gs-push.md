@@ -14,7 +14,7 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '206'
 ht-degree: 98%
@@ -31,7 +31,7 @@ ht-degree: 98%
 
 * **獨立傳遞**：透過個別的推播傳遞，直接與客戶立即進行互動，而不需要工作流程或行銷活動。
 
-![](../assets/do-not-localize/book.png)若要了解如何設定推播管道，請參閱 [Campaign v8 (用戶端主控台) 文件](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/push.html?lang=zh-Hant){target="_blank"}。
+![](../assets/do-not-localize/book.png)若要了解如何設定推播管道，請參閱 [Campaign v8 (用戶端主控台) 文件](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/push.html){target="_blank"}。
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>

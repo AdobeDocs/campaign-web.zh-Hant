@@ -33,7 +33,7 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '622'
 ht-degree: 100%
@@ -89,4 +89,4 @@ Adobe Campaign Web 會提供運算式編輯器，讓您可以選取、排列、�
 
 了解如何使用運算式編輯器來個人化您的訊息或新增條件內容，藉以製作動態訊息內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3505246?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425795?quality=12)

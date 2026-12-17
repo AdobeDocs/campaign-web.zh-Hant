@@ -32,7 +32,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '486'
 ht-degree: 36%
@@ -99,7 +99,7 @@ ht-degree: 36%
 
 若要從工作流程中刪除傳遞，請依照以下步驟進行：
 
-1. 選取傳送活動。
+1. Select傳遞活動。
 1. 按一下右側面板上的&#x200B;**[!UICONTROL 刪除]**&#x200B;圖示。
 1. 確認刪除。 如果傳送有子節點，請一併刪除或保留。
 
