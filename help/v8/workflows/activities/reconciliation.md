@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '850'
-ht-degree: 42%
+source-wordcount: '887'
+ht-degree: 40%
 ---
 # 調和 {#reconciliation}
 
@@ -37,6 +37,12 @@ ht-degree: 42%
 >id="acw_orchestration_reconciliation_complement"
 >title="調和產生補集"
 >abstract="調和產生補集"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何套用調解最佳實務，將未識別的資料連結至現有資源、設定活動，並遵循匯入檔案的範例，同時檢查使用者端主控台相容性，然後再依賴現有工作流程。
+
+>[!ENDSHADEBOX]
 
 **調解**&#x200B;活動是&#x200B;**鎖定目標**&#x200B;活動，其定義了Adobe Campaign資料庫中的資料與工作表中的資料（例如從外部檔案載入的資料）之間的連結。
 
@@ -84,7 +90,7 @@ ht-degree: 42%
 
 1. 選取新的目標市場選擇維度。 維度能定義目標群體，包括收件者、應用程式訂閱者、操作者、訂閱者等。 [進一步瞭解目標維度](../../audience/about-recipients.md#targeting-dimensions)。
 
-1. 選取要用於調解的欄位。 您可以使用一個或多個調和標準。
+1. Select用於調解的欄位。 您可以使用一個或多個調和標準。
 
    1. 若要使用屬性來調解資料，請選取&#x200B;**簡單屬性**&#x200B;選項。 **Source**&#x200B;欄位會列出輸入轉變中可供調解的欄位。 **目的地**&#x200B;欄位對應到所選目標維度的欄位。 當來源和目的地相等時，資料就會進行調節。 例如，選取&#x200B;**電子郵件**&#x200B;欄位，以根據設定檔的電子郵件地址刪除重複設定檔。
 

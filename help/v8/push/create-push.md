@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '779'
-ht-degree: 32%
+source-wordcount: '815'
+ht-degree: 30%
 ---
 # 建立推播通知傳遞 {#create-push}
 
@@ -28,6 +28,12 @@ ht-degree: 32%
 >id="acw_deliveries_push_properties"
 >title="推播傳遞屬性"
 >abstract="定義您的推送傳遞屬性。 輸入推播的標籤，並使用「**其他選項**」設定內部名稱、傳遞資料夾和代碼。 您也可以輸入自訂說明。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立獨立的推播傳遞、設定其設定、選取對象、定義內容以及排程傳送，以便在適當的時間通知行動應用程式使用者。
+
+>[!ENDSHADEBOX]
 
 您可以建立獨立的推播通知傳送，或在行銷活動工作流程的內容中建立推播通知。 以下步驟詳細說明獨立（一次性）推播傳送的程式。 如果您在行銷活動工作流程的內容中工作，建立步驟將在[本節](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)中詳細說明。
 
@@ -75,7 +81,7 @@ ht-degree: 32%
 
    ![熒幕擷圖顯示推播傳遞的對象選擇](assets/push_create_2.png){zoomable="yes"}
 
-1. 選取現有對象，或建立自己的對象，以調整推播傳送的目標母體。 對於推播通知，預設[目標維度](../audience/about-recipients.md#targeting-dimensions)為連結至收件者資料表的&#x200B;**訂閱者應用程式** (nms:appSubscriptionRcp)。
+1. Select現有對象，或建立您自己的對象，以調整推播傳送的目標母體。 對於推播通知，預設[目標維度](../audience/about-recipients.md#targeting-dimensions)為連結至收件者資料表的&#x200B;**訂閱者應用程式** (nms:appSubscriptionRcp)。
 
    瞭解如何在[此頁面](../audience/add-audience.md)中選取現有對象。
 
