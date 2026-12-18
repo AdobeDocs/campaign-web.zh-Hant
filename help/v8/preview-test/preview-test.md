@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '229'
-ht-degree: 24%
+source-wordcount: '264'
+ht-degree: 21%
 ---
 # 關於預覽和測試 {#about-preview-test}
 
@@ -25,8 +25,14 @@ ht-degree: 24%
 >id="acw_deliveries_simulate"
 >title="預覽和測試您的內容"
 >abstract="定義內容後，您就可以使用輪廓和測試輪廓進行預覽及測試。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html?lang=zh-Hant" text="傳送校樣"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=zh-Hant&#test-landing-page" text="測試登陸頁面"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html" text="傳送校樣"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?#test-landing-page" text="測試登陸頁面"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何預覽[!DNL Adobe Campaign Web user interface]中的郵件內容與個人化、傳送校樣給選取的收件者，以及檢查常用使用者端間的電子郵件轉譯，以便在傳送之前確保正確性並消除錯誤。
+
+>[!ENDSHADEBOX]
 
 定義傳遞內容後，您可以使用設定檔和測試設定檔，在傳送訊息之前進行預覽和測試。 此步驟可確保準確性並消除內容和個人化設定中的錯誤。
 

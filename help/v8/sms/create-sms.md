@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '574'
-ht-degree: 38%
+source-wordcount: '610'
+ht-degree: 36%
 ---
 # 建立簡訊傳送 {#create-sms}
 
@@ -34,6 +34,12 @@ ht-degree: 38%
 >title="簡訊範本選取"
 >abstract="選取預先定義的範本，以開始進行簡訊傳遞。 傳遞範本讓您能夠在行銷活動和傳遞中重複使用自訂內容和設定。"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/delivery-template.html?lang=zh-hant" text="使用傳遞範本"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選擇範本、輸入其屬性，以及選取具有選擇性控制組的對象，以建立獨立的SMS傳遞，讓您可以測量傳遞的影響。
+
+>[!ENDSHADEBOX]
 
 您可以建立獨立的SMS傳送，或在行銷活動工作流程的內容中建立SMS。 以下步驟說明獨立（一次性） SMS傳送的程式。 如果您在行銷活動工作流程的內容中工作，建立步驟將在[本節](../workflows/activities/channels.md#create-a-delivery-in-a-workflow)中說明。
 
@@ -61,7 +67,7 @@ ht-degree: 38%
 
    除了預設的&#x200B;**[!UICONTROL 收件者]**&#x200B;目標對應之外，SMS傳遞也可以目標&#x200B;**[!UICONTROL 訪客]**&#x200B;或&#x200B;**[!UICONTROL 訪客訂閱]**。 [進一步瞭解目標維度](../audience/targeting-dimensions.md#targeting)。
 
-   ![顯示[選取對象]按鈕的熒幕擷圖](assets/sms_create_2.png){zoomable="yes"}
+   ![顯示Select對象按鈕的熒幕擷圖](assets/sms_create_2.png){zoomable="yes"}
 
    瞭解如何在[此頁面](../audience/add-audience.md)中選取現有對象。
 

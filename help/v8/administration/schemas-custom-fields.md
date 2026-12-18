@@ -9,9 +9,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '777'
 ht-degree: 12%
 ---
 # 編輯自訂欄位 {#fields}
@@ -20,7 +20,13 @@ ht-degree: 12%
 >id="acw_schema_detail_screen_configuration"
 >title="詳細資料畫面設定"
 >abstract="設定哪些自訂欄位會顯示在詳細資料畫面中，並整理到區段中。 新增集合清單，以在設定檔畫面中顯示相關資料。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-collection-lists.html?lang=zh-Hant" text="新增集合清單"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-collection-lists.html?lang=tw" text="新增集合清單"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定自訂欄位的設定和可見度、預覽結果，以及將欄位組織成子區段，以便您控制詳細資訊熒幕上顯示的屬性。
+
+>[!ENDSHADEBOX]
 
 自訂欄位是透過Adobe Campaign主控台新增至現成可用結構描述的其他屬性。 它們可讓您透過包含新屬性來自訂結構以符合您組織的需求。
 
@@ -32,11 +38,11 @@ ht-degree: 12%
 
 1. 瀏覽至&#x200B;**[!UICONTROL 結構描述]**&#x200B;功能表，並使用篩選器找到可編輯的結構描述。
 
-1. 選取清單中的結構描述名稱以開啟它，然後按一下結構描述詳細資料檢視中的&#x200B;**[!UICONTROL 熒幕版本]**&#x200B;按鈕以存取熒幕定義。
+1. Select清單中的結構描述名稱以開啟它，然後按一下結構描述詳細資料檢視中的&#x200B;**[!UICONTROL 畫面版本]**&#x200B;按鈕以存取畫面定義。
 
-1. 按一下&#x200B;**[!UICONTROL 自訂欄位清單]**&#x200B;表格上方的省略符號圖示，然後選擇&#x200B;**[!UICONTROL 選取屬性]**&#x200B;以選取一或多個自訂欄位以顯示於介面中。
+1. 按一下&#x200B;**[!UICONTROL 自訂欄位清單]**&#x200B;表格上方的省略符號圖示，然後選擇&#x200B;**[!UICONTROL Select屬性]**，以選取一或多個自訂欄位以顯示於介面中。
    ![顯示可編輯屬性的自訂欄位畫面](assets/schemas-custom5.png)
-1. 選取您要新增的自訂欄位並進行確認。
+1. Select您要新增及確認的自訂欄位。
 
    ![顯示可編輯屬性的自訂欄位畫面](assets/schemas-custom2.png)
 

@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2770'
 ht-degree: 27%
 ---
 # 擴充 {#enrichment}
@@ -27,13 +27,19 @@ ht-degree: 27%
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn3"
 >title="外部資料庫擴充"
->abstract="您現在可以在擴充或建立對象活動中，擴充外部資料庫的資料。"
+>abstract="您現在可以在擴充或建立客群活動中，擴充外部資料庫的資料。"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hant" text="請參閱發行說明"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="擴充活動"
 >abstract="「**擴充活動**」可讓您使用資料庫中的其他資訊來增強目標資料。 這通常會用於分段活動之後的工作流程。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增擴充活動、建立工作表格與資料庫記錄之間的連結，以及合併外部資料庫欄位，以便您可以利用分段和個人化的其他資訊來增強目標母體。
+
+>[!ENDSHADEBOX]
 
 「**擴充**」活動是一種「**目標定位**」活動。 它使用資料庫中的其他資訊來增強目標資料。 這通常會用於分段活動之後的工作流程。
 
@@ -260,7 +266,7 @@ ht-degree: 27%
 在工作流程中，如果您想要使用在傳送中從擴充活動取得的選件，請遵循下列步驟：
 
 1. 開啟傳送活動，然後前往內容版本。 按一下&#x200B;**[!UICONTROL 優惠方案設定]**&#x200B;按鈕，然後在下拉式清單中選取與您的優惠方案對應的&#x200B;**[!UICONTROL 優惠方案空間]**。
-如果您只想檢視擴充活動的優惠方案，請將&#x200B;**[!UICONTROL 建議]**&#x200B;的數目設為0，然後儲存修改。
+如果您只想檢視擴充活動的優惠方案，請將**[!UICONTROL 建議]**&#x200B;的數目設為0，然後儲存修改。
 
    ![](../assets/offers-settings.png)
 

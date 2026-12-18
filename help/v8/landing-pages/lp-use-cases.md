@@ -30,9 +30,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1445'
+source-wordcount: '1481'
 ht-degree: 10%
 ---
 # 如何使用登陸頁面 {#lp-use-cases}
@@ -46,7 +46,13 @@ ht-degree: 10%
 >id="acw_landingpages_templates"
 >title="請謹慎複製 URL"
 >abstract="建立登陸頁面時，四個現成的範本可讓您實作不同的使用案例：新增或更新設定檔至行銷活動資料庫、為客戶訂閱服務、取消訂閱服務，或選擇將使用者登出。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=zh-Hant&#create-landing-page" text="設定登陸頁面"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?#create-landing-page" text="設定登陸頁面"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[!DNL Adobe Campaign Web]介面中使用登入頁面範本來取得或更新設定檔、邀請客戶訂閱服務，以及管理取消訂閱，請遵循每個使用案例的相同主要步驟。
+
+>[!ENDSHADEBOX]
 
 若要正確使用登入頁面，請使用專用選項，將其參照為訊息中的連結。 您無法將已發佈傳遞控制面板中顯示的連結直接複製並貼到您的傳遞或網頁中。 請改用&#x200B;**模擬內容**&#x200B;功能來測試。
 
@@ -60,7 +66,7 @@ ht-degree: 10%
 
 1. 根據您的案例，選取&#x200B;**[!UICONTROL 贏取]**、**[!UICONTROL 訂閱]**、**[!UICONTROL 取消訂閱]**&#x200B;或&#x200B;**[!UICONTROL 封鎖清單]**&#x200B;頁面。
 
-1. 頁面內容隨即顯示。 選取與登入頁面表單相對應的部分。
+1. 頁面內容隨即顯示。 Select與登入頁面表單對應的部分。
 
    ![顯示登入頁面表單介面的熒幕擷圖。](assets/lp-uc-form.png){zoomable="yes"}
 
@@ -81,7 +87,7 @@ ht-degree: 10%
 
 1. 建立[電子郵件](../email/create-email.md)傳遞，將流量引導至登陸頁面。
 
-1. [將連結](../email/message-tracking.md#insert-links)插入您的訊息內容。 選取&#x200B;**[!UICONTROL 登陸頁面]**&#x200B;作為&#x200B;**[!UICONTROL 連結型別]**，然後選擇您建立的登陸頁面。
+1. [將連結](../email/message-tracking.md#insert-links)插入您的訊息內容。 Select **[!UICONTROL 登陸頁面]**&#x200B;為&#x200B;**[!UICONTROL 連結型別]**，並選擇您建立的登陸頁面。
 
    ![顯示電子郵件連結插入介面的熒幕擷圖。](assets/lp-uc-email-link.png){zoomable="yes"}
 
@@ -104,7 +110,7 @@ ht-degree: 10%
 
 1. 在登入頁面屬性中，選取&#x200B;**[!UICONTROL 使用表單]**&#x200B;中參照的資料預先填入選項，以從設定檔預先載入任何現有資訊並避免建立重複專案。
 
-1. 選取&#x200B;**[!UICONTROL 贏取]**&#x200B;頁面以編輯其內容。
+1. Select **[!UICONTROL 贏取]**&#x200B;頁面以編輯其內容。
 
 1. 根據您要在設定檔上收集的資訊，視需要編輯文字欄位。
 
@@ -143,17 +149,17 @@ ht-degree: 10%
 
 1. 建立訂閱服務，儲存事件的註冊使用者。 [瞭解如何建立服務](../audience/manage-services.md)
 
-1. 選取您建立的範本，作為使用者訂閱時將收到的確認電子郵件。
+1. Select您建立的範本，作為使用者訂閱時將收到的確認電子郵件。
 
    ![顯示訂閱服務介面的熒幕擷圖。](assets/lp-uc-subscription-service.png){zoomable="yes"}
 
-1. [建立登入頁面](create-lp.md#create-landing-page)，讓您的收件者註冊您的活動。 選取&#x200B;**[!UICONTROL 訂閱]**&#x200B;範本。
+1. [建立登入頁面](create-lp.md#create-landing-page)，讓您的收件者註冊您的活動。 Select **[!UICONTROL 訂閱]**&#x200B;範本。
 
-1. 選取&#x200B;**[!UICONTROL 訂閱]**&#x200B;頁面以編輯其內容。
+1. Select **[!UICONTROL 訂閱]**&#x200B;頁面以編輯其內容。
 
-1. 頁面內容隨即顯示。 選取與登入頁面表單相對應的部分，並展開&#x200B;**[!UICONTROL 核取方塊1]**&#x200B;區段。
+1. 頁面內容隨即顯示。 Select與登入頁面表單相對應的部分，並展開&#x200B;**[!UICONTROL 核取方塊1]**&#x200B;區段。
 
-1. 在&#x200B;**[!UICONTROL 訂閱與服務]**&#x200B;欄位中，選取您為事件建立的服務。 如果啟用&#x200B;**選項，請保留**&#x200B;訂閱狀態。
+1. 在&#x200B;**[!UICONTROL 訂閱與服務]**&#x200B;欄位中，選取您為事件建立的服務。 如果啟用&#x200B;]**選項，請保留**[!UICONTROL &#x200B;訂閱狀態。
 
    ![顯示訂閱核取方塊介面的熒幕擷圖。](assets/lp-uc-subscription-checkbox-1.png){zoomable="yes"}
 <!--
@@ -178,17 +184,17 @@ ht-degree: 10%
 
 1. 在您的[訂閱服務](../audience/manage-services.md)中，選取您建立的範本，作為使用者取消訂閱時將收到的確認電子郵件。
 
-1. [建立登入頁面](create-lp.md#create-landing-page)。 選取&#x200B;**[!UICONTROL 取消訂閱]**&#x200B;範本。
+1. [建立登入頁面](create-lp.md#create-landing-page)。 Select **[!UICONTROL 取消訂閱]**&#x200B;範本。
 
-1. 選取&#x200B;**[!UICONTROL 取消訂閱]**&#x200B;頁面以編輯其內容。
+1. Select **[!UICONTROL 取消訂閱]**&#x200B;頁面以編輯其內容。
 
-1. 頁面內容隨即顯示。 選取與登入頁面表單相對應的部分。
+1. 頁面內容隨即顯示。 Select與登入頁面表單對應的部分。
 
 1. 新增&#x200B;**[!UICONTROL 核取方塊]**&#x200B;區段，選取服務，然後選取&#x200B;**[!UICONTROL 如果核取]**&#x200B;則取消訂閱選項。
 
    ![顯示取消訂閱核取方塊介面的熒幕擷圖。](assets/lp-uc-unsubscription-checkbox-1.png){zoomable="yes"}
 
-1. 展開&#x200B;**[!UICONTROL Call to action]**&#x200B;區段並選取&#x200B;**[!UICONTROL 其他更新]**&#x200B;選項。 選取服務並核取&#x200B;**[!UICONTROL 選擇退出]**&#x200B;選項。
+1. 展開&#x200B;**[!UICONTROL Call to action]**&#x200B;區段並選取&#x200B;**[!UICONTROL 其他更新]**&#x200B;選項。 Select服務，並勾選&#x200B;**[!UICONTROL 選擇退出]**&#x200B;選項。
 
    ![熒幕擷圖顯示取消訂閱的call-to-action介面。](assets/lp-uc-unsubscription-call-to-action.png){zoomable="yes"}
 
@@ -208,7 +214,7 @@ ht-degree: 10%
 
 1. 當[建立您的登入頁面](create-lp.md#create-landing-page)時，請選取&#x200B;**[!UICONTROL 封鎖清單]**&#x200B;範本。
 
-1. 選取&#x200B;**[!UICONTROL 封鎖清單]**&#x200B;頁面以編輯其內容。
+1. Select **[!UICONTROL 封鎖清單]**&#x200B;頁面以編輯其內容。
 
 1. 展開&#x200B;**[!UICONTROL Call to action]**&#x200B;區段並選取&#x200B;**[!UICONTROL 其他更新]**&#x200B;選項。
 

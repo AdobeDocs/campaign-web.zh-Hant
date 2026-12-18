@@ -1,6 +1,6 @@
 ---
 audience: end-user
-title: 開始使用LINE訊息
+title: 開始使用 LINE 訊息
 description: 瞭解如何使用Adobe Campaign網頁使用者介面建立和傳送LINE訊息
 feature: Line App
 topic: Content Management
@@ -28,14 +28,14 @@ level_v2:
 source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '213'
-ht-degree: 17%
+ht-degree: 35%
 ---
-# 開始使用LINE訊息 {#get-started-line}
+# 開始使用 LINE 訊息 {#get-started-line}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn1"
 >title="LINE 管道"
->abstract="Adobe Campaign現在支援LINE頻道。 使用文字、影像或視訊內容，在獨立傳遞或工作流程中，連同您的其他頻道，建立並傳送LINE訊息。"
+>abstract="Adobe Campaign 現在支援 LINE 管道。 使用文字、影像或視訊內容，在獨立傳遞或工作流程中，連同您的其他管道，建立並傳送 LINE 訊息。"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hant" text="請參閱發行說明"
 
 LINE 是免費應用程式，可傳送即時訊息、進行語音與視訊通話，適用所有行動裝置與個人電腦。 您可以使用Adobe Campaign傳送LINE訊息。 在獨立傳遞或工作流程中，與其他管道搭配使用LINE。
