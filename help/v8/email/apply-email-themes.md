@@ -30,9 +30,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2032'
+source-wordcount: '2073'
 ht-degree: 2%
 ---
 # 對您的電子郵件內容套用主題 {#apply-email-themes}
@@ -41,6 +41,12 @@ ht-degree: 2%
 >id="acw_email_apply_theme"
 >title="對您的電子郵件套用主題"
 >abstract="為您的電子郵件選擇主題，以快速套用符合品牌形象與設計的特定樣式。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在主題限制內運作、從內容範本建立可重複使用的樣式主題，以及將預設或自訂主題套用至電子郵件和範本，讓您更快且更省力地提供品牌一致設計。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -136,7 +142,7 @@ ht-degree: 2%
 
    ![主題編輯器右邊欄中的按鈕樣式控制項](assets/theme-buttons.png)
 
-1. 按一下[儲存]儲存此佈景主題以供日後使用。 **&#x200B;**&#x200B;它現在顯示在&#x200B;**[!UICONTROL 我的主題]**&#x200B;標籤中。
+1. 按一下[儲存]儲存此佈景主題以供日後使用。 ****&#x200B;它現在顯示在&#x200B;**[!UICONTROL 我的主題]**&#x200B;標籤中。
 
 <!--A little strange upon hitting Save, because once the theme is created, you need to hit Close to go back to Design your template screen, then click Cancel if you don't want to proceed with template creation.-->
 
@@ -278,4 +284,4 @@ ht-degree: 2%
 
    ![在編輯器中產生主題，顯示調色盤和變體控制項](assets/generate-theme-colors.png){width=90%}
 
-1. 按一下[儲存]&#x200B;**&#x200B;**&#x200B;儲存此新主題以供重複使用。 您現在可以將此主題套用至您的內容，例如任何其他主題。 [了解做法](#apply-themes-email)
+1. 按一下[儲存]****&#x200B;儲存此新主題以供重複使用。 您現在可以將此主題套用至您的內容，例如任何其他主題。 [了解做法](#apply-themes-email)

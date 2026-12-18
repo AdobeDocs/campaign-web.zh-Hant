@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '502'
 ht-degree: 8%
 ---
 # 發送外部傳遞 {#gs-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立專用的[!UICONTROL 路由]外部帳戶，然後建立並傳送外部傳遞，讓提供者可以從擷取檔案大量傳遞個人化電子郵件、簡訊或推播訊息。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您管理在Campaign外部建立的傳送，以透過外部系統大量傳送個人化電子郵件、簡訊或推播通知（iOS和Android）。
 
@@ -70,7 +76,7 @@ Adobe Campaign可讓您管理在Campaign外部建立的傳送，以透過外部�
    依照設計[直接郵件傳遞](../direct-mail/content-direct-mail.md)產生的擷取檔案的內容時所用的步驟執行：
 
    * 定義解壓縮檔案的屬性。 [了解更多](../direct-mail/content-direct-mail.md#properties)
-   * 選取包含要匯出至檔案之資訊的欄。 [了解更多](../direct-mail/content-direct-mail.md#content)
+   * Select包含要匯出至檔案之資訊的欄。 [了解更多](../direct-mail/content-direct-mail.md#content)
 
 1. 預覽檔案並傳送校樣<!--not in UI right now - to check-->。 [了解做法](../direct-mail/send-direct-mail.md#preview-dm)
 

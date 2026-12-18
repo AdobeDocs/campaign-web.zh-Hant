@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '951'
-ht-degree: 17%
+source-wordcount: '987'
+ht-degree: 16%
 ---
 # 擷取檔案 {#extract-file}
 
@@ -27,6 +27,12 @@ ht-degree: 17%
 >id="acw_orchestration_extractfile"
 >title="擷取檔案"
 >abstract="「**擷取檔案**」活動可讓您從 Adobe Campaign 以外部檔案的形式匯出資料。 然後可以使用「傳輸檔案」活動將資料匯出到伺服器位置，例如 SFTP、雲端儲存空間或您的行銷活動伺服器。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何定義擷取檔案的資料和屬性、設定其輸出格式，以及新增壓縮或加密等選擇性處理階段，以便匯出目標設定檔。
+
+>[!ENDSHADEBOX]
 
 **擷取檔案**&#x200B;活動是&#x200B;**資料管理**&#x200B;活動。 使用此活動，以外部檔案的形式從Adobe Campaign匯出資料。 然後可以使用「傳輸檔案」活動將資料匯出到伺服器位置，例如 SFTP、雲端儲存空間或您的行銷活動伺服器。
 

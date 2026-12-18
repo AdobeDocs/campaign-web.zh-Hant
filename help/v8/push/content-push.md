@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
-ht-degree: 37%
+source-wordcount: '1688'
+ht-degree: 36%
 ---
 # 設計推播傳遞 {#content-push}
 
@@ -27,6 +27,12 @@ ht-degree: 37%
 >id="acw_deliveries_push_ios_content"
 >title="推播 iOS 內容"
 >abstract="定義 iOS 裝置的推播通知內容。 若要開始撰寫訊息，請按一下「**編輯內容**」按鈕。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何定義Android或iOS的推播通知內容，以及設定每個平台的進階設定，以便您根據收件者的裝置量身打造訊息。
+
+>[!ENDSHADEBOX]
 
 ## 定義通知的內容 {#push-message}
 
@@ -55,8 +61,8 @@ ht-degree: 37%
 
 * **[!UICONTROL 資料訊息]**&#x200B;已由使用者端應用程式處理。 這些訊息會直接傳送至行動應用程式，在裝置上產生和顯示Android通知。 資料訊息僅包含您的自訂應用程式變數。
 
-  若要定義內容、個人化資料及新增動態內容，請按一下&#x200B;**[!UICONTROL 訊息]**&#x200B;欄位並使用運算式編輯器。 存取此編輯器以自訂您的訊息。
-  在&#x200B;**[!UICONTROL 應用程式變數]**&#x200B;功能表中，您的應用程式變數會自動新增。 這些變數可讓您定義通知行為。 例如，設定使用者啟動通知時顯示的特定應用程式畫面。
+  若要定義內容、個人化資料及新增動態內容，請按一下&#x200B;**[!UICONTROL 訊息]**欄位並使用運算式編輯器。 存取此編輯器以自訂您的訊息。
+  在**[!UICONTROL 應用程式變數]**&#x200B;功能表中，您的應用程式變數會自動新增。 這些變數可讓您定義通知行為。 例如，設定使用者啟動通知時顯示的特定應用程式畫面。
 
   ![說明：在Android通知中定義資料訊息內容的範例](assets/push_content_4.png){zoomable="yes"}
 

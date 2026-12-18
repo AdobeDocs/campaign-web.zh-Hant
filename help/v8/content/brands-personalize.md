@@ -24,12 +24,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1032'
 ht-degree: 1%
 ---
 # 個人化您的品牌 {#brands-personalize}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[!UICONTROL 關於品牌]中定義您的品牌識別，在[!UICONTROL 寫作風格]中建立語言標準，以及指定影像和色彩的視覺准則，讓您的內容在各個頻道中保持一致。
+
+>[!ENDSHADEBOX]
 
 若要建立可確保所有內容和管道一致性的全方位品牌套件，請設定下列四個索引標籤，每個索引標籤著重於品牌識別的不同層面：
 
@@ -110,7 +116,7 @@ ht-degree: 1%
       <td>請勿過度承諾產品功能。</td>
     </tr>
     <tr>
-      <td>標語使用方式</td>
+      <td>標語使用</td>
       <td>在所有數位行銷資產的標誌下方放置標語。</td>
       <td>請勿修改或翻譯標語。</td>
     </tr>
@@ -188,7 +194,7 @@ ht-degree: 1%
 
    ![](assets/brands-16.png)
 
-1. 一旦您的指引、例外或排除設定完成後，請按一下[新增]。**&#x200B;**
+1. 一旦您的指引、例外或排除設定完成後，請按一下[新增]。****
 1. 如有需要，請選取其中一個准則或排除專案來更新或刪除。
 
 1. 按一下![Dive image alt text](assets/do-not-localize/Smock_Edit_18_N.svg "Edit")以編輯您的範例，或按一下![潛水影像替代文字](assets/do-not-localize/Smock_Delete_18_N.svg "刪除")圖示以刪除範例。
@@ -254,15 +260,15 @@ ht-degree: 1%
 
      ![新增使用內容](assets/brands-17.png)
 
-1. 一旦您的指引、例外或排除設定完成後，請按一下[新增]。**&#x200B;**
+1. 一旦您的指引、例外或排除設定完成後，請按一下[新增]。****
 
-1. 若要新增顯示正確使用方式的影像，請選取&#x200B;**[!UICONTROL 範例]**，然後按一下&#x200B;**[!UICONTROL 選取影像]**。 您也可以新增使用方式不正確的影像，作為排除範例。
+1. 若要新增顯示正確使用方式的影像，請選取&#x200B;**[!UICONTROL 範例]**&#x200B;並按一下&#x200B;**[!UICONTROL Select影像]**。 您也可以新增使用方式不正確的影像，作為排除範例。
 
    ![新增影像作為範例](assets/brands-13.png)
 
-1. 選取您要更新或刪除的其中一個准則或排除專案。
+1. Select是您更新或刪除的指引或排除專案之一。
 
-1. 選取您的指引或排除專案以更新它。 按一下![Dive image alt text](assets/do-not-localize/Smock_Delete_18_N.svg "Delete")圖示以刪除它。
+1. Select是您的建議或排除專案之一，以便進行更新。 按一下![Dive image alt text](assets/do-not-localize/Smock_Delete_18_N.svg "Delete")圖示以刪除它。
 
    ![刪除排除專案或指引](assets/brands-14.png)
 

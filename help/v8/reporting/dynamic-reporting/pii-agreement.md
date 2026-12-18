@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '575'
 ht-degree: 2%
 ---
 # 動態報告使用合約 {#pii-agreement}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定個人資訊收集的管理員同意選項、比較報告和Microsoft Dynamics 365的區域處理差異，以及隨時透過[!UICONTROL realtimeReporting_collectPII]變更您的選擇。
+
+>[!ENDSHADEBOX]
 
 動態報告使用合約的目的是當做資料處理的快顯同意。 依預設，協定僅可見，且僅能被指派管理許可權的使用者接受或拒絕。
 

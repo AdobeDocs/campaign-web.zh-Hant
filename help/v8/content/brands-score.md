@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
+source-wordcount: '547'
 ht-degree: 4%
 ---
 # 評估您的內容 {#brands-score}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用[!UICONTROL 品牌一致性]，根據您發佈的品牌准則評估行銷活動內容，然後獨立評估內容品質，以便在電子郵件推出之前確認您的電子郵件內容與品牌的一致性。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -55,7 +61,7 @@ ht-degree: 4%
 
    ![](assets/brand-score-3.png)
 
-1. 選取任何已標幟的指引以檢視特定意見和建議。
+1. Select任何已標幟的指引，可檢視特定意見與建議。
 
    ![](assets/brand-score-4.png)
 
@@ -91,7 +97,7 @@ ht-degree: 4%
 
    ![](assets/quality-score-4.png)
 
-1. 選取任何已標幟的專案，以檢視特定意見和可操作的改進建議。 分數以下列類別為基礎：
+1. Select任何已標幟的專案，用以檢視特定意見和可操作的改善建議。 分數以下列類別為基礎：
 
    * **[!UICONTROL CTA有效性]**：評估您的call-to-action激勵讀者採取所需動作的效果。
    * **[!UICONTROL 主旨列]**：評估清晰度、相關性和吸引注意力的品質，以鼓勵電子郵件開啟。

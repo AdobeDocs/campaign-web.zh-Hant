@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: bc86048e548df4c551cde273c6100c6b5450fc5b
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '846'
-ht-degree: 14%
+source-wordcount: '882'
+ht-degree: 13%
 ---
 # 使用波段傳送 {#send-using-waves}
 
@@ -35,6 +35,12 @@ ht-degree: 14%
 >title="定義每個波段的大小"
 >abstract="您必須輸入要新增之所有波段的大小。 輸入數值 (每個波段的訊息數量) 或百分比 (0-100%)。"
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何排程相同大小的批次或遵循行事曆，將電子郵件傳遞分割成批次，如此您便可以平衡負載，而不是一次傳送大量郵件。
+
+>[!ENDSHADEBOX]
+
 若要平衡負載，您可以將電子郵件傳送劃分為幾個批次。 設定批次數量及其相對於整個傳送的比例，以及兩個批次之間的間隔。
 
 >[!NOTE]
@@ -47,7 +53,7 @@ ht-degree: 14%
 
 1. 瀏覽至&#x200B;**[!UICONTROL 傳遞]**&#x200B;區段。
 
-1. 選取&#x200B;**[!UICONTROL 使用多個波段傳送]**&#x200B;選項。
+1. 使用多個波段&#x200B;]**選項Select**[!UICONTROL &#x200B;傳送。
 
 1. 若要設定波段，您可以：
 

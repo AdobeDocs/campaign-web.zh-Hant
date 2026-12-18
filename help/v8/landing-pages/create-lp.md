@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1660'
-ht-degree: 25%
+source-wordcount: '1699'
+ht-degree: 24%
 ---
 # 建立和發佈登陸頁面 {#create-lp}
 
@@ -33,6 +33,12 @@ ht-degree: 25%
 >id="acw_landingpages_menu"
 >title="建立和管理登陸頁面"
 >abstract="您可以透過 Adobe Campaign 建立、設計和共用登陸頁面，將使用者導向線上網頁，而您可以在這些網頁中根據內建範本來管理贏取、訂閱/取消訂閱和封鎖清單使用案例。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取登入頁面詳細目錄、從[!DNL Adobe Campaign]中的可用範本建立頁面、設定驗證碼保護，然後測試並發佈，以便在傳遞中插入表單連結。
+
+>[!ENDSHADEBOX]
 
 Campaign Web使用者介面可讓您建立、設計和發佈登入頁面。 發佈後，您可以在傳送中插入表單的連結。 收件者按一下該連結後，即會被導向相對應的登陸頁面。
 
@@ -102,7 +108,7 @@ The main steps to create landing pages are as follows:
 
    ![顯示[建立登陸頁面]按鈕的熒幕擷圖。](assets/lp-create-button.png){zoomable="yes"}
 
-1. 選取範本：
+1. Select範本：
    * **[!UICONTROL 贏取]**：這是登入頁面的預設範本，可讓您擷取及更新設定檔資料。
    * **[!UICONTROL 訂閱]**：使用此範本讓使用者訂閱特定的[服務](../audience/manage-services.md)。
    * **[!UICONTROL 取消訂閱]**：此範本可用於傳送給服務訂閱者的傳遞，以允許他們取消訂閱此[服務](../audience/manage-services.md)。
@@ -150,7 +156,7 @@ The main steps to create landing pages are as follows:
 
    ![顯示其他資料區段的熒幕擷圖。](assets/lp-additional-data.png){zoomable="yes"}
 
-1. 您可以定義登陸頁面的開始日期和結束日期。 選取&#x200B;**[!UICONTROL 啟用排程]**&#x200B;並設定日期。
+1. 您可以定義登陸頁面的開始日期和結束日期。 Select **[!UICONTROL 啟用排程]**&#x200B;並設定日期。
 
    ![熒幕擷圖顯示登陸頁面的排程選項。](assets/lp-schedule.png){zoomable="yes"}
 
@@ -175,7 +181,7 @@ The main steps to create landing pages are as follows:
 設定驗證碼可協助您保護登陸頁面免受垃圾郵件和濫用。
 
 若要使用，請移至登陸頁面的&#x200B;**[!UICONTROL 屬性]**。
-在&#x200B;**[!UICONTROL 其他選項]**&#x200B;中。 啟動&#x200B;**[!UICONTROL 額外啟用驗證碼解決方案]**&#x200B;切換按鈕。
+在**[!UICONTROL 其他選項]**&#x200B;中。 啟動&#x200B;**[!UICONTROL 額外啟用驗證碼解決方案]**&#x200B;切換按鈕。
 
 ![熒幕擷圖顯示[額外啟用驗證碼]解決方案切換](assets/lp-properties-captcha.png){zoomable="yes"}
 
@@ -218,17 +224,17 @@ The main steps to create landing pages are as follows:
 
 1. 測試動態登入頁面時（已選取&#x200B;**[!UICONTROL 來自URL的服務]**&#x200B;選項 — [深入瞭解](../landing-pages/create-lp.md#define-actions-on-form-submission)）
 
-1. 選取&#x200B;**[!UICONTROL 開啟預覽]**&#x200B;以測試您的登陸頁面。
+1. Select **[!UICONTROL 開啟預覽]**&#x200B;以測試您的登陸頁面。
 
    ![開啟預覽按鈕的熒幕擷圖](assets/lp-open-preview.png){zoomable="yes"}
 
 1. 登入頁面的預覽會在新標籤中開啟。 個人化元素會由選取的測試設定檔資料取代。
 
-   如果您在登入頁面設定中選取了表單&#x200B;**中參考資料的**&#x200B;預先填入選項，則表單欄位會自動預先填入對應的測試設定檔資料。<!--TBC-->
+   如果您在登入頁面設定中選取了表單&#x200B;]**中參考資料的**[!UICONTROL &#x200B;預先填入選項，則表單欄位會自動預先填入對應的測試設定檔資料。<!--TBC-->
 
    ![傳遞範例](assets/lp-preview.png){zoomable="yes"}
 
-1. 選取其他測試設定檔以預覽登陸頁面每個變體的呈現。
+1. Select其他測試設定檔，以預覽登陸頁面每個變體的呈現。
 
 <!--Can you preview Confirmation/Error/Expiration pages?-->
 

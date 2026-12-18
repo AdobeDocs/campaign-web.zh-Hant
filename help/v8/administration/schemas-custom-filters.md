@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '483'
 ht-degree: 3%
 ---
 # 新增自訂篩選器 {#custom-filters}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在清單篩選器窗格中選取結構描述屬性作為快速存取欄位，以及限制連結型別自訂篩選器的值，讓使用者更快找到記錄。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 詳細目錄清單組態]** > **[!UICONTROL 自訂篩選器]**&#x200B;區段可讓您選擇哪些屬性會在結構描述清單檢視的[篩選器窗格](../query/filter.md)中，於&#x200B;**[!UICONTROL 進階篩選器]**&#x200B;規則產生器上方，顯示為快速存取欄位。
 
@@ -24,13 +30,13 @@ ht-degree: 3%
 
 1. 瀏覽至&#x200B;**[!UICONTROL 結構描述]**&#x200B;功能表，並使用篩選器找到可編輯的結構描述。
 
-1. 選取清單中的結構描述名稱以開啟它，然後按一下結構描述詳細資料檢視中的&#x200B;**[!UICONTROL 熒幕版本]**&#x200B;按鈕以存取熒幕定義。
+1. Select清單中的結構描述名稱以開啟它，然後按一下結構描述詳細資料檢視中的&#x200B;**[!UICONTROL 畫面版本]**&#x200B;按鈕以存取畫面定義。
 
-1. 移至&#x200B;**[!UICONTROL 詳細目錄清單組態]**&#x200B;區段，然後按一下&#x200B;**[!UICONTROL 自訂篩選器]**&#x200B;表格上方的省略符號圖示，然後選擇&#x200B;**[!UICONTROL 選取屬性]**。
+1. 移至&#x200B;**[!UICONTROL 詳細目錄清單組態]**&#x200B;區段，然後按一下&#x200B;**[!UICONTROL 自訂篩選器]**&#x200B;表格上方的省略符號圖示，然後選擇&#x200B;**[!UICONTROL Select屬性]**。
 
    ![自訂篩選器選擇](assets/schemas-custom-filters1.png)
 
-1. 選取一或多個屬性並確認。
+1. Select一或多個屬性，然後確認。
 
    您可以選擇：
 

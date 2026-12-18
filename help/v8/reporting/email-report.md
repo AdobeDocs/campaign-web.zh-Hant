@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2481'
-ht-degree: 38%
+source-wordcount: '2514'
+ht-degree: 37%
 ---
 # 以電子郵件寄送傳遞報告 {#email-report}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取電子郵件傳遞摘要、分析指定時間範圍內的傳遞輸送量，以及解譯廣播統計資料，以便您瞭解每個訊息在報告儀表板上的執行方式。
+
+>[!ENDSHADEBOX]
 
 **電子郵件傳遞報告**&#x200B;提供電子郵件通道特定的全面深入分析和資料。 其中會提供有關您的個別傳遞的效能、效益和成果的詳細資訊，為您提供全方位的概觀。
 
@@ -93,7 +99,7 @@ ht-degree: 38%
 >title="傳遞排除原因"
 >abstract="**排除的原因**&#x200B;圖表和資料表顯示傳遞準備期間遭拒訊息每個規則的劃分。"
 
-**[!UICONTROL 排除的原因]**&#x200B;圖表和資料表顯示傳遞準備期間遭拒訊息每個規則的劃分。 排除規則在[Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hant#email-error-types){_blank}中有詳細說明。
+**[!UICONTROL 排除的原因]**&#x200B;圖表和資料表顯示傳遞準備期間遭拒訊息每個規則的劃分。 排除規則在[Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){_blank}中有詳細說明。
 
 ![排除圖表與資料表起因的熒幕擷圖](assets/reporting_email_3.png){zoomable="yes"}{align="center" zoomable="yes"}
 
@@ -169,9 +175,9 @@ ht-degree: 38%
 >title="依類型的錯誤劃分"
 >abstract="**依類型的錯誤劃分**&#x200B;表格提供每種錯誤類型發生次數的全面劃分。"
 
-每個型別&#x200B;**資料表和圖表的**&#x200B;錯誤劃分包含錯誤型別的可用資料。 量度詳情如下。
+每個型別&#x200B;]**資料表和圖表的**[!UICONTROL &#x200B;錯誤劃分包含錯誤型別的可用資料。 量度詳情如下。
 
-此報告中顯示的錯誤會觸發隔離程式。 如需隔離管理的詳細資訊，請參閱[Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html?lang=zh-Hant){target="_blank"}。
+此報告中顯示的錯誤會觸發隔離程式。 如需隔離管理的詳細資訊，請參閱[Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html){target="_blank"}。
 
 ![每個型別錯誤劃分的熒幕擷圖](assets/campaign_report_email_6.png){zoomable="yes"}{align="left" zoomable="yes"}
 
@@ -205,7 +211,7 @@ ht-degree: 38%
 >title="依網域的錯誤劃分"
 >abstract="**依網域的錯誤劃分** 表格根據所使用網域提供每種錯誤發生次數的全面劃分。"
 
-每個網域&#x200B;**表格和圖形的**&#x200B;錯誤劃分會顯示每個網域可能遇到的錯誤的可用資料。
+每個網域&#x200B;]**表格和圖形的**[!UICONTROL &#x200B;錯誤劃分會顯示每個網域可能遇到的錯誤的可用資料。
 
 ![每個網域的錯誤劃分熒幕擷圖](assets/campaign_report_email_6.1.png){zoomable="yes"}{align="left" zoomable="yes"}
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '290'
-ht-degree: 8%
+source-wordcount: '324'
+ht-degree: 7%
 ---
 # 退回摘要{#bounce-summary}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何尋找五個具有最多隔離的傳送、解譯退信原因，以及依收件者網域分析傳送問題，以便您調查已傳送行銷活動中的傳送錯誤。
+
+>[!ENDSHADEBOX]
 
 此報表詳細說明傳送期間遇到的整體硬式和軟式錯誤，以及自動處理退信。
 

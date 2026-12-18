@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 13%
+source-wordcount: '570'
+ht-degree: 12%
 ---
 # 使用 JavaScript 程式碼 {#javascript-codes}
 
@@ -31,6 +31,12 @@ ht-degree: 13%
 >id="acw_javascript_codes_create"
 >title="建立 JavaScript 程式碼"
 >abstract="定義 JavaScript 程式碼的命名空間、名稱和標籤，然後使用可用於條件判斷和日期格式化的預先定義函式編寫其內容。 命名空間和名稱在建立完成後即無法修改。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用JavaScript程式碼作為可重複使用的函式、建立具有名稱空間和內容的程式碼，以及在工作流程中載入程式庫和參考函式，以便您可以跨工作流程重複使用邏輯。
+
+>[!ENDSHADEBOX]
 
 ## 關於JavaScript程式碼 {#about}
 

@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Metadata
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 43%
+source-wordcount: '235'
+ht-degree: 36%
 ---
 # 建立電子郵件的文字版本 {#text-version-email}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將[!UICONTROL 純文字]的電子郵件Designer同步處理與HTML內容搭配使用，然後停用[!UICONTROL 與HTML同步]以獨立編輯文字版本，此版本在HTML內容無法顯示時使用。
+
+>[!ENDSHADEBOX]
 
 建議建立電子郵件內文的文字版本，當 HTML 內容無法顯示時可使用。
 
@@ -47,4 +53,4 @@ ht-degree: 43%
 >
 >* 在&#x200B;**[!UICONTROL 純文字]**&#x200B;檢視中所做的變更不會反映在HTML檢視中。
 >
->* 如果您在更新純文字內容後重新啟用「與HTML同步」**&#x200B;**&#x200B;選項，您的變更將會遺失，並以HTML版本產生的文字內容取代。
+>* 如果您在更新純文字內容後重新啟用「與HTML同步」****&#x200B;選項，您的變更將會遺失，並以HTML版本產生的文字內容取代。

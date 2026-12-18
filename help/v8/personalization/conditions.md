@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1072'
-ht-degree: 6%
+source-wordcount: '1115'
+ht-degree: 5%
 ---
 # 建立條件內容 {#add-conditions}
 
@@ -40,6 +40,12 @@ ht-degree: 6%
 >id="acw_conditional_content"
 >title="新增條件內容"
 >abstract="設定條件內容欄位，以根據收件者的設定檔資料建立進階的動態個人化。 在滿足特定條件時，會更換訊息內容中的文字區塊、連結、主題行和/或影像。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用設定檔資料來驅動條件式內容、在運算式編輯器中建立語言型條件，以及使用專用的產生器定義電子郵件內容變體，讓每位收件者都能自動看到與其相關的文字區塊和影像。
+
+>[!ENDSHADEBOX]
 
 ## 開始使用條件式內容 {#gs}
 
@@ -116,7 +122,7 @@ ht-degree: 6%
 
 1. 建立或開啟電子郵件傳遞、編輯其內容，然後按一下&#x200B;**[!UICONTROL 編輯電子郵件內文]**&#x200B;按鈕以開啟電子郵件設計工作區。
 
-1. 選取內容元件，然後按一下&#x200B;**[!UICONTROL 啟用條件式內容]**&#x200B;圖示。
+1. Select內容元件，然後按一下&#x200B;**[!UICONTROL 啟用條件式內容]**&#x200B;圖示。
 
    ![在電子郵件設計工具中顯示[啟用條件式內容]圖示的熒幕擷圖。](assets/condition-email-enable.png){zoomable="yes"}{width="800" align="center"}
 

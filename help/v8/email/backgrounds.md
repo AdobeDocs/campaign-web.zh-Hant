@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 43%
+source-wordcount: '407'
+ht-degree: 39%
 ---
 # 個人化您的電子郵件背景 {#backgrounds}
 
@@ -22,6 +22,12 @@ ht-degree: 43%
 >id="ac_edition_backgroundimage"
 >title="背景設定"
 >abstract="您可以將內容的背景顏色或背景影像個人化。 請注意，並非所有的電子郵件用戶端都支援背景影像。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在電子郵件Designer中遵循背景樣式建議、設定電子郵件內文和結構的顏色，以及在欄層級新增背景影像或顏色，以便您個人化電子郵件的外觀。
+
+>[!ENDSHADEBOX]
 
 使用電子郵件Designer設定背景時，Adobe建議下列事項：
 
@@ -31,7 +37,7 @@ ht-degree: 43%
 
 以下是您可以使用的可用背景設定：
 
-* 設定整個電子郵件的&#x200B;**[!UICONTROL 背景顏色]**。 在可從左窗格存取的導覽樹狀結構中選取內文設定。
+* 設定整個電子郵件的&#x200B;**[!UICONTROL 背景顏色]**。 Select可從左窗格存取導覽樹狀結構中的內文設定。
 
   ![設定整個電子郵件內文的背景色彩，可透過導覽樹狀結構存取。](assets/background_1.png){zoomable="yes"}
 
@@ -46,12 +52,12 @@ ht-degree: 43%
   >[!NOTE]
   >請勿設定檢視區背景顏色，因為它可能會隱藏結構背景顏色。
 
-* 為結構元件的內容設定&#x200B;**[!UICONTROL 背景影像]**。 選擇影像使用&#x200B;**[!UICONTROL 選取資產]**、**[!UICONTROL 匯入媒體]**&#x200B;或&#x200B;**[!UICONTROL 匯入公用資源]**。 [了解更多](content-components.md#image)
+* 為結構元件的內容設定&#x200B;**[!UICONTROL 背景影像]**。 選擇影像使用&#x200B;**[!UICONTROL Select資產]**、**[!UICONTROL 匯入媒體]**&#x200B;或&#x200B;**[!UICONTROL 匯入公用資源]**。 [了解更多](content-components.md#image)
 
   ![新增背景影像至特定結構元件的內容。](assets/background_4.png){zoomable="yes"}
 
   >[!NOTE]
-  >某些電子郵件程式不支援背景影像。 若不支援，則改用列背景顏色。 選取適當的後援背景顏色，以防影像無法顯示。
+  >某些電子郵件程式不支援背景影像。 若不支援，則改用列背景顏色。 Select為適當的後援背景顏色，以防止影像無法顯示。
 
 * 在欄層級設定背景顏色。
 

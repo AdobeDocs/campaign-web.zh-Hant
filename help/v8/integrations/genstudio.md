@@ -27,10 +27,10 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '562'
-ht-degree: 7%
+source-wordcount: '596'
+ht-degree: 6%
 ---
 # 使用 GenStudio for Performance Marketing {#genstudio}
 
@@ -39,9 +39,15 @@ ht-degree: 7%
 >title="使用以 GenStudio 建置的範本"
 >abstract="由於與 Adobe GenStudio for Performance Marketing 緊密整合，您可以輕鬆匯入透過 Adobe AI 技術增強的 GenStudio 範本。"
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何與[!DNL GenStudio for Performance Marketing]整合、從[!DNL Adobe Campaign]匯出HTML範本，以及將產生的電子郵件變數匯入傳遞中，以便技術和效能行銷人員可以合作處理品牌上的電子郵件。
+
+>[!ENDSHADEBOX]
+
 ## 開始使用GenStudio {#gs-genstudio}
 
-[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/zh-hant/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"}是創作AI優先的應用程式，可讓行銷團隊建立自己的廣告和電子郵件，以推動具影響力、個人化的行銷活動，符合您的品牌標準並遵守您的企業政策。 善用Adobe AI技術，提供一套完整的工具，簡化內容建立及管理的複雜性，讓創意人員可專注在創新上。
+[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"}是創作AI優先的應用程式，可讓行銷團隊建立自己的廣告和電子郵件，以推動具影響力、個人化的行銷活動，符合您的品牌標準並遵守您的企業政策。 善用Adobe AI技術，提供一套完整的工具，簡化內容建立及管理的複雜性，讓創意人員可專注在創新上。
 
 >[!AVAILABILITY]
 >
@@ -51,7 +57,7 @@ ht-degree: 7%
 
 >[!INFO]
 >
->若要更進一步，請檢視此[總覽](https://business.adobe.com/tw/products/genstudio-for-performance-marketing.html#watch-overview){target="_blank"}以及[!DNL Adobe GenStudio for Performance Marketing]的[示範](https://business.adobe.com/tw/products/genstudio-for-performance-marketing.html#demo){target="_blank"}。
+>若要更進一步，請檢視此[總覽](https://business.adobe.com/products/genstudio-for-performance-marketing.html#watch-overview){target="_blank"}以及[!DNL Adobe GenStudio for Performance Marketing]的[示範](https://business.adobe.com/products/genstudio-for-performance-marketing.html#demo){target="_blank"}。
 
 ## 在Adobe Campaign中使用GenStudio功能 {#use-genstudio}
 
@@ -75,13 +81,13 @@ ht-degree: 7%
 
    >[!NOTE]
    >
-   >在[HTML使用手冊](https://experienceleague.adobe.com/zh-hant/docs/genstudio-for-performance-marketing/user-guide/content/templates/use-templates#templates-from-ajo-and-marketo){target="_blank"}專屬區段中，瞭解如何將Adobe GenStudio for Performance Marketing範本上傳至[!DNL GenStudio]。<!--GenStudio doc to be updated with Campaign-->
+   >在[HTML使用手冊](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/content/templates/use-templates#templates-from-ajo-and-marketo){target="_blank"}專屬區段中，瞭解如何將Adobe GenStudio for Performance Marketing範本上傳至[!DNL GenStudio]。<!--GenStudio doc to be updated with Campaign-->
 
 1. 在GenStudio中，使用此範本建立具有AI提示的多個電子郵件變體並儲存。
 
    >[!NOTE]
    >
-   >瞭解如何在GenStudio專屬的[區段](https://experienceleague.adobe.com/zh-hant/docs/genstudio-for-performance-marketing/user-guide/create/create-email-experience){target="_blank"}中建立電子郵件體驗。
+   >瞭解如何在GenStudio專屬的[區段](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/create/create-email-experience){target="_blank"}中建立電子郵件體驗。
 
 ### 在Adobe Campaign中善用GenStudio體驗 {#leverage-genstudio-experiences}
 
@@ -99,11 +105,11 @@ ht-degree: 7%
 
    <!--![](assets/genstudio-filter-experiences.png){zoomable="yes"}-->
 
-1. 選取體驗並按一下&#x200B;**[!UICONTROL 使用]**。
+1. Select體驗並按一下&#x200B;**[!UICONTROL 使用]**。
 
    ![](assets/genstudio-use-experience.png){zoomable="yes"}
 
-1. 選取您要匯入GenStudio體驗的資料夾。
+1. Select您要匯入GenStudio體驗的資料夾。
 
    ![](assets/genstudio-choose-destination.png){zoomable="yes"}
 
@@ -113,7 +119,7 @@ ht-degree: 7%
 
    >[!NOTE]
    >
-   >從 [!DNL Adobe Campaign] 範本[&#128279;](#export-from-ajo-to-genstudio)建立的GenStudio體驗會直接匯入電子郵件Designer。 未使用[!DNL Adobe Campaign]範本建立的GenStudio體驗已匯入至[相容性模式](../email/existing-content.md)。
+   >從 [!DNL Adobe Campaign] 範本](#export-from-ajo-to-genstudio)建立的GenStudio體驗[會直接匯入電子郵件Designer。 未使用[!DNL Adobe Campaign]範本建立的GenStudio體驗已匯入至[相容性模式](../email/existing-content.md)。
 
    使用[電子郵件內容編輯工具](../email/create-email-content.md)和[個人化欄位](../personalization/personalize.md)，依需要編輯您的電子郵件。 儲存您的內容。
 
@@ -125,6 +131,6 @@ ht-degree: 7%
 
 Discover the process of exporting an email template from Adobe Campaign to GenStudio for Performance Marketing, crafting brand-compliant emails using the template in GenStudio, and importing them seamlessly back into Adobe Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3456060/?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3456038/?quality=12)
 TO REPLACE WITH CAMPAIGN VIDEO WHEN/IF RELEASED
 -->

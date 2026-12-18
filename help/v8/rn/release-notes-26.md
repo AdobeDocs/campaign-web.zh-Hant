@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2251'
-ht-degree: 100%
+source-wordcount: '2286'
+ht-degree: 98%
 ---
 # 2026 年發行說明 {#2026-release}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用2026 Adobe Campaign網頁使用者介面更新，從核准工作流程活動、開啟追蹤控制項和專用程式清單檢視開始，以從每個版本受益。
+
+>[!ENDSHADEBOX]
 
 此頁面列出了 **2026 年版本**&#x200B;的所有變更和改進。 最新的發行說明請前往[此頁面](release-notes.md)查閱。
 

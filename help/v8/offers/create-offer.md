@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1057'
+source-wordcount: '1094'
 ht-degree: 3%
 ---
 # 建立及發佈產品建議 {#create-offer}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取優惠方案目錄、建立具備資格和內容的優惠方案、預覽、核准和部署優惠方案，以及將其用於傳遞，以便您可以向收件者呈現相關主張。
+
+>[!ENDSHADEBOX]
 
 **優惠方案**&#x200B;是個別主張，有其自己的適用期間、目標篩選器、權重和內容。 優惠方案會透過&#x200B;**類別**&#x200B;在優惠方案目錄中組織，並透過&#x200B;**優惠方案空間**&#x200B;呈現給收件者。
 
@@ -41,11 +47,11 @@ ht-degree: 3%
 
 1. 在選件清單中，按一下&#x200B;**[!UICONTROL 建立選件]**。
 
-1. 選取&#x200B;**[!UICONTROL 範本]**&#x200B;以從中建立優惠（例如，空白優惠或匿名優惠範本）。
+1. Select要從其中建立優惠方案的&#x200B;**[!UICONTROL 範本]** （例如，空白優惠方案或匿名優惠方案範本）。
 
    ![顯示優惠方案建立的熒幕擷圖。](assets/offers-offer-1.png){zoomable="yes"}
 
-1. 輸入&#x200B;**[!UICONTROL 標籤]**，並選擇性地使用指派給&#x200B;**的**&#x200B;將優惠指派給運運算元，和/或輸入&#x200B;**[!UICONTROL 優惠代碼]**。
+1. 輸入&#x200B;**[!UICONTROL 標籤]**，並選擇性地使用指派給&#x200B;]**的**[!UICONTROL &#x200B;將優惠指派給運運算元，和/或輸入&#x200B;**[!UICONTROL 優惠代碼]**。
 
 1. 展開&#x200B;**[!UICONTROL 其他選項]**&#x200B;以編輯自動產生的&#x200B;**[!UICONTROL 內部名稱]**、選取儲存選件的&#x200B;**[!UICONTROL 類別]**，或新增說明。 此步驟為選填。
 
@@ -67,13 +73,13 @@ ht-degree: 3%
   >
   >考量資格期間與父類別的交集：即使優惠方案自己的排程較寬，也只會在其父類別也符合資格時顯示優惠方案。
 
-* **[!UICONTROL 目標上的篩選器]** — 按一下&#x200B;**[!UICONTROL 建立篩選器]**&#x200B;以開啟規則產生器，並將選件限制在特定對象。 將篩選器保留為空白，讓優惠方案符合整個環境對象的資格。 若要重複使用在平台層級宣告的&#x200B;**預先定義的篩選器**，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html?lang=zh-Hant){target="_blank"}。 預先定義的篩選器是從使用者端主控台建立。
+* **[!UICONTROL 目標上的篩選器]** — 按一下&#x200B;**[!UICONTROL 建立篩選器]**&#x200B;以開啟規則產生器，並將選件限制在特定對象。 將篩選器保留為空白，讓優惠方案符合整個環境對象的資格。 若要重複使用在平台層級宣告的&#x200B;**預先定義的篩選器**，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html){target="_blank"}。 預先定義的篩選器是從使用者端主控台建立。
 
 * **[!UICONTROL 管理優惠方案權重]** — 按一下&#x200B;**[!UICONTROL 顯示優惠方案權重]**，然後按一下&#x200B;**[!UICONTROL 新增權重]**，以便在多個優惠方案同時符合資格時影響優惠方案的優先順序。 每個權重都有開始日期、結束日期及選擇性篩選器。
 
 >[!NOTE]
 >
->優惠方案引擎會降低權重來排序合適的優惠方案，並先傳回最高加權建議。 選擇邏輯（稱為&#x200B;**套利**）也會考慮在上層類別和環境上設定的適用規則和權重。 在[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html?lang=zh-Hant){target="_blank"}中進一步瞭解套利原則。
+>優惠方案引擎會降低權重來排序合適的優惠方案，並先傳回最高加權建議。 選擇邏輯（稱為&#x200B;**套利**）也會考慮在上層類別和環境上設定的適用規則和權重。 在[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html){target="_blank"}中進一步瞭解套利原則。
 
 ### 定義內容 {#content}
 
@@ -97,7 +103,7 @@ ht-degree: 3%
 
    ![顯示優惠預覽的熒幕擷圖。](assets/offers-offer-3.png){zoomable="yes"}
 
-1. 選取目標設定檔，並選取預覽應針對的優惠方案空間（若相關）。
+1. Select目標設定檔，以及（若相關）預覽應針對的優惠方案空間。
 
    在優惠方案空間上定義的演算函式會套用至優惠方案內容，且產生的表示會隨即顯示。
 
@@ -143,5 +149,5 @@ ht-degree: 3%
 
 當優惠方案上線時，您可以從任何將目標鎖定於相符優惠方案空間的傳送中選取。 瞭解如何在[新增優惠到您的訊息](../msg/offers.md)中設定傳遞中的優惠。
 
-如需完整的傳出傳送整合，包括如何建立引擎呼叫以及如何將追蹤套用至選件連結，請參閱傳出傳送[&#128279;](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html?lang=zh-Hant){target="_blank"}中的Campaign v8檔案選件。
+如需完整的傳出傳送整合，包括如何建立引擎呼叫以及如何將追蹤套用至選件連結，請參閱傳出傳送](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html){target="_blank"}中的[Campaign v8檔案選件。
 

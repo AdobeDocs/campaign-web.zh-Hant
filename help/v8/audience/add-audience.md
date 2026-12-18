@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 18%
+source-wordcount: '416'
+ht-degree: 17%
 ---
 # 選取現有客群 {#add-audience}
 
@@ -25,6 +25,12 @@ ht-degree: 18%
 >id="acw_deliveries_email_audience_select"
 >title="選取現有客群"
 >abstract="瀏覽清單以選取現有對象。 使用「顯示篩選器」圖示篩選清單，或選取特定資料夾。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何為傳遞選擇現有對象、使用資料夾選取和篩選器縮小清單範圍，以及檢閱目標母體，以便您定義接收訊息的人員。
+
+>[!ENDSHADEBOX]
 
 本節說明在定義傳送的目標母體時，如何選取現有的對象。 定義傳送的主要目標時，您也可以：
 * [使用查詢模組化工具建置一次性對象](one-time-audience.md)。
@@ -34,9 +40,9 @@ ht-degree: 18%
 
 若要為您的訊息選取現有客群，請依照以下步驟進行：
 
-1. 從傳遞建立助理的&#x200B;**對象**&#x200B;區段中，按一下&#x200B;**[!UICONTROL 選取對象]**&#x200B;按鈕，然後選擇&#x200B;**[!UICONTROL 選取對象]**。
+1. 從傳遞建立助理的&#x200B;**對象**&#x200B;區段中，按一下&#x200B;**[!UICONTROL Select對象]**&#x200B;按鈕，然後選擇&#x200B;**[!UICONTROL Select對象]**。
 
-   [此熒幕擷圖顯示傳遞建立助理中的&#x200B;**選取對象**&#x200B;按鈕。](assets/create-audience.png){zoomable="yes"}
+   [此熒幕擷圖顯示傳遞建立助理中的&#x200B;**Select對象**&#x200B;按鈕。](assets/create-audience.png){zoomable="yes"}
 
 1. 此畫面會顯示目前資料夾的所有現有對象。
 
@@ -46,7 +52,7 @@ ht-degree: 18%
 
    [此熒幕擷圖顯示已選取AEP Audiences資料夾的篩選區段。](assets/select-audience-folder.png){zoomable="yes"}
 
-1. 篩選區段可讓您存取篩選選項，以調整對象清單。 若要這麼做，請按一下[新增規則] **&#x200B;**&#x200B;以存取查詢模型工具，讓您為對象清單建立進階篩選器。 [瞭解如何使用查詢模型工具](../query/query-modeler-overview.md)
+1. 篩選區段可讓您存取篩選選項，以調整對象清單。 若要這麼做，請按一下[新增規則] ****&#x200B;以存取查詢模型工具，讓您為對象清單建立進階篩選器。 [瞭解如何使用查詢模型工具](../query/query-modeler-overview.md)
 
    例如，您可以定義規則以篩選對象的來源，如下所示：
 

@@ -16,18 +16,24 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 18%
+source-wordcount: '1367'
+ht-degree: 17%
 ---
 # 建立異動訊息
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立異動訊息範本、建立連結至事件型別的訊息，以及新增優惠，以便在觸發事件時自動傳送個人化訊息。
+
+>[!ENDSHADEBOX]
 
 在交易式訊息中，事件會觸發個人化訊息的傳送。 若要啟用此功能，請為每個事件型別建立訊息範本。 這些範本包含個人化交易式訊息的所有必要資訊。
 
 ## 建立異動訊息範本 {#transactional-template}
 
-在Campaign Web使用者介面中，交易式訊息設定的第一步是建立範本或直接建立訊息。 這與使用者端主控台[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/real-time/transactional)上的異動訊息組態不同。
+在Campaign Web使用者介面中，交易式訊息設定的第一步是建立範本或直接建立訊息。 這與使用者端主控台](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/real-time/transactional)上的[異動訊息組態不同。
 
 交易式訊息範本可用於在設定檔收到的傳送內容到達最終對象之前進行預覽。 例如，管理員可以設定並設定範本，讓行銷使用者可以隨時使用。
 
@@ -77,7 +83,7 @@ ht-degree: 18%
 * **[!UICONTROL 執行資料夾]**，在執行後儲存郵件。
 * **[!UICONTROL 傳遞代碼]**，如有需要，此代碼可協助識別要報告的訊息。
 * **[!UICONTROL 描述]**。
-* **[!UICONTROL Nature]**，這是您傳送的性質，列於列舉&#x200B;*deliveryNature*&#x200B;中。 [進一步瞭解列舉](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/config/configuration/ui-settings#enumerations)。
+* **[!UICONTROL Nature]**，這是您傳送的性質，列於列舉&#x200B;*deliveryNature*&#x200B;中。 [進一步瞭解列舉](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/configuration/ui-settings#enumerations)。
 
 ![顯示異動訊息範本之屬性區段的熒幕擷圖。](assets/template-properties.png){zoomable="yes"}
 

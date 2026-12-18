@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 39%
+source-wordcount: '611'
+ht-degree: 37%
 ---
 # 推播傳遞報告 {#push-report}
 
@@ -27,6 +27,12 @@ ht-degree: 39%
 >id="acw_delivery_reporting_sending_push"
 >title="報告傳送"
 >abstract="報告中的「**傳送**」標籤可讓您深入了解訪客與您傳遞的互動，以及他們可能遇到的任何潛在錯誤。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取推播傳遞概述量度、分析目標母體以及解譯整體統計資料，以便您可以追蹤個別傳遞的成功通知、錯誤和隔離。
+
+>[!ENDSHADEBOX]
 
 **推播傳遞報告**&#x200B;提供推播通道的完整概觀，提供廣泛的深入分析和特定資料。 它提供關於每個傳送的效能、有效性和結果的全面資訊。
 
@@ -96,7 +102,7 @@ ht-degree: 39%
 >title="推播排除"
 >abstract="**「排除」**&#x200B;圖表和表格顯示多種原因，禁止從目標設定檔中排除的使用者設定檔接收訊息。"
 
-**[!UICONTROL 「排除」]**&#x200B;圖表和表格顯示多種原因，禁止從目標設定檔中排除的使用者設定檔接收訊息。 排除規則在[Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hant#push-error-types){_blank}中有詳細說明。
+**[!UICONTROL 「排除」]**&#x200B;圖表和表格顯示多種原因，禁止從目標設定檔中排除的使用者設定檔接收訊息。 排除規則在[Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){_blank}中有詳細說明。
 
 ![此熒幕擷圖顯示排除專案圖表和表格，這些圖表和表格會顯示排除的使用者設定檔無法接收訊息的原因。](assets/reporting_push_6.png){zoomable="yes"}
 

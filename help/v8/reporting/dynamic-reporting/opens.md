@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '67'
-ht-degree: 52%
+source-wordcount: '102'
+ht-degree: 34%
 ---
 # 開啟次數{#opens}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何尋找檢視次數最多的傳遞收件者，依瀏覽器、裝置、平台和網域分析電子郵件開啟次數，並依傳遞的訊息使用[!UICONTROL 前5]個傳遞次數來檢視開啟的磁碟機。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 「開啟」]**&#x200B;報表可識別最多收件者檢視的交付項目。
 

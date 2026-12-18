@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '966'
-ht-degree: 32%
+source-wordcount: '1003'
+ht-degree: 31%
 ---
 # JavaScript 程式碼 {#javascript-code}
 
@@ -45,6 +45,12 @@ ht-degree: 32%
 >id="acw_orchestration_javascript_processerrors"
 >title="處理錯誤"
 >abstract="切換「**[!UICONTROL 處理錯誤]**」選項可將在指令碼執行期間發生的錯誤保留在額外的輸出轉變。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在工作流程中執行JavaScript、設定進階程式碼活動，並遵循初始化母體型變數或根據變數值啟用轉變的範例，以將自訂邏輯新增至工作流程。
+
+>[!ENDSHADEBOX]
 
 **JavaScript程式碼**&#x200B;活動是&#x200B;**資料管理**&#x200B;活動。 使用此活動可在工作流程內容中執行JavaScript指令碼。 這可讓您從資料庫收集資訊，或執行其他複雜的作業。
 
@@ -82,7 +88,7 @@ ht-degree: 32%
 
 若要設定進階JavaScript程式碼活動，請遵循下列步驟：
 
-1. 選取&#x200B;**進階**&#x200B;型別，然後設定要執行的程式碼片段：
+1. Select **進階**&#x200B;型別，然後設定要執行的程式碼片段：
 
    * 按一下&#x200B;**[!UICONTROL 編輯第一次呼叫代碼]**&#x200B;以定義要在第一次呼叫期間執行的指令碼。
    * 按一下&#x200B;**[!UICONTROL 編輯下一個呼叫代碼]**&#x200B;以定義要在後續工作流程呼叫期間執行的指令碼。 （選擇性）

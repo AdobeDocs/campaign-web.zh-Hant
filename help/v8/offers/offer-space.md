@@ -16,16 +16,22 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
+source-wordcount: '958'
 ht-degree: 1%
 ---
 # 建立及管理產品建議空間 {#offer-space}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立或修改優惠方案空間、定義其內容欄位和演算函式，然後部署和預覽，以便您可以控制向連絡人公開優惠方案的位置和方式。
+
+>[!ENDSHADEBOX]
+
 **優惠方案空間**&#x200B;定義優惠方案向連絡人公開的位置和方式：它使用哪個管道（電子郵件、直接郵件、簡訊、傳入網路等）、優惠方案可以使用哪些內容欄位，以及如何建立最終呈現。 單一環境可包含多個選件空間 — 每個展示點各一個。
 
-優惠方案空間本身不是管道。 它代表優惠方案在頻道上顯示的特定位置。 相同網頁上的兩個橫幅通常會對應至兩個不同的優惠方案空間。 如需完整的概念模型，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=zh-Hant){target="_blank"}。
+優惠方案空間本身不是管道。 它代表優惠方案在頻道上顯示的特定位置。 相同網頁上的兩個橫幅通常會對應至兩個不同的優惠方案空間。 如需完整的概念模型，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html){target="_blank"}。
 
 ## 建立或修改優惠方案空間{#create-offer-space}
 
@@ -42,8 +48,8 @@ ht-degree: 1%
 本節可讓您：
 
 * 輸入優惠方案空間的&#x200B;**[!UICONTROL 標籤]**。
-* 選取符合說明點（電子郵件、直接郵件、簡訊、網頁等）的&#x200B;**[!UICONTROL 頻道]**。
-* 如果此優惠方案空間除了大量傳遞呼叫外，還必須支援對優惠方案引擎的單一（即時、單一優惠）呼叫，請選取&#x200B;**[!UICONTROL 啟用單一模式]**。
+* Select符合說明點（電子郵件、直接郵件、簡訊、網頁等）的&#x200B;**[!UICONTROL 管道]**。
+* 如果此優惠方案空間除了大量傳遞呼叫外，還必須支援對優惠方案引擎的單一（即時、單一優惠方案）呼叫，Select **[!UICONTROL 啟用單一模式]**。
 
 ### 定義內容欄位 {#content-fields}
 
@@ -61,7 +67,7 @@ ht-degree: 1%
 
 轉譯函式會從內容欄位建立最終優惠方案表示方式。 您可以選擇預設呈現（只輸出原樣內容）或是將欄位與HTML、XML或文字結合的自訂函式。
 
-選取&#x200B;**[!UICONTROL HTML轉譯]**、**[!UICONTROL XML轉譯]**&#x200B;或&#x200B;**[!UICONTROL 文字轉譯]**&#x200B;索引標籤，並啟用&#x200B;**[!UICONTROL 多載轉譯函式]**&#x200B;以啟動它。
+Select **[!UICONTROL HTML轉譯]**、**[!UICONTROL XML轉譯]**&#x200B;或&#x200B;**[!UICONTROL 文字轉譯]**&#x200B;索引標籤，並啟用&#x200B;**[!UICONTROL 多載轉譯函式]**&#x200B;以啟動它。
 
 使用運算式編輯器來編寫演算函式。 您可以參照[運算式編輯器](../query/expression-editor.md)中定義的內容欄位、選件屬性及任何函式。
 
@@ -79,23 +85,23 @@ ht-degree: 1%
 
 * 接受時&#x200B;**[!UICONTROL 狀態]** — 收件者與優惠方案互動時套用的狀態（通常是&#x200B;**[!UICONTROL 已接受]**）。
 
-可用的狀態值符合使用者端主控台使用的清單。 如需詳細資訊，請參閱主控台檔案中的[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=zh-Hant#offer-proposition-statuses){target="_blank"}。
+可用的狀態值符合使用者端主控台使用的清單。 如需詳細資訊，請參閱主控台檔案中的[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html#offer-proposition-statuses){target="_blank"}。
 
 <!--
 >[!NOTE]
 >
->Status updates run asynchronously through the tracking workflow. For an outbound delivery containing a tracked link, the status of the proposition is automatically switched to **[!UICONTROL Presented]** when the delivery reaches the **[!UICONTROL Sent]** state. To trigger the **[!UICONTROL Interested]** status from a click, add the `_urlType="11"` attribute to the link. The full **inbound interaction** URL syntax (for example to apply the **[!UICONTROL Rejected]** status from a web app) must be configured in the client console — see [Inbound interaction status update](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=zh-Hant#configuring-the-status-when-the-proposition-is-accepted){target="_blank"}.
+>Status updates run asynchronously through the tracking workflow. For an outbound delivery containing a tracked link, the status of the proposition is automatically switched to **[!UICONTROL Presented]** when the delivery reaches the **[!UICONTROL Sent]** state. To trigger the **[!UICONTROL Interested]** status from a click, add the `_urlType="11"` attribute to the link. The full **inbound interaction** URL syntax (for example to apply the **[!UICONTROL Rejected]** status from a web app) must be configured in the client console — see [Inbound interaction status update](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html#configuring-the-status-when-the-proposition-is-accepted){target="_blank"}.
 -->
 
 ### 設定進階設定 {#advanced}
 
-此區段可讓您定義&#x200B;**[!UICONTROL 目標識別]**。 按一下[新增]&#x200B;**&#x200B;**&#x200B;並選取一或多個&#x200B;**[!UICONTROL 收件者]**&#x200B;屬性，或按一下[編輯運算式]&#x200B;**[!UICONTROL 以定義自訂運算式]**。 此設定對於基本優惠方案空間為選用。 如需其完整參考資料和行為，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=zh-Hant){target="_blank"}。
+此區段可讓您定義&#x200B;**[!UICONTROL 目標識別]**。 按一下[新增]****&#x200B;並選取一或多個&#x200B;**[!UICONTROL 收件者]**&#x200B;屬性，或按一下[編輯運算式]**[!UICONTROL 以定義自訂運算式]**。 此設定對於基本優惠方案空間為選用。 如需其完整參考資料和行為，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html){target="_blank"}。
 
-在&#x200B;**傳入Web頻道**&#x200B;上建立的優惠方案空間，也需要設定網站以顯示優惠方案並呼叫優惠方案引擎。 這項整合是在使用者端主控台中執行 — 請參閱[即時提供優惠方案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-present-offers.html?lang=zh-Hant){target="_blank"}和[在Campaign v8檔案中設定優惠方案引擎整合](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-integration.html?lang=zh-Hant){target="_blank"}。
+在&#x200B;**傳入Web頻道**&#x200B;上建立的優惠方案空間，也需要設定網站以顯示優惠方案並呼叫優惠方案引擎。 這項整合是在使用者端主控台中執行 — 請參閱[即時提供優惠方案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-present-offers.html){target="_blank"}和[在Campaign v8檔案中設定優惠方案引擎整合](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-integration.html){target="_blank"}。
 
 ## 部署優惠方案空間 {#deploy}
 
-必須先部署優惠方案空間，才能用於傳遞。 儲存您的優惠方案空間，然後按一下[部署]。**&#x200B;** 部署的狀態會反映在優惠方案空間上。
+必須先部署優惠方案空間，才能用於傳遞。 儲存您的優惠方案空間，然後按一下[部署]。**** 部署的狀態會反映在優惠方案空間上。
 
 ![顯示優惠方案部署的熒幕擷圖。](assets/offers-space-2.png){zoomable="yes"}
 
@@ -107,7 +113,7 @@ ht-degree: 1%
 
    ![顯示優惠預覽的熒幕擷圖。](assets/offers-space-3.png){zoomable="yes"}
 
-1. 選取目標設定檔並執行預覽。 相符的選件會連同演算函式產生的表示一併傳回。
+1. Select目標設定檔並執行預覽。 相符的選件會連同演算函式產生的表示一併傳回。
 
 >[!NOTE]
 >

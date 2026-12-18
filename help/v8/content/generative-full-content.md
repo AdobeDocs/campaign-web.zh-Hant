@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1620'
+source-wordcount: '1660'
 ht-degree: 2%
 ---
 # 產生完整內容 {#generative-full-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign Web中產生電子郵件和登入頁面的文字和影像、調整產生的變化，以及建立推播通知的標題、訊息和影像，跨頻道提供完整的品牌內內容體驗。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -53,7 +59,7 @@ ht-degree: 2%
 
 開啟「產生內容」後，您現在可以設定產生設定，以建立符合您的品牌和促銷活動目標的內容。 自訂文字和影像引數、新增品牌資產，並提供提示以引導AI為您的受眾產生相關變數。
 
-1. 選取您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
+1. Select您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
 
 1. 說明您要在&#x200B;**[!UICONTROL 提示]**&#x200B;欄位中產生的內容，以微調內容。
 
@@ -85,7 +91,7 @@ ht-degree: 2%
 
    ![熒幕擷圖顯示Adobe Campaign Web中的品牌設定選項](assets/full-email-3.png){zoomable="yes"}
 
-1. 提示就緒後，請按一下[產生]。**&#x200B;**
+1. 提示就緒後，請按一下[產生]。****
 
 ### 精簡並完成 {#refine-finalize}
 
@@ -117,7 +123,7 @@ ht-degree: 2%
 
 1. 開啟&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;標籤，檢視您的內容如何與您的[品牌指南](brands.md)一致。
 
-1. 找到適當的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適當的內容後，請按一下&#x200B;**[!UICONTROL Select]**。
 
 1. 插入個人化欄位，以根據設定檔資料自訂您的內容。 然後，按一下&#x200B;**[!UICONTROL 模擬內容]**&#x200B;按鈕以控制呈現，並使用測試設定檔檢查個人化設定。 [了解更多](../preview-test/preview-content.md)
 
@@ -133,7 +139,7 @@ ht-degree: 2%
 
 若要使用AI產生推播通知的內容，請先設定推播傳送並開啟內容編輯器。 下列步驟將引導您準備傳送內容並存取產生內容工具。
 
-1. 建立及設定推播通知傳遞之後，請按一下[編輯內容]。**&#x200B;**
+1. 建立及設定推播通知傳遞之後，請按一下[編輯內容]。****
 
    如需設定推播傳遞的詳細資訊，請參閱[此頁面](../push/create-push.md)。
 
@@ -147,7 +153,7 @@ ht-degree: 2%
 
 存取「產生推播通知內容」後，您可以進行產生設定，以建立吸引人的行動內容。 定義您的文字和影像偏好設定、選取品牌資產，並使用提示產生推播通知變化，以吸引您的行動使用者。
 
-1. 選取您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
+1. Select您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
 
 1. 說明您要在&#x200B;**[!UICONTROL 提示]**&#x200B;欄位中產生的內容，以微調內容。
 
@@ -178,7 +184,7 @@ ht-degree: 2%
 
    先前上傳的檔案可在&#x200B;**[!UICONTROL 已上傳的參考內容]**&#x200B;下拉式清單中使用。 只需切換您要納入產生代的資產。
 
-1. 提示就緒後，請按一下[產生]。**&#x200B;**
+1. 提示就緒後，請按一下[產生]。****
 
 ### 精簡並完成 {#mobile-refine-finalize}
 
@@ -207,7 +213,7 @@ ht-degree: 2%
 
 1. 開啟&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;標籤，檢視您的內容如何與您的[品牌指南](brands.md)一致。
 
-1. 找到適當的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適當的內容後，請按一下&#x200B;**[!UICONTROL Select]**。
 
 1. 插入個人化欄位，以根據設定檔資料自訂您的電子郵件內容。 然後，按一下&#x200B;**[!UICONTROL 模擬內容]**&#x200B;按鈕以控制轉譯，並使用測試設定檔檢查個人化設定。 [了解更多](../preview-test/preview-content.md)
 
@@ -217,4 +223,4 @@ ht-degree: 2%
 
 瞭解如何使用AI產生完整的電子郵件內容、文字和影像。
 
->[!VIDEO](https://video.tv.adobe.com/v/3505102?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/3428984)

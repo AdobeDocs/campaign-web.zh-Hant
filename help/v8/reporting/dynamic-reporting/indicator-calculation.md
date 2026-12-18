@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 2%
+source-wordcount: '417'
+ht-degree: 1%
 ---
 # 指標計算{#indicator-calculation}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取不同計數的大致彙總、查閱電子郵件指標欄位名稱和公式，以及區分用於傳遞和參與率的分母，以便您能夠解釋報表中的結果。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

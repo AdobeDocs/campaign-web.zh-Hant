@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '23'
+source-wordcount: '63'
 ht-degree: 0%
 ---
 # 內容實驗使用案例 {#content-experiment-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign Web中對促銷主題行、call-to-action按鈕和寄件者設定套用A/B測試範例，以便您選擇適合每個目標的實驗設定並規劃成功的實驗。
+
+>[!ENDSHADEBOX]
 
 <!--
 This page provides practical examples and use cases for implementing content experiments with A/B testing in Adobe Campaign Web.

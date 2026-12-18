@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 22%
+source-wordcount: '658'
+ht-degree: 21%
 ---
 # 推播通道的全域報表 {#campaign-reports-push}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何跨通道讀取推播傳送摘要量度、分析目標對象資料及解譯傳送統計資料，以便您可以追蹤執行個體的成功通知、錯誤和隔離。
+
+>[!ENDSHADEBOX]
 
 全域報表為使用者提供管道層級的流量和參與量度的完整總覽。
 
@@ -94,7 +100,7 @@ ht-degree: 22%
 
 * **[!UICONTROL 新隔離]**：在傳送失敗（無效註冊、郵件拒絕、裝載錯誤及類似原因）之後被隔離的地址總數，與要傳送的郵件數相關。
 
-  推播通知錯誤型別列在[Adobe Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hant#push-error-types){target="_blank"}中。
+  推播通知錯誤型別列在[Adobe Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){target="_blank"}中。
 
 +++
 
@@ -107,7 +113,7 @@ ht-degree: 22%
 
 排除原因&#x200B;**[!UICONTROL 圖形與表格會顯示從目標設定檔中排除的使用者設定檔無法接收訊息的原因。]**
 
-推播通知錯誤型別列在[Adobe Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hant#push-error-types){target="_blank"}中。
+推播通知錯誤型別列在[Adobe Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){target="_blank"}中。
 
 ## 傳遞總處理能力 {#delivery-throughput-sms}
 

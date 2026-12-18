@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '537'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # 建立和發佈結構描述 {#create-publish}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立或擴充結構描述、定義熒幕版本，以及使用導覽專案發佈結構描述變更，讓您的自訂資料與資料庫同步化，並可在Adobe Campaign中存取。
+
+>[!ENDSHADEBOX]
 
 ## 建立和管理方案 {#create-schemas}
 
@@ -60,8 +66,8 @@ ht-degree: 1%
 
 1. 按一下結構描述詳細資料檢視中的&#x200B;**[!UICONTROL 熒幕版本]**&#x200B;按鈕以存取熒幕定義。
 
-1. 按一下&#x200B;**[!UICONTROL 自訂欄位清單]**&#x200B;表格上方的省略符號圖示，然後選擇&#x200B;**[!UICONTROL 選取屬性]**。
-1. 選取您要新增的自訂欄位並進行確認。
+1. 按一下&#x200B;**[!UICONTROL 自訂欄位清單]**&#x200B;表格上方的省略符號圖示，然後選擇&#x200B;**[!UICONTROL Select屬性]**。
+1. Select您要新增及確認的自訂欄位。
 
    ![結構描述建立對話方塊](assets/schemas-create4.png)
 
@@ -82,7 +88,7 @@ ht-degree: 1%
 
    ![顯示要套用之變更的結構描述發佈對話方塊](assets/schemas-publish1.png)
 
-1. 在清單中選取您要同步的結構描述。
+1. Select中，在清單中選取您要同步的結構描述。
 
    ![顯示要套用之變更的結構描述發佈對話方塊](assets/schemas-publish2.png)
 
@@ -100,7 +106,7 @@ ht-degree: 1%
 1. 導覽至&#x200B;**[!UICONTROL Explorer]**&#x200B;功能表，並選取您要放置自訂結構描述的資料夾。
 1. 按一下省略符號圖示，然後按一下&#x200B;**[!UICONTROL 建立新資料夾]**。
    ![自訂結構描述的導覽專案建立](assets/schemas-publish3.png)
-1. 新增標籤，並在&#x200B;**[!UICONTROL 資料夾型別]**&#x200B;欄位中選擇您的結構描述。
+1. 新增標籤，並在&#x200B;**[!UICONTROL 資料夾型別]**欄位中選擇您的結構描述。
    ![自訂結構描述的導覽專案建立](assets/schemas-publish5.png)
 1. 現在可從&#x200B;**[!UICONTROL 總管]**&#x200B;檢視存取自訂結構描述。
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 1%
+source-wordcount: '401'
+ht-degree: 0%
 ---
 # 預覽訊息內容。 {#preview-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[!UICONTROL 模擬內容]中選取設定檔、測試設定檔或推播訂閱者、檢閱個人化傳遞預覽，以及調整電子郵件訊息的案頭或行動顯示，以便在傳送內容之前先檢查您的內容。
+
+>[!ENDSHADEBOX]
 
 使用[!DNL Campaign]內容模擬功能，在傳送訊息之前預覽訊息內容。 此功能可讓您控制個人化，並檢查向收件者顯示訊息的方式。
 
@@ -31,7 +37,7 @@ ht-degree: 1%
 
    ![顯示模擬內容按鈕的影像](assets/simulate-button.png){zoomable="yes"}
 
-1. 選取要用於預覽內容的設定檔。 若要執行此動作，請按一下&#x200B;**[!UICONTROL 新增測試設定檔]**&#x200B;按鈕（適用於電子郵件和簡訊）或&#x200B;**[!UICONTROL 新增訂閱者]**&#x200B;按鈕（適用於推播通知）。
+1. Select用來預覽內容的設定檔。 若要執行此動作，請按一下&#x200B;**[!UICONTROL 新增測試設定檔]**&#x200B;按鈕（適用於電子郵件和簡訊）或&#x200B;**[!UICONTROL 新增訂閱者]**&#x200B;按鈕（適用於推播通知）。
 
 1. 結合設定檔和測試設定檔，以預覽您的電子郵件或簡訊訊息。
 
@@ -45,7 +51,7 @@ ht-degree: 1%
 
    ![顯示套用至測試設定檔之篩選器的影像](assets/simulate-test-profile-filter.png){zoomable="yes"}
 
-1. 按一下&#x200B;**[!UICONTROL 選取]**&#x200B;以確認您的選取。
+1. 按一下&#x200B;**[!UICONTROL Select]**&#x200B;以確認您的選擇。
 
    傳遞內容的預覽會顯示在&#x200B;**[!UICONTROL 模擬]**&#x200B;畫面的右窗格中。 個人化元素會取代為左側窗格中選取之設定檔的資料。
 

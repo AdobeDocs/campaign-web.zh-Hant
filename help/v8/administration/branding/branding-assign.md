@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '667'
-ht-degree: 13%
+source-wordcount: '701'
+ht-degree: 12%
 ---
 # 指派您的品牌 {#branding-assign}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將品牌連結至傳遞範本、將品牌指派至個別傳遞，以及檢查異動訊息的品牌，讓您的訊息使用已設定的品牌資料。
+
+>[!ENDSHADEBOX]
 
 ## 將品牌連結至範本 {#linking-a-brand-to-a-template}
 
@@ -58,13 +64,13 @@ ht-degree: 13%
 
 >[!TAB Adobe Campaign V8]
 
-若要建立傳遞範本，您可以複製內建範本、將現有傳遞轉換為範本或從頭開始建立傳遞範本。 [了解更多](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html?lang=zh-Hant)
+若要建立傳遞範本，您可以複製內建範本、將現有傳遞轉換為範本或從頭開始建立傳遞範本。 [了解更多](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html)
 
 建立範本後，您就可以將其連結至品牌。 操作步驟：
 
 1. 在Adobe Campaign總管中瀏覽至&#x200B;**[!UICONTROL 資源]** `>` **[!UICONTROL 範本]** `>` **[!UICONTROL 傳遞範本]**。
 
-1. 選取傳遞範本或複製現有範本。
+1. Select傳遞範本或複製現有範本。
 
    ![](assets/branding_assign_V8_1.png)
 
@@ -94,7 +100,7 @@ ht-degree: 13%
 
    ![](assets/branding_assign_web_4.png)
 
-1. 選取電子郵件或推播通知作為頻道，然後從清單中選擇傳遞範本。
+1. 以Select電子郵件或推播通知作為管道，並從清單中選擇傳遞範本。
 
 1. 按一下「**[!UICONTROL 建立傳遞]**」按鈕以確認。
 
@@ -106,7 +112,7 @@ ht-degree: 13%
 
    ![](assets/branding_assign_web_6.png)
 
-1. 選取您要連結至範本的品牌。
+1. Select您想要連結至範本的品牌。
 
    ![](assets/branding_assign_web_7.png)
 
@@ -122,7 +128,7 @@ ht-degree: 13%
 
    ![](assets/branding_assign_V8_4.png)
 
-1. 選取傳遞範本。
+1. Select傳遞範本。
 
 1. 存取您所選傳遞範本的&#x200B;**[!UICONTROL 屬性]**。
 

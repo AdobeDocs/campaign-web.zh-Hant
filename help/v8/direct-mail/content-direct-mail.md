@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 18%
+source-wordcount: '681'
+ht-degree: 17%
 ---
 # 設計摘取檔案 {#design-direct-mail}
 
@@ -35,6 +35,12 @@ ht-degree: 18%
 >id="acw_directmail_properties_content"
 >title="內容"
 >abstract="在此區段中，指定要在摘取檔案中顯示的欄。 完成後，您可以使用「**模擬內容**」按鈕來預覽摘取檔案。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定擷取檔案屬性，包括使用資料庫屬性個人化的檔案名稱及其欄，讓檔案包含直接郵件提供者所需的資料。
+
+>[!ENDSHADEBOX]
 
 若要設計直接郵件傳遞所產生之擷取檔案的內容，請從傳遞頁面按一下&#x200B;**[!UICONTROL 編輯內容]**&#x200B;按鈕，然後設定檔案屬性和內容。
 

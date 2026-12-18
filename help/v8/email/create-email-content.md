@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '676'
-ht-degree: 49%
+source-wordcount: '718'
+ht-degree: 46%
 ---
 # 從頭開始您的電子郵件內容 {#create-email-content}
 
@@ -61,6 +61,12 @@ ht-degree: 49%
 >title="定義範本欄"
 >abstract="電子郵件設計工具可讓您透過定義欄結構輕鬆定義範本的版面。"
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Email Designer中使用拖放結構建置電子郵件版面、自訂其內容元件以及新增個人化欄位，以便從頭開始設計電子郵件內文並預覽結果。
+
+>[!ENDSHADEBOX]
+
 電子郵件設計工具可讓您輕鬆定義電子郵件的結構。 透過使用簡單的拖放動作新增和移動結構元素，您可以在數秒內設計電子郵件的內文。
 
 ➡️ [在影片中探索此功能](#video)
@@ -81,7 +87,7 @@ ht-degree: 49%
 
    ![顯示電子郵件Designer中結構元件窗格的熒幕擷圖。](assets/email_designer_structure_components.png){zoomable="yes"}
 
-1. 選取&#x200B;**[!UICONTROL n:n資料行]**&#x200B;元件以定義您所選擇的資料行數目（介於3到10之間）。 移動每欄底部的箭頭，以定義每欄的寬度。
+1. Select **[!UICONTROL n:n欄]**&#x200B;元件以定義您選擇的欄數（介於3到10之間）。 移動每欄底部的箭頭，以定義每欄的寬度。
 
    >[!NOTE]
    >
@@ -121,4 +127,4 @@ ht-degree: 49%
 
 了解如何導覽電子郵件設計工具。 瞭解如何從草稿開始架構和設計電子郵件、個人化並測試您的電子郵件。
 
->[!VIDEO](https://video.tv.adobe.com/v/3453576/?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425867/?quality=12)

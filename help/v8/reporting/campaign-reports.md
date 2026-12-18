@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 24%
+source-wordcount: '410'
+ht-degree: 22%
 ---
 # 開始使用行銷活動報告 {#campaign-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從[!UICONTROL 行銷活動]開啟行銷活動控制面板，並依管道探索報表資料，然後依選取的傳送、時間範圍、資料夾或查詢規則篩選結果，以集中您的分析。
+
+>[!ENDSHADEBOX]
 
 **行銷活動報告**&#x200B;提供您&#x200B;**行銷活動**&#x200B;的全方位概觀，結合關於所包含之不同傳遞的所有相關資訊。 這些報表提供每個通道每個傳送績效的詳細分析，包括成功率、對象參與和其他關鍵量度。 它們可協助您評估行銷活動的整體成效和影響。
 

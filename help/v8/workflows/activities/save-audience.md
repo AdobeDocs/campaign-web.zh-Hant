@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 15%
+source-wordcount: '475'
+ht-degree: 14%
 ---
 # 儲存客群 {#save-audience}
 
@@ -27,6 +27,12 @@ ht-degree: 15%
 >id="acw_orchestration_saveaudience_outbound"
 >title="產生傳出轉變"
 >abstract="如果您想在&#x200B;**儲存客群**&#x200B;活動之後新增轉變，請使用此選項。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何保留工作流程母體為可重複使用的對象，選擇建立或更新設定，並遵循循環範例，重新整理現有對象中的訂閱者，以供後續行銷活動使用。
+
+>[!ENDSHADEBOX]
 
 **儲存對象**&#x200B;活動是&#x200B;**鎖定目標**&#x200B;活動。 此活動可讓您更新現有的對象，或是從工作流程中的母體運算上游建立新的對象。 建立的對象會新增至應用程式對象清單，並可透過&#x200B;**對象**&#x200B;功能表使用。
 
@@ -46,7 +52,7 @@ ht-degree: 15%
 
    * **更新現有的對象**：從現有的對象清單中選擇要更新的&#x200B;**對象**。
 
-1. 選取套用至現有對象的&#x200B;**更新模式**：
+1. Select套用至現有對象的&#x200B;**更新模式**：
 
    * **以新資料取代對象內容**：所有對象內容都會被取代，而舊資料會遺失。 僅保留&#x200B;**儲存對象**&#x200B;活動之入站轉變的資料。 此選項會清除更新對象的對象型別和目標定位維度。
 

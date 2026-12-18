@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '573'
+source-wordcount: '606'
 ht-degree: 1%
 ---
 # 預覽和傳送直接郵件傳遞 {#send-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用測試設定檔預覽擷取檔案、傳送校樣以及傳送直接郵件傳遞，以便在產生提供者的檔案之前驗證個人化。
+
+>[!ENDSHADEBOX]
 
 設定直接郵件傳送的擷取檔案後，請使用測試設定檔進行預覽。 如果包含個人化內容，使用測試設定檔資料檢查此內容在欄中的顯示方式。 這可確保檔案內容正確呈現，並適當納入個人化元素。
 

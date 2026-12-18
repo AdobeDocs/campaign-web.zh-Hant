@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '682'
 ht-degree: 1%
 ---
 # 稽核軌跡 {#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign網頁使用者介面中使用[!UICONTROL 稽核軌跡]，以檢閱記錄的實體變更和修改記錄，以便您檢視每個動作的執行者及執行時間。
+
+>[!ENDSHADEBOX]
 
 在Adobe Campaign Web使用者介面中，**[!UICONTROL 稽核軌跡]**&#x200B;功能可讓使用者完全瞭解對執行個體內重要實體所做的所有修改，通常是對執行個體的順利操作產生重大影響的修改。
 
@@ -57,7 +63,7 @@ ht-degree: 1%
 
 * **Source結構描述稽核軌跡**&#x200B;可讓您在Campaign v8使用者端主控台中監視活動以及最近對結構描述所做的修改。
 
-  如需結構描述的詳細資訊，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/shemas-forms/schemas)。
+  如需結構描述的詳細資訊，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/schemas)。
 
 * **工作流程稽核軌跡**&#x200B;可讓您追蹤活動及最近對工作流程所做的變更，包括其目前狀態，例如：
 
@@ -74,7 +80,7 @@ ht-degree: 1%
 
 * **選項稽核軌跡**&#x200B;可讓您監視活動以及最近對Campaign v8中選項所做的修改。
 
-  如需選項的詳細資訊，請參閱此[頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options)。
+  如需選項的詳細資訊，請參閱此[頁面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options)。
 
 * **傳遞稽核軌跡**&#x200B;可讓您檢查活動和對傳遞進行的最後修改。
 
@@ -86,11 +92,11 @@ ht-degree: 1%
 
 * **傳遞對應**&#x200B;可讓您監視活動以及最近在Campaign v8中對傳遞對應所做的修改。
 
-  如需傳遞對應的詳細資訊，請參閱此[頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/audience/add-profiles/target-mappings)。
+  如需傳遞對應的詳細資訊，請參閱此[頁面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/add-profiles/target-mappings)。
 
 * **網頁應用程式**&#x200B;可讓您檢查在Campaign v8中對網頁表單所做的修改，這些修改用於建立具有輸入和選擇欄位的頁面，並且可能包含來自資料庫的資料。
 
-  如需網頁應用程式的詳細資訊，請參閱此[頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/webapps)。
+  如需網頁應用程式的詳細資訊，請參閱此[頁面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/webapps)。
 
 * **選件**&#x200B;可讓您檢查活動和對您的選件進行的最後修改。
 
@@ -98,7 +104,7 @@ ht-degree: 1%
 
 * **操作員**&#x200B;可讓您監視活動以及最近在Campaign v8中對操作員進行的修改。
 
-  如需運運算元的詳細資訊，請參閱此[頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/offers/interaction-settings/interaction-operators)。
+  如需運運算元的詳細資訊，請參閱此[頁面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-operators)。
 
 +++
 
@@ -112,7 +118,7 @@ ht-degree: 1%
 
 1. **[!UICONTROL 稽核軌跡]**&#x200B;視窗會開啟，其中包含您實體的清單。 Adobe Campaign Web使用者介面會稽核工作流程、選項、傳送和結構的建立、編輯和刪除動作。
 
-   選取其中一個實體以深入瞭解最後的修改。
+   Select其中一個實體，以進一步瞭解最後的修改。
 
 1. **[!UICONTROL 稽核實體]**&#x200B;視窗提供有關所選實體的詳細資訊，例如：
 

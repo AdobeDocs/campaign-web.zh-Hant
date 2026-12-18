@@ -11,20 +11,26 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '204'
-ht-degree: 35%
+source-wordcount: '244'
+ht-degree: 29%
 ---
 # 調整垂直對齊方式和邊框間距 {#alignment-and-padding}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在電子郵件Designer的電子郵件結構中選取欄、調整其垂直對齊方式，以及從[!UICONTROL 樣式]索引標籤設定上、左和右邊框間距，以便您控制內容在各欄中的放置方式。
+
+>[!ENDSHADEBOX]
+
 在此範例中，調整由三欄組成的結構元件內的邊框間距和垂直對齊方式。
 
-1. 直接在電子郵件中選取結構元件，或使用左側窗格中可用的&#x200B;**[!UICONTROL 導覽樹狀結構]**。
+1. 直接在電子郵件中Select結構元件，或使用左側窗格中可用的&#x200B;**[!UICONTROL 導覽樹狀結構]**。
 
    ![熒幕擷圖顯示導覽樹狀結構中的結構元件選取專案](assets/alignment_1.png){zoomable="yes"}
 
-1. 從內容工具列，按一下&#x200B;**[!UICONTROL 選取資料行]**，然後選擇您要編輯的資料行。 您也可以從左側的結構樹選取欄。
+1. 從內容工具列，按一下&#x200B;**[!UICONTROL Select資料行]**，然後選擇您要編輯的資料行。 您也可以從左側的結構樹選取欄。
 
    ![熒幕擷圖顯示從內容工具列選取的欄](assets/alignment_2.png){zoomable="yes"}
 

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 36%
+source-wordcount: '869'
+ht-degree: 34%
 ---
 # 重複資料刪除 {#deduplication}
 
@@ -42,6 +42,12 @@ ht-degree: 36%
 >id="acw_orchestration_deduplication_settings"
 >title="重複資料刪除 - 重複設定"
 >abstract="若要刪除傳入資料中的重複項目，請在以下欄位中定義重複資料刪除方法。 預設只會保留一筆記錄。 根據運算式或屬性選取重複資料刪除模式。 預設情況下會隨機選取要避免重複的記錄。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用重複資料刪除從傳入母體中移除重複記錄、設定如何識別和保留重複專案，以及將排除的設定檔保留在可重複使用的對象中，如範例所示。
+
+>[!ENDSHADEBOX]
 
 **重複資料刪除**&#x200B;活動是&#x200B;**鎖定目標**&#x200B;活動。 此活動會刪除入站活動結果中的重複專案，例如收件者清單中的重複設定檔。 **重複資料刪除**&#x200B;活動通常用於目標定位活動之後，以及使用目標定位資料的活動之前。
 
@@ -71,7 +77,7 @@ ht-degree: 36%
    * 如果該欄位的值為 0：會保留所有記錄。
    * 如果欄位的值為2：會保留記錄C和Z，並保留A、B和Y中的兩條記錄，這是偶然的或取決於選取的重複資料刪除方法。
 
-1. 選取要使用的&#x200B;**重複資料刪除方法**：
+1. Select要使用的&#x200B;**重複資料刪除方法**：
 
    * **[!UICONTROL 隨機選取]**：隨機選取要保留在重複專案外的記錄。
    * **[!UICONTROL 使用運算式]**：保留指定運算式具有最小值或最大值的記錄。 輸入&#x200B;**[!UICONTROL 運算式]**，然後選擇&#x200B;**[!UICONTROL 排序]**&#x200B;順序： **[!UICONTROL 遞增（最小值優先）]**&#x200B;或&#x200B;**[!UICONTROL 遞減（最大值優先）]**。

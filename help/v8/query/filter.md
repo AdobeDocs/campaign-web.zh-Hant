@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '450'
+source-wordcount: '487'
 ht-degree: 0%
 ---
 # 篩選清單 {#filter-lists}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將內容篩選套用至Adobe Campaign Web清單，然後使用查詢模型工具建立自訂篩選規則，以便您可以使用自己的條件來調整清單中顯示的資訊。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web在每個物件清單中提供篩選器，可讓您根據特定的內容條件篩選資訊。 例如，您可以根據傳送的狀態、頻道、聯絡日期或資料夾來篩選傳送。 您也可以隱藏校樣。
 

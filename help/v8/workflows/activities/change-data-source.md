@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '395'
-ht-degree: 13%
+source-wordcount: '431'
+ht-degree: 12%
 ---
 # 變更資料來源 {#change-data-source}
 
@@ -23,13 +23,19 @@ ht-degree: 13%
 >title="變更資料來源"
 >abstract="您可以使用&#x200B;**變更資料來源**&#x200B;活動為工作流程的工作表選取不同的資料來源。"
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用「變更資料來源」處理其他資料庫中的工作流程工作表、設定活動，並遵循以目標為VIP客戶的範例來管理您資料庫中的資料。
+
+>[!ENDSHADEBOX]
+
 **變更資料來源**&#x200B;活動是&#x200B;**鎖定目標**&#x200B;活動。 此活動可讓您變更工作流程工作表使用的資料來源。 這可讓您跨不同的資料庫管理資料並改善效能，進而提供更大的彈性。
 
 在工作流程中，透過轉換從一個活動傳輸到另一個活動的資料會儲存在暫時&#x200B;**工作表格**&#x200B;中。 依照預設，工作表格會建立在與已處理資料來源相同的資料庫中。 例如，查詢「設定檔」表格（儲存在雲端資料庫上）時，會在相同的雲端資料庫上建立「工作」表格。
 
 在某些情況下，目前的資料庫中可能沒有資料，或是資料執行效率不夠高，無法執行單一作業。 因此，您可能需要藉由新增&#x200B;**[!UICONTROL 變更資料來源]**&#x200B;活動，強制工作流程使用不同的資料庫來執行這類作業。
 
-有關Campaign架構的詳細資訊，請參閱[Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/config/architecture/architecture.html?lang=zh-Hant)。
+有關Campaign架構的詳細資訊，請參閱[Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/config/architecture/architecture.html)。
 
 >[!IMPORTANT]
 >

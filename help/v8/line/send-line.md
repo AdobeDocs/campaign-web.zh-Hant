@@ -25,13 +25,19 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '594'
+source-wordcount: '629'
 ht-degree: 3%
 ---
 
 # 傳送LINE訊息 {#send-line}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立LINE傳遞、選取對象、定義文字、影像或視訊內容，以及排程並傳送，以便您能透過正確的訊息聯絡您的LINE訂閱者。
+
+>[!ENDSHADEBOX]
 
 您可以使用文字、影像或視訊內容來建立並傳送LINE訊息給訂閱者。 LINE傳遞可以建立為獨立傳遞或新增至工作流程。
 
@@ -57,7 +63,7 @@ ht-degree: 3%
 
 ## 選取客群 {#audience}
 
-1. 按一下「**[!UICONTROL 選取對象]**」以鎖定現有對象或建立對象。 LINE傳遞的目標是根據&#x200B;**[!UICONTROL 訪客訂閱]**。 [進一步瞭解對象](../audience/about-recipients.md)。
+1. 按一下&#x200B;**[!UICONTROL Select對象]**&#x200B;以鎖定現有對象或建立對象。 LINE傳遞的目標是根據&#x200B;**[!UICONTROL 訪客訂閱]**。 [進一步瞭解對象](../audience/about-recipients.md)。
 
 1. 開啟&#x200B;**[!UICONTROL 啟用控制群組]**&#x200B;選項，以設定控制群組並測量傳遞的影響。 訊息不會傳送給該控制組，因此您可以將收到訊息的母體的行為與未收到訊息的連絡人的行為進行比較。 [了解更多](../audience/control-group.md)
 
@@ -119,6 +125,6 @@ LINE傳遞最多可包含五則訊息。 按一下&#x200B;**[!UICONTROL 新增�
 
    ![Line訊息儀表板](assets/line-message10.png)
 
-1. 按一下&#x200B;**[!UICONTROL 準備]**，然後確認。 如果有任何錯誤，請修正錯誤，然後再次按一下[準備]。**&#x200B;**
+1. 按一下&#x200B;**[!UICONTROL 準備]**，然後確認。 如果有任何錯誤，請修正錯誤，然後再次按一下[準備]。****
 
 1. 按一下&#x200B;**[!UICONTROL 傳送]**。 然後，您可以追蹤傳遞&#x200B;**[!UICONTROL 報告]**&#x200B;和&#x200B;**[!UICONTROL 記錄]**&#x200B;進入點的結果。

@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '620'
-ht-degree: 31%
+source-wordcount: '652'
+ht-degree: 30%
 ---
 # 簡訊傳遞報告 {#sms-report}
 
@@ -27,6 +27,12 @@ ht-degree: 31%
 >id="acw_delivery_reporting_sending_sms"
 >title="報告傳送"
 >abstract="報告中的「**傳送**」標籤可讓您深入了解訪客與您傳遞的互動，以及他們可能遇到的任何潛在錯誤。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取SMS傳送概述量度、分析目標母體，以及解譯整體統計資料，以追蹤個別傳送的傳送訊息、成功傳送、錯誤和隔離。
+
+>[!ENDSHADEBOX]
 
 **SMS傳送概述**&#x200B;提供您的SMS傳送的詳細摘要，提供廣泛的深入分析和特定資料。 其中包含您傳送的效能、有效性和結果的全面資訊。
 
@@ -100,7 +106,7 @@ ht-degree: 31%
 >title="SMS 排除項目"
 >abstract="**「排除」**&#x200B;圖表和表格顯示多種原因，禁止從目標設定檔中排除的使用者設定檔接收訊息。"
 
-**[!UICONTROL 排除專案]**&#x200B;圖表和表格會顯示使用者設定檔無法接收訊息的原因，這些設定檔已從目標設定檔中排除。 排除規則在[Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hant#sms-quarantines){_blank}中有詳細說明。
+**[!UICONTROL 排除專案]**&#x200B;圖表和表格會顯示使用者設定檔無法接收訊息的原因，這些設定檔已從目標設定檔中排除。 排除規則在[Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#sms-quarantines){_blank}中有詳細說明。
 
 ![說明：此影像顯示排除專案圖表和表格，詳細說明拒絕使用者設定檔接收訊息的原因。](assets/reporting_sms_6.png){zoomable="yes"}
 

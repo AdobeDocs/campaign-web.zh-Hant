@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 5%
+source-wordcount: '485'
+ht-degree: 4%
 ---
 # 將可編輯清單新增至產品建議結構描述 {#offer-editable-list}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增集合連結欄位至[!DNL nms:offer]結構描述、設定其可編輯清單，以及將其用於優惠方案，以便您可以直接從優惠方案詳細資訊畫面管理相關記錄。
+
+>[!ENDSHADEBOX]
 
 當您使用自訂集合連結（例如連結至優惠方案的一組區段）來[擴充 [!DNL nms:offer] 結構描述](../administration/schemas.md)時，可以直接在優惠方案的&#x200B;**[!UICONTROL 自訂選項]**&#x200B;區段中將其顯示為可編輯清單。 集合不會透過個別畫面管理相關記錄，而是呈現為優惠詳細資料中的清單，您可以透過專用對話方塊內嵌建立新的相關記錄。
 
@@ -35,7 +41,7 @@ ht-degree: 5%
 
    ![熒幕擷圖顯示熒幕定義按鈕。](assets/offers-editable-list.png){zoomable="yes"}
 
-1. 在&#x200B;**[!UICONTROL 詳細畫面組態]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL 自訂欄位清單]**&#x200B;表格上方的省略符號圖示，然後選擇&#x200B;**[!UICONTROL 選取屬性]**。 [了解更多資訊](../administration/schemas-custom-fields.md)。
+1. 在&#x200B;**[!UICONTROL 詳細畫面設定]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL 自訂欄位清單]**&#x200B;表格上方的省略符號圖示，然後選擇&#x200B;**[!UICONTROL Select屬性]**。 [了解更多資訊](../administration/schemas-custom-fields.md)。
 
    ![熒幕擷圖顯示熒幕定義按鈕。](assets/offers-editable-list-0.png){zoomable="yes"}
 
@@ -47,7 +53,7 @@ ht-degree: 5%
    >
    >集合連結欄位無法設為強制欄位，且不支援子屬性。 依預設，它們會跨越表單中的兩欄。
 
-1. 確認您的選取。 集合連結已新增至自訂欄位&#x200B;**資料表的**&#x200B;清單，並以&#x200B;**[!UICONTROL 集合]**&#x200B;作為其型別。
+1. 確認您的選取。 集合連結已新增至自訂欄位&#x200B;]**資料表的**[!UICONTROL &#x200B;清單，並以&#x200B;**[!UICONTROL 集合]**&#x200B;作為其型別。
 
    ![熒幕擷圖顯示新增的屬性。](assets/offers-editable-list-2.png){zoomable="yes"}
 
@@ -61,7 +67,7 @@ ht-degree: 5%
 
    ![顯示版本熒幕的熒幕擷圖。](assets/offers-editable-list-4.png){zoomable="yes"}
 
-1. 在&#x200B;**[!UICONTROL 熒幕組態]**&#x200B;索引標籤中，按一下&#x200B;**[!UICONTROL 選取屬性]**，並選取將新元素新增至清單時要使用的屬性，例如區段名稱和自訂欄位。
+1. 在&#x200B;**[!UICONTROL 熒幕設定]**&#x200B;索引標籤中，按一下&#x200B;**[!UICONTROL Select屬性]**，然後選取將新元素新增至清單時要使用的屬性，例如區段名稱和自訂欄位。
 
    ![熒幕擷圖顯示集合連結設定對話方塊的熒幕設定索引標籤。](assets/offers-editable-list-5.png){zoomable="yes"}
 
@@ -71,7 +77,7 @@ ht-degree: 5%
 
 ## 在選件中使用可編輯清單 {#use-list}
 
-1. 從左側功能表，按一下&#x200B;**選件**&#x200B;並開啟選件。 [閱讀更多](create-offer.md#create)
+1. 從左側功能表，按一下&#x200B;**選件**&#x200B;並開啟選件。 [深入了解](create-offer.md#create)
 
    ![顯示優惠方案熒幕的熒幕擷圖。](assets/offers-editable-list-7.png){zoomable="yes"}
 
@@ -79,7 +85,7 @@ ht-degree: 5%
 
    ![在選件詳細資訊畫面中顯示可編輯清單演算的熒幕擷圖。](assets/offers-editable-list-6.png){zoomable="yes"}
 
-1. 按一下[新增]&#x200B;**&#x200B;**&#x200B;以顯示您設定的屬性，填入這些屬性，然後按一下[確認]&#x200B;**&#x200B;**。 新元素會新增至清單中。
+1. 按一下[新增]****&#x200B;以顯示您設定的屬性，填入這些屬性，然後按一下[確認]****。 新元素會新增至清單中。
 
    您可以將多個元素新增至相同清單，而選件詳細資料可包含多個可編輯清單。
 

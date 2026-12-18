@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '257'
 ht-degree: 1%
 ---
 # 新增視覺效果{#adding-visualizations}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將視覺效果專案拖曳至報表面板、選取提供其資料的自由表格，以及設定圖表型別、百分比、座標軸、圖例或顯示限制以圖形呈現結果。
+
+>[!ENDSHADEBOX]
 
 **視覺效果**&#x200B;索引標籤可讓您拖放視覺效果專案，例如區域、環形圖和圖形。 視覺效果可提供資料的圖形表示。
 
@@ -27,7 +33,7 @@ ht-degree: 1%
 
    ![](assets/dynamic_report_visualization_1.png)
 
-1. 將視覺效果新增至面板後，動態報表會自動偵測自由表格中的資料。 選取視覺效果的設定。
+1. 將視覺效果新增至面板後，動態報表會自動偵測自由表格中的資料。 Select視覺效果的設定。
 1. 如果您有多個自由表格，請在&#x200B;**資料Source設定**&#x200B;視窗中選擇可用的資料來源，以新增到您的圖表中。 按一下視覺效果標題旁的彩色點，即可使用此視窗。
 
    ![](assets/dynamic_report_visualization_2.png)

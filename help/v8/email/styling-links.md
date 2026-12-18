@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 43%
+source-wordcount: '209'
+ht-degree: 35%
 ---
 # 定義連結樣式 {#styling-links}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在電子郵件Designer文字元件中選取連結、設定其底線和目標行為，以及從[!UICONTROL 樣式]標籤變更其顏色，讓您的連結以您想要的方式顯示和開啟。
+
+>[!ENDSHADEBOX]
 
 您可以為連結加底線，然後在電子郵件設計工具中選取其顏色和目標。
 

@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b4c02b038a1cb398f61d30a601b0df61f23f0432
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '569'
-ht-degree: 97%
+source-wordcount: '602'
+ht-degree: 92%
 ---
 # Campaign Standard 轉換到 Campaign v8 {#acs-to-ac}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何評估從Adobe Campaign Standard轉換到Adobe Campaign Managed Cloud Services v8的好處、使用Web介面功能，以及套用支援轉換的功能。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard 使用者現在可以轉換到 Adobe Campaign Managed Cloud Services v8。 轉換後可享有數項優勢：
 
@@ -94,7 +100,7 @@ Most concepts are similar between Campaign v8 and Campaign Standard. However, th
 
 * **集中品牌化**：各家公司可以利用 Adobe Campaign 定義品牌視覺化與技術準則。 使用者可以向客戶呈現一致的品牌形象，包含標誌以及電子郵件發送者、URL 或網域等技術層面。 [了解更多資訊](../administration/branding/branding-gs.md)。
 
-* **REST API**：從 Campaign Standard 移轉的使用者，可以透過 REST API 為 Adobe Campaign 建立整合，以及將 Adobe Campaign 與其他技術進行連結來建置生態系統。 [了解更多資訊](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/apis/get-started-apis.html?lang=zh-Hant){target="_blank"}。
+* **REST API**：從 Campaign Standard 移轉的使用者，可以透過 REST API 為 Adobe Campaign 建立整合，以及將 Adobe Campaign 與其他技術進行連結來建置生態系統。 [了解更多資訊](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/apis/get-started-apis.html){target="_blank"}。
 
 * **登陸頁面**： Campaign v8登陸頁面包含改良功能，以便與Campaign Standard保持一致。<!-- Some differences remain, as listed in [Differences between Campaign Standard and Campaign v8](../../adoption/get-started/acs-v8-differences.md#channels). --> 請參閱[發行說明](../rn/release-notes.md#new-24-4)和登陸頁面[文件](../landing-pages/get-started-lp.md)以了解更多資訊。
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '158'
+source-wordcount: '197'
 ht-degree: 2%
 ---
 # 追蹤指標{#tracking-indicators}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在傳遞準備期間啟用追蹤，然後透過傳遞量度和前5名傳遞圖形（包括開啟、點按、取消訂閱和垃圾郵件宣告）檢閱收件者行為，以瞭解客戶對您的電子郵件有何反應。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 追蹤指標]**&#x200B;報告包含接收電子郵件訊息後追蹤行為的關鍵指標。
 

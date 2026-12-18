@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3911'
+source-wordcount: '3945'
 ht-degree: 1%
 ---
 # 外部資料庫帳戶 {#external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用提供者特定的設定，來設定Amazon Redshift、Azure Synapse Analytics和Databricks等資料庫的外部帳戶，以便將Adobe Campaign連線到協力廠商資料庫。
+
+>[!ENDSHADEBOX]
 
 使用外部資料庫型別外部帳戶將Adobe Campaign連線至協力廠商資料庫。
 
@@ -50,7 +56,7 @@ Amazon Redshift外部帳戶可讓您將您的Campaign執行個體連線至Amazon
 
    * **[!UICONTROL 選項]**：新增您的環境可能需要的任何進階組態選項。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Amazon Redshift外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-amazon.png)
 
@@ -84,7 +90,7 @@ Amazon Redshift （舊版）外部帳戶可讓您將Campaign執行個體連線�
 
    * **[!UICONTROL 工作結構描述]**：輸入Adobe Campaign將操作的結構描述名稱。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Amazon Redshift （舊版）外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-amazon-legacy.png)
 
@@ -116,7 +122,7 @@ Azure Synapse Analytics外部帳戶可讓您將您的Campaign執行個體連線�
 
    * **[!UICONTROL 選項]**：新增您的環境可能需要的任何進階組態選項。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Azure Synapse Analytics外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-azure.png)
 
@@ -231,7 +237,7 @@ Microsoft SQL Server外部帳戶可讓您將Campaign執行個體連線至Microso
 
    * **[!UICONTROL 資料表和函式前置詞]**：預設會設定為帳戶名稱。 如果您偏好使用不同的首碼來識別促銷活動相關物件，則可加以調整。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Microsoft SQL Server外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-microsoft-sql.png)
 
@@ -262,7 +268,7 @@ MySQL外部帳戶可讓您將Campaign執行個體連線至MySQL外部資料庫�
 
    * **[!UICONTROL 資料庫]**：如果尚未在DSN中定義資料庫名稱，請指定資料庫名稱。 如果DSN包含資料庫，則將此欄位保留空白。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示MySQL外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-mysql.png)
 
@@ -294,7 +300,7 @@ Netezza外部帳戶可讓您將您的Campaign執行個體連線至Netezza外部�
 
    * **[!UICONTROL 資料庫]**：如果尚未在DSN中定義資料庫名稱，請指定資料庫名稱。 如果DSN包含資料庫，則將此欄位保留空白。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Netezza外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-netezza.png)
 
@@ -329,7 +335,7 @@ ODBC (Sybase ASE、Sybase IQ)外部帳戶可讓您將Campaign執行個體連線�
 
    * **[!UICONTROL 大量插入工具]**：指定大量插入工具可執行檔的完整路徑。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示ODBC外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-odbc.png)
 
@@ -390,7 +396,7 @@ Oracle外部帳戶可讓您將您的Campaign執行個體連線至Oracle外部資
 
    * **[!UICONTROL 密碼]**：輸入與使用者帳戶關聯的密碼。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Oracle外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-oracle.png)
 
@@ -423,7 +429,7 @@ PostgreSQL外部帳戶可讓您將Campaign執行個體連線至PostgreSQL外部�
 
    * **[!UICONTROL 工作結構描述]**：輸入Adobe Campaign將建立和管理其工作物件的結構描述名稱。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示PostgreSQL外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-postgresql.png)
 
@@ -457,7 +463,7 @@ SAP HANA外部帳戶可讓您將您的Campaign執行個體連線至SAP HANA外�
 
    * **[!UICONTROL 工作結構描述]**：輸入Adobe Campaign將建立和管理其工作物件的結構描述名稱。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示SAP HANA外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-saphana.png)
 
@@ -493,7 +499,7 @@ Snowflake外部帳戶可讓您將您的Campaign執行個體連線至Snowflake外
 
    * **[!UICONTROL 選項]**：新增您的環境可能需要的任何進階組態選項。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Snowflake外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-snowflake.png)
 
@@ -529,7 +535,7 @@ Teradata外部帳戶可讓您將您的Campaign執行個體連線至Teradata外�
 
    * **[!UICONTROL 選項]**：新增您的環境可能需要的任何進階組態選項。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Teradata外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-teradata.png)
 
@@ -565,7 +571,7 @@ Teradata外部帳戶可讓您將您的Campaign執行個體連線至Teradata外�
 
    * **[!UICONTROL 選項]**：新增您的環境可能需要的任何進階組態選項。
 
-   * **[!UICONTROL 時區]**：選取或輸入伺服器的時區，以確保精確的時間作業。
+   * **[!UICONTROL 時區]**： Select或輸入伺服器的時區，以確保精確的時間作業。
 
    ![顯示Vertica Analytics外部帳戶設定欄位的熒幕擷圖。](assets/ext-account-vertica.png)
 

@@ -20,12 +20,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '554'
 ht-degree: 3%
 ---
 # 建立和管理生成模型 {#generative-models}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[!UICONTROL 產生式模型]索引標籤中管理內建、自訂Firefly和協力廠商影像產生模型，並新增自訂模型，以便您能夠擴充AI影像建立選項並改善品牌一致性。
+
+>[!ENDSHADEBOX]
 
 使用內建模型、自訂Firefly模型和協力廠商影像產生提供者，擴展您的AI影像建立功能，以符合您的特定需求並改善品牌一致性。
 
@@ -35,7 +41,7 @@ ht-degree: 3%
 - 由Gemini 2.5 Flash支援的&#x200B;**[!UICONTROL 合作夥伴機型]**&#x200B;針對特定使用案例提供特殊功能。
 - **[!UICONTROL 自訂模型]**&#x200B;是在您自己的資產上訓練並由您的組織新增的品牌特定模型。
 
-  在[Adobe Firefly檔案](https://helpx.adobe.com/tw/firefly/web/work-with-enterprise-features/train-custom-models/custom-models-overview.html)中進一步瞭解&#x200B;**[!UICONTROL 自訂模型]**
+  在[Adobe Firefly檔案](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/custom-models-overview.html)中進一步瞭解&#x200B;**[!UICONTROL 自訂模型]**
 
 在設定之後，當您在內容中建立影像時，可以選取任何產生模型。 [進一步瞭解如何產生影像](generative-image.md)。
 
@@ -59,7 +65,7 @@ ht-degree: 3%
 
    ![](assets/gen-model-manage-6.png){zoomable="yes"}
 
-1. 按一下[新增模型]&#x200B;**&#x200B;**，從頭開始建立新的產生模型。
+1. 按一下[新增模型]****，從頭開始建立新的產生模型。
 
 現在當您在內容中建立影像時，可以選取任何產生模型。 [進一步瞭解如何產生影像](generative-image.md)。
 
@@ -73,7 +79,7 @@ ht-degree: 3%
 
 透過建立自訂Firefly模型提供者，您可以將AI功能擴展至預設模型之外，並確保產生的內容一致地反映您品牌獨特的審美觀和要求。
 
-➡️ [瞭解如何訓練您的自訂模型](https://helpx.adobe.com/tw/firefly/web/work-with-enterprise-features/train-custom-models/train-firefly-custom-models.html)
+➡️ [瞭解如何訓練您的自訂模型](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/train-firefly-custom-models.html)
 
 1. 從&#x200B;**[!UICONTROL 品牌]**&#x200B;功能表，存取&#x200B;**[!UICONTROL 產生式模型]**&#x200B;索引標籤，然後按一下&#x200B;**[!UICONTROL 新增模型]**。
 
@@ -83,7 +89,7 @@ ht-degree: 3%
 
 1. 輸入您的&#x200B;**[!UICONTROL 模型識別碼]**。
 
-   若要尋找Firefly模型ID，請存取Firefly網站並導覽至您訓練的模型。 發佈後，模型的管理區段中會提供唯一識別碼。 如需詳細資訊，請參閱[Firefly自訂模型檔案](https://helpx.adobe.com/tw/firefly/web/work-with-enterprise-features/train-custom-models/manage-custom-models.html)。
+   若要尋找Firefly模型ID，請存取Firefly網站並導覽至您訓練的模型。 發佈後，模型的管理區段中會提供唯一識別碼。 如需詳細資訊，請參閱[Firefly自訂模型檔案](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/manage-custom-models.html)。
 
    ![](assets/gen-model-manage-5.png){zoomable="yes"}
 

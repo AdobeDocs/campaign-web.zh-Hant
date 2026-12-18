@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '374'
+source-wordcount: '411'
 ht-degree: 3%
 ---
 # 時區管理 {#timezone-management}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何解讀瀏覽器、操作員、伺服器和工作流程時區、透過範例比較顯示的時間戳記，以及評估這些差異的影響，以便您能夠正確讀取跨介面的日期和時間。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web UI會根據使用者網頁瀏覽器&#x200B;**的**&#x200B;當地時區，顯示所有日期和時間值。 在Web UI和使用者端主控台之間比較時間戳記時，此行為可能會導致差異。
 

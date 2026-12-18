@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '442'
+source-wordcount: '477'
 ht-degree: 1%
 ---
 # 使用自訂表單 {#custom-forms}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立和發佈自訂結構描述、設定其熒幕定義，以及新增導覽專案，讓您能夠從Web使用者介面建立、編輯和瀏覽自訂結構描述中的記錄。
+
+>[!ENDSHADEBOX]
 
 自訂表單是資料輸入介面，可讓您直接從Web使用者介面管理自訂結構描述中的記錄。 每個自訂表單都會對應至特定的自訂結構，並提供清單檢視來瀏覽記錄，並提供詳細資料檢視來建立、編輯和刪除記錄。
 

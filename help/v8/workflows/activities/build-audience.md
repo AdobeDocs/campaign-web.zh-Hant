@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/6CerJ1hOBDDc3gAN-AQFuxkiBpbcxH-2YLPAXaB
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 1c4cdd5164d0cf572e9b88881bbe240b06308866
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '528'
-ht-degree: 50%
+source-wordcount: '566'
+ht-degree: 46%
 ---
 # 建置客群 {#build-audience}
 
@@ -18,6 +18,12 @@ ht-degree: 50%
 >id="acw_orchestration_build_audience"
 >title="建置客群活動"
 >abstract="「**建置客群**」活動可讓您定義會進入工作流程的客群。 在工作流程中傳送訊息時，訊息客群不會在管道活動中定義，而是在「**建置客群**」活動中定義。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何定義與「建置」對象一起進入工作流程的母體、選擇現有對象或查詢式選擇，以及檢閱將對象與管道傳送結合以達成正確設定檔的範例。
+
+>[!ENDSHADEBOX]
 
 「**建置客群**」活動是一種「**目標定位**」活動。 此活動可讓您定義會進入工作流程的客群。 在工作流程中傳送訊息時，訊息客群不會在管道活動中定義，而是在「**建置客群**」活動中定義。
 

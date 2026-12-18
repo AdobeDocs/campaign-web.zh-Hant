@@ -17,9 +17,9 @@ feature_v2:
 subfeature_v2:
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1211'
 ht-degree: 11%
 ---
 # 定義特定於著陸頁面的內容 {#lp-content}
@@ -34,13 +34,19 @@ ht-degree: 11%
 >title="定義主要頁面設定"
 >abstract="在使用者點選您的登陸頁面連結 (例如從電子郵件或網站) 之後，會立即向使用者顯示主要頁面。"
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在登入頁面上設定[!UICONTROL 表單]元件、定義提交動作和確認訊息，以及使用樣式設定自訂表單元素，以便您可以設計每個登入頁面的內容以符合您的需求。
+
+>[!ENDSHADEBOX]
+
 您可以編輯登入頁面之任何頁面的內容。
 
 使用者按一下您的登入頁面連結後，會立即向使用者顯示的第一個頁面已預先填入所選範本的[登入頁面特定表單元件](#use-form-component)。<!-- to enable users to select and submit their choices-->
 
 **[!UICONTROL Confirmation]**、**[!UICONTROL Error]**&#x200B;及&#x200B;**[!UICONTROL Expiration]**&#x200B;頁面的內容也已預先填入。 視需要編輯。
 
-您也可以為登入頁面[&#128279;](#lp-form-styles)定義樣式。
+您也可以為登入頁面](#lp-form-styles)定義[樣式。
 
 若要進一步設計登入頁面內容：
 
@@ -68,7 +74,7 @@ ht-degree: 11%
    >
    >**[!UICONTROL Form]**&#x200B;元件只能在同一個頁面上使用一次。
 
-1. 選取它。 **[!UICONTROL 表單內容]**&#x200B;索引標籤會顯示在右側的浮動視窗中，讓您編輯表單的不同欄位。
+1. Select it. **[!UICONTROL 表單內容]**&#x200B;索引標籤會顯示在右側的浮動視窗中，讓您編輯表單的不同欄位。
 
    ![表單元件顯示在畫布中](assets/lp-form-component.png){zoomable="yes"}
 
@@ -78,7 +84,7 @@ ht-degree: 11%
 
 1. 展開第一個文字欄位（如果有的話），或使用&#x200B;**[!UICONTROL 新增]**&#x200B;按鈕新增一個欄位。 從&#x200B;**[!UICONTROL 文字欄位1]**&#x200B;區段中，編輯欄位型別、要更新的資料庫欄位、標籤，以及在使用者輸入值之前顯示在欄位中的文字。
 
-   表單元件![&#128279;](assets/lp-form-text-field.png){zoomable="yes"}中的文字欄位設定
+   表單元件](assets/lp-form-text-field.png){zoomable="yes"}中的![文字欄位設定
 
 1. 視需要核取&#x200B;**[!UICONTROL 將表單欄位設為必填]**&#x200B;選項。 在此情況下，只有在使用者已填入此欄位時，才能提交登入頁面。
 
@@ -86,7 +92,7 @@ ht-degree: 11%
    >
    >如果未填寫必填欄位，當使用者提交頁面時會顯示錯誤訊息。
 
-1. 展開核取方塊（若有的話），或使用&#x200B;**[!UICONTROL 新增]**&#x200B;按鈕新增核取方塊。 選取該核取方塊應該更新資料庫中的服務或欄位。
+1. 展開核取方塊（若有的話），或使用&#x200B;**[!UICONTROL 新增]**&#x200B;按鈕新增核取方塊。 Select （若該核取方塊應更新資料庫中的服務或欄位）。
 
    ![表單元件中的核取方塊設定](assets/lp-form-checkbox.png){zoomable="yes"}
 
@@ -98,7 +104,7 @@ ht-degree: 11%
    如果您選取&#x200B;**[!UICONTROL 欄位]**，請從[屬性清單](../get-started/attributes.md)中選取欄位，然後在下列兩個選項之間選擇：
 
    * **[!UICONTROL 如果勾選，則為]**。
-   * 如果選取&#x200B;**，則為**&#x200B;否。
+   * 如果選取&#x200B;]**，則為**[!UICONTROL &#x200B;否。
 
 1. 刪除並新增儘可能多的欄位（例如文字欄位、選項按鈕、核取方塊、下拉式清單等） 視需要。
 
@@ -116,7 +122,7 @@ ht-degree: 11%
 
    * **[!UICONTROL 重新導向URL]**：輸入使用者重新導向的頁面URL。
 
-   * **[!UICONTROL 登陸頁面]**：選取使用者要重新導向的其他登陸頁面。 請務必適當地設定選取的登陸頁面。
+   * **[!UICONTROL 登陸頁面]**： Select是另一個可供使用者重新導向的登陸頁面。 請務必適當地設定選取的登陸頁面。
 
 1. 若要在提交表單時進行其他更新，請選取&#x200B;**[!UICONTROL 其他更新]**，然後選取要更新的專案：
    * 訂閱[服務](../audience/manage-services.md) — 定義您是否要在提交表單時選擇加入或選擇退出使用者。 在設計電子郵件時，如果您定義此登陸頁面的&#x200B;**[!UICONTROL 登陸頁面]**&#x200B;型別連結，則會自動使用選取的服務。 [進一步瞭解插入連結](../email/message-tracking.md)
@@ -131,7 +137,7 @@ ht-degree: 11%
 
    ![表單元件中的其他更新設定](assets/lp-form-additionnal-updates.png){zoomable="yes"}
 
-1. 選取&#x200B;**[!UICONTROL 服務來自URL]**&#x200B;選項，以允許將登入頁面用於數個服務，使其成為動態的。 定義您要在提交表單時選擇加入或選擇退出使用者。
+1. Select **[!UICONTROL 服務來自URL]**&#x200B;選項，以允許登入頁面用於數個服務，使其成為動態頁面。 定義您要在提交表單時選擇加入或選擇退出使用者。
 
    ![來自表單元件](assets/lp-form-service-from-url.png){zoomable="yes"}中URL設定的服務
 

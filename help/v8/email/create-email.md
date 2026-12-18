@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1695'
-ht-degree: 44%
+source-wordcount: '1735'
+ht-degree: 43%
 ---
 # 建立您的第一個電子郵件 {#first-email}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_homepage_learning_card3"
 >title="開始使用電子郵件"
 >abstract="您可以建立獨立的電子郵件傳遞，或在行銷活動工作流程的環境中建立電子郵件。 了解如何建立傳遞、選取對象以及設計電子郵件內容。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign中建立獨立的電子郵件傳遞、選取忠誠度會員的現有對象，以及自訂預先定義的範本（包含設定檔式內容），以便您可以排程並傳送第一封鎖定目標的電子郵件。
+
+>[!ENDSHADEBOX]
 
 了解如何建立您的第一個目標電子郵件。 在此使用案例，您排程在特定日期傳送電子郵件給銀級和金級忠誠會員。
 
@@ -54,7 +60,7 @@ ht-degree: 44%
 
    ![熒幕擷圖顯示[傳遞]功能表中的[建立傳遞]按鈕](../msg/assets/create-a-delivery.png)
 
-1. 選取&#x200B;**[!UICONTROL 電子郵件]**&#x200B;作為頻道，並從清單中選擇電子郵件傳遞範本。
+1. Select **[!UICONTROL 電子郵件]**&#x200B;為頻道，並從清單中選擇電子郵件傳遞範本。
 
    >[!NOTE]
    >
@@ -92,7 +98,7 @@ ht-degree: 44%
 
 有關如何使用客群的其他說明，請參閱[本章節](../audience/about-recipients.md)。
 
-1. 若要選取電子郵件的對象，請按一下&#x200B;**[!UICONTROL 選取對象]**&#x200B;按鈕，然後從清單中選擇現有對象。
+1. 若要選取電子郵件的對象，請按一下&#x200B;**[!UICONTROL Select對象]**&#x200B;按鈕，然後從清單中選擇現有對象。
 
    在此範例中，我們想使用現有的受眾，鎖定屬於銀級和金級忠誠度等級的客戶。
 
@@ -100,7 +106,7 @@ ht-degree: 44%
 
    >[!NOTE]
    >
-   >清單中可用的對象源自您的Campaign v8執行個體，或若已在執行個體上設定目的地/Source整合，則來源為Adobe Experience Platform。 此整合可讓您將Experience Platform區段傳送至Adobe Campaign，並將Campaign傳送和追蹤記錄傳送至Adobe Experience Platform。 在[Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html?lang=zh-Hant){target="_blank"}中瞭解如何使用Campaign和Adobe Experience Platform。
+   >清單中可用的對象源自您的Campaign v8執行個體，或若已在執行個體上設定目的地/Source整合，則來源為Adobe Experience Platform。 此整合可讓您將Experience Platform區段傳送至Adobe Campaign，並將Campaign傳送和追蹤記錄傳送至Adobe Experience Platform。 在[Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html){target="_blank"}中瞭解如何使用Campaign和Adobe Experience Platform。
 
 1. 選取客群後，您可以套用其他規則進一步調整目標。
 
@@ -176,7 +182,7 @@ ht-degree: 44%
 
    >[!NOTE]
    >
-   >**[!UICONTROL 模擬內容]**&#x200B;按鈕在特定內容中已停用。 限制在此區段[&#128279;](#content-simulation-limitations)中詳細說明。
+   >**[!UICONTROL 模擬內容]**&#x200B;按鈕在特定內容中已停用。 限制在此區段](#content-simulation-limitations)中詳細說明[。
 
 1. 在左側，選取要用於預覽電子郵件的輪廓。
 
@@ -188,7 +194,7 @@ ht-degree: 44%
 
 1. 若要傳送校樣，請按一下&#x200B;**[!UICONTROL 傳送校樣]**&#x200B;按鈕，然後選擇您要使用的模式。
 
-   在此範例中，使用主要目標&#x200B;**模式的**&#x200B;替代，會傳送校樣到特定電子郵件地址，同時類比電子郵件所定位的部分設定檔。
+   在此範例中，使用主要目標&#x200B;]**模式的**[!UICONTROL &#x200B;替代，會傳送校樣到特定電子郵件地址，同時類比電子郵件所定位的部分設定檔。
 
    ![熒幕擷圖顯示證明傳送模式選項](assets/proof-mode.png){zoomable="yes"}
 
@@ -234,7 +240,7 @@ ht-degree: 44%
 
 <!--* When a multilingual delivery contains only one locale,-->
 * 使用已調解的傳遞，
-* 當您的Campaign部署模型為[Adobe Campaign企業完整同盟存取(FFDA)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/config/architecture/ffda/enterprise-deployment){target="_blank"}時
+* 當您的Campaign部署模型為[Adobe Campaign企業完整同盟存取(FFDA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/architecture/ffda/enterprise-deployment){target="_blank"}時
 * 未上傳任何檔案時。
 
 ## 傳送並監控電子郵件 {#prepare-send}
@@ -265,4 +271,4 @@ ht-degree: 44%
 
 瞭解如何從草稿開始建立電子郵件傳遞、定義客群、設計內容、模擬預覽，以及傳送校訂。
 
->[!VIDEO](https://video.tv.adobe.com/v/3454016/?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425866/?quality=12)

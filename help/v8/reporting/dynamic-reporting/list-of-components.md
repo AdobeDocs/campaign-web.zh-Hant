@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '802'
 ht-degree: 1%
 ---
 # 元件清單 {#list-of-components}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用報告維度及其定義、套用傳送和參與的電子郵件量度，以及選取以年齡為基礎的區段，這樣您就能挑選正確的元件，以篩選動態報告中的收件者資料。
+
+>[!ENDSHADEBOX]
 
 請注意，如果兩個元件不相容，儲存格會顯示值&#x200B;**無**。
 

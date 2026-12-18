@@ -42,10 +42,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 15%
+source-wordcount: '682'
+ht-degree: 14%
 ---
 # 建立和管理測試輪廓 {#create-test-profiles}
 
@@ -54,11 +54,17 @@ ht-degree: 15%
 >title="建立測試輪廓"
 >abstract="測試輪廓是額外收件者，可讓您在傳送訊息之前預覽和測試個人化和呈現方式。 您可以在預覽訊息內容時選取測試輪廓，並將校樣傳送至測試輪廓以控制和驗證您的訊息內容和設定。"
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取及管理測試設定檔、建立包含受控連絡人資訊的設定檔，以及使用它們來預覽個人化及接收校樣，以便在將訊息傳送給對象之前對其進行驗證。
+
+>[!ENDSHADEBOX]
+
 測試設定檔用於傳送校樣及驗證訊息內容和設定。 這些設定檔是額外的收件者，可讓您在傳送訊息之前，預覽及測試個人化與轉譯。 您可以在預覽訊息內容時選取測試設定檔，並將校樣傳送至測試設定檔，以控制和驗證訊息內容和設定。
 
 ➡️ [在影片中探索此功能](#video)
 
-<!--Learn more about test profiles in the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html?lang=zh-Hant){target="_blank"}.-->
+<!--Learn more about test profiles in the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html){target="_blank"}.-->
 
 傳送校樣到測試設定檔的步驟在[本節](../preview-test/test-deliveries.md#test-profiles)中有詳細說明。
 
@@ -147,4 +153,4 @@ You do not need to enter all fields of each tab when creating a seed address. Mi
 
 瞭解如何使用Campaign網頁使用者介面建立和管理測試設定檔。
 
->[!VIDEO](https://video.tv.adobe.com/v/3442906?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3442844?quality=12)

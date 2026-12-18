@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '359'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # 管理訂閱者 {#manage-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增設定檔到現有的訂閱服務並傳送確認訊息，然後手動或自動移除訂閱者，以便您可以保持訂閱者清單的正確性。
+
+>[!ENDSHADEBOX]
 
 [建立服務](manage-services.md#create-service)之後，您可以新增訂閱者、取消訂閱收件者，以及傳送訊息給該服務的訂閱者。
 
@@ -29,13 +35,13 @@ ht-degree: 0%
 
 若要手動新增訂閱者，請遵循下列步驟。
 
-1. 從&#x200B;**[!UICONTROL 訂閱服務]**&#x200B;清單中選取現有的服務。
+1. 從&#x200B;**[!UICONTROL 訂閱服務]**&#x200B;清單Select現有的服務。
 
 1. 移至&#x200B;**[!UICONTROL 訂閱者]**&#x200B;標籤，然後按一下&#x200B;**[!UICONTROL 新增訂閱者]**。
 
    ![熒幕擷圖顯示[訂閱服務]介面中的[訂閱者]索引標籤。](assets/service-subscribers-tab.png){zoomable="yes"}
 
-1. 從清單中選取您要新增的設定檔，然後按一下&#x200B;**[!UICONTROL 確認]**。
+1. Select您要從清單新增的設定檔，然後按一下&#x200B;**[!UICONTROL 確認]**。
 
    ![熒幕擷圖顯示新增訂閱者的設定檔選取介面。](assets/service-subscribers-select-profiles.png){zoomable="yes"}
 
@@ -55,7 +61,7 @@ ht-degree: 0%
 
 一旦您[新增訂閱者](#add-subscribers)至您的服務後，您可以手動取消訂閱每個訂閱者。 請遵循下列步驟。
 
-1. 從&#x200B;**[!UICONTROL 訂閱服務]**&#x200B;清單中選取現有的服務。
+1. 從&#x200B;**[!UICONTROL 訂閱服務]**&#x200B;清單Select現有的服務。
 
 1. 按一下所要收件者名稱旁的三點圖示，然後選取&#x200B;**[!UICONTROL 刪除]**。
 

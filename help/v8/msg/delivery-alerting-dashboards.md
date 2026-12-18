@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 27%
+source-wordcount: '1164'
+ht-degree: 26%
 ---
 # 傳遞提醒儀表板 {#delivery-alerting-dashboards}
 
@@ -22,6 +22,12 @@ ht-degree: 27%
 >id="acw_delivery_alerting_dashboards"
 >title="傳遞提醒儀表板"
 >abstract="「傳送警報」是警報管理系統，可讓使用者群組自動接收包含其傳送執行資訊的電子郵件通知。 傳遞警報儀表板可讓您指定誰將接收電子郵件警報，選擇和設定用於傳送這些警報的警報條件，以及存取所有已傳送通知的歷史記錄。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立傳遞警報儀表板並管理現有儀表板，以便您可以選擇接收電子郵件警報的人員、設定警報條件以及存取已傳送通知的歷史記錄。
+
+>[!ENDSHADEBOX]
 
 傳遞警報儀表板可讓您指定誰將接收電子郵件警報，選擇和設定用於傳送這些警報的警報條件，以及存取所有已傳送通知的歷史記錄。 可從左側導覽窗格中&#x200B;**儀表板**&#x200B;標籤下的&#x200B;**傳送警報**&#x200B;功能表存取這些區段。
 
@@ -57,7 +63,7 @@ ht-degree: 27%
 
 1. 在&#x200B;**標籤**&#x200B;欄位中命名您的儀表板。 **內部名稱**&#x200B;欄位會自動填入且為唯讀。
 
-1. 在&#x200B;**選取警示群組**&#x200B;欄位中，指定&#x200B;**操作員群組**&#x200B;以接收此儀表板傳送的警示。 所選操作員群組的所有成員都會收到警示。
+1. 在&#x200B;**Select警示群組**&#x200B;欄位中，指定&#x200B;**操作員群組**&#x200B;以接收此儀表板傳送的警示。 所選操作員群組的所有成員都會收到警示。
 
    在[Adobe Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/admin/permissions/gs-permissions){target="_blank"}中進一步瞭解許可權和運運算元群組
 

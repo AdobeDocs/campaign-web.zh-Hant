@@ -20,12 +20,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '397'
-ht-degree: 19%
+source-wordcount: '440'
+ht-degree: 17%
 ---
 # 鏡像頁面 {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何插入內建連結來映象頁面個人化區塊，以新增電子郵件的線上版本，以及Adobe Campaign如何控制映象頁面的產生，讓收件者仍可在發生轉譯問題時檢視郵件。
+
+>[!ENDSHADEBOX]
 
 鏡像頁面是您電子郵件的線上版本。 在電子郵件行銷中，將連結新增至映象頁面是很好的做法。 例如，使用者在收件匣中檢視電子郵件時遇到轉譯問題或影像損毀時，可以存取該電子郵件的映象頁面。 也建議基於協助工具原因或鼓勵社交分享，提供線上版本。
 
@@ -39,7 +45,7 @@ Adobe Campaign產生的映象頁面包含所有個人化資料。
 
 若要在電子郵件中新增映象頁面的連結，請執行下列步驟：
 
-1. 選取元素（文字或影像），然後按一下內容工具列中的[插入連結]。**&#x200B;**
+1. Select元素（文字或影像），然後按一下內容工具列中的「插入連結&#x200B;]**」。**[!UICONTROL 
 
    ![顯示[插入連結]選項的內容工具列](assets/message-tracking-mirror-page.png){zoomable="yes"}
 

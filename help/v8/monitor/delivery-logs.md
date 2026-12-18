@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 54%
+source-wordcount: '489'
+ht-degree: 50%
 ---
 # 監控傳遞記錄 {#delivery-logs}
 
@@ -22,6 +22,12 @@ ht-degree: 54%
 >id="acw_deliveries_email_preparation_logs"
 >title="傳遞記錄"
 >abstract="傳遞記錄顯示傳送作業的詳細資料。 其中會顯示傳送的詳細資料、已排除的目標、原因，以及開啟和點按數等追蹤資訊。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從傳遞儀表板存取傳遞記錄、排除專案及其原因，以及追蹤的URL和追蹤資料，以便在傳送後檢查警告、錯誤和狀態。
+
+>[!ENDSHADEBOX]
 
 在準備傳遞並按一下&#x200B;**傳送**&#x200B;按鈕後，瀏覽至傳遞記錄檔以檢查警告、錯誤、狀態、排除和追蹤資料。 可直接從訊息儀表板存取這些記錄。 其中會顯示傳送的詳細資料、已排除的目標、原因，以及開啟和點按數等追蹤資訊。
 

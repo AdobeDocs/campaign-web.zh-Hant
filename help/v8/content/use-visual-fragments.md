@@ -12,12 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '623'
-ht-degree: 14%
+source-wordcount: '661'
+ht-degree: 13%
 ---
 # 在您的電子郵件中新增視覺片段 {#use-visual-fragments}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用Email Designer將可重複使用的視覺區塊插入電子郵件或範本、使用唯讀片段以及中斷繼承，以便您可以在電子郵件需要時獨立編輯片段內容。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -40,7 +46,7 @@ ht-degree: 14%
 
 1. 使用[電子郵件Designer](../email/get-started-email-designer.md)開啟任何電子郵件或範本內容。
 
-1. 從左側邊欄選取&#x200B;**[!UICONTROL 片段]**&#x200B;圖示。
+1. 從左側邊欄Select **[!UICONTROL 片段]**&#x200B;圖示。
 
    ![在電子郵件Designer介面中顯示片段圖示的熒幕擷圖](assets/fragments-in-designer.png)
 
@@ -58,7 +64,7 @@ ht-degree: 14%
 
 1. 從清單拖放任何視覺化片段到您要插入它的區域。 如同任何其他元件，您可以在內容中移動片段。
 
-1. 選取片段以在右窗格中顯示其選項。
+1. Select片段，以在右窗格中顯示其選項。
 
    ![在右窗格中顯示片段選項的熒幕擷圖](assets/fragment-right-pane.png)
 
@@ -97,7 +103,7 @@ ht-degree: 14%
 
 若要中斷繼承，請遵循下列步驟：
 
-1. 選取視覺片段。
+1. Select視覺片段。
 
 1. 按一下內容工具列中的解鎖圖示。
 

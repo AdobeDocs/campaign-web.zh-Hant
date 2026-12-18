@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 58%
+source-wordcount: '417'
+ht-degree: 53%
 ---
 # 開始使用內容片段 {#gs-fragments}
 
@@ -27,6 +27,12 @@ ht-degree: 58%
 >id="acw_personalization_editor_fragments"
 >title="新增運算式片段"
 >abstract="運算式片段是預先定義的內容區塊，其中包含可以插入傳遞的特定轉譯。 例如，您可以新增標誌、問候訊息或訊息鏡像頁面的連結。 您還可以建立符合自己需求的運算式片段。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何區分視覺化片段的運算式片段，以及如何建立及插入內容片段，以便您可以更新一次可重複使用的區塊，並讓使用該區塊的每個訊息都反映變更。
+
+>[!ENDSHADEBOX]
 
 ## 什麼是內容片段？ {#what}
 

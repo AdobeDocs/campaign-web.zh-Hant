@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '534'
-ht-degree: 8%
+source-wordcount: '568'
+ht-degree: 7%
 ---
 # 排程傳遞傳送 {#schedule-sending}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何排程獨立電子郵件、簡訊和推播傳遞，以及如何排程行銷活動工作流程中的傳遞，讓您的訊息在您選擇的日期和時間發出。
+
+>[!ENDSHADEBOX]
 
 您可以排程傳遞的傳送。 步驟取決於是否為獨立（一次性）傳遞，或您是否正在行銷活動工作流程的內容中工作。
 

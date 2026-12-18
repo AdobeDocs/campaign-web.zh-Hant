@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1208'
 ht-degree: 10%
 ---
 # 建立內容實驗 {#content-experiment}
@@ -21,6 +21,12 @@ ht-degree: 10%
 >id="acw_deliveries_email_content_experiment"
 >title="內容實驗"
 >abstract="內容實驗能定義多個 A/B 測試傳遞變化版本，測量哪些變化版本最適合您的目標客群。 您可以變更傳遞內容、主旨或寄件者，測試不同版本並判斷哪個變化版本能產生最佳結果。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign Web中建立電子郵件內容實驗、設定對象配置和成功策略，以及定義內容處理，以便測量哪個變體對目標對象的最佳效能。
+
+>[!ENDSHADEBOX]
 
 ## 關於內容實驗 {#about-content-experiment}
 
@@ -70,7 +76,7 @@ Adobe Campaign Web 的內容實驗能定義多個 A/B 測試傳遞變化版本�
 
 ### 獲勝策略 {#winning-strategy}
 
-選取將用於決定成功變體的量度：
+Select將用於決定成功變體的量度：
 
 * **[!UICONTROL 最佳開啟率]** （預設）：電子郵件開啟百分比最高的變體獲勝
 * **[!UICONTROL 最佳點進率]**：電子郵件中點按百分比最高的變體會獲勝
@@ -131,7 +137,7 @@ Adobe Campaign Web 的內容實驗能定義多個 A/B 測試傳遞變化版本�
 
 1. 實驗執行後，請監視傳送控制面板中顯示的不同量度。
 
-當實驗執行時，您可以按一下&#x200B;**[!UICONTROL 停止傳送]**&#x200B;以結束實驗。 您也可以按一下&#x200B;**[!UICONTROL 選取並傳送給獲勝者]**，決定在實驗結束前手動傳送。
+當實驗執行時，您可以按一下&#x200B;**[!UICONTROL 停止傳送]**&#x200B;以結束實驗。 您也可以按一下&#x200B;**[!UICONTROL Select並傳送給獲勝者]**，決定在實驗結束前手動傳送。
 
 >[!NOTE]
 >

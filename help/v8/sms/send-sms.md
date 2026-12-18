@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '405'
-ht-degree: 12%
+source-wordcount: '439'
+ht-degree: 11%
 ---
 # 預覽並傳送簡訊傳遞 {#send-sms-delivery}
 
@@ -25,6 +25,12 @@ ht-degree: 12%
 >id="acw_deliveries_metrics_newquarantines"
 >title="新的隔離量度"
 >abstract="傳遞失敗 (使用者未知、網域無效) 後被隔離的地址總數與要傳遞之訊息數量的關係。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用測試設定檔預覽您的SMS、測試訊息並傳送傳遞，以便您能夠確認個人化內容在到達主要對象之前正確顯示。
+
+>[!ENDSHADEBOX]
 
 ## 預覽您的SMS傳送 {#preview-sms}
 

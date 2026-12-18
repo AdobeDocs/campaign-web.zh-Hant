@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '242'
-ht-degree: 24%
+source-wordcount: '277'
+ht-degree: 21%
 ---
 # 持續傳遞 {#continuous-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用持續傳遞將收件者新增至單一現有傳遞，並選取傳遞範本，讓傳送和追蹤記錄保持與一個傳遞執行個體關聯，以簡化報告。
+
+>[!ENDSHADEBOX]
 
 **持續傳遞**&#x200B;活動可讓您新增收件者到現有的傳遞。 此傳遞類型不需要每次都建立新的傳遞，對於少量的警示或依需求傳送的通知而言，能大幅提升效率。
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '270'
 ht-degree: 2%
 ---
 # 依網域劃分{#breakdown-by-domains}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用傳送錯誤的廣播統計資料，以及開啟、點按和垃圾郵件宣告的追蹤統計資料，依收件者網域分析電子郵件效能，以瞭解每個客戶網域的回應方式。
+
+>[!ENDSHADEBOX]
 
 此報表包含電子郵件傳遞對象中代表之每個網域的效能資料。 如果是行銷活動或方案報表，則效能資料可供多個對象使用。 此資料可讓您分析每個網域在回應特定事件時的行為。 例如，連結顯示、封鎖清單上的URL等。
 

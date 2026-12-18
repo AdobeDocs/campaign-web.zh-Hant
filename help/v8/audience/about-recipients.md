@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '441'
-ht-degree: 14%
+source-wordcount: '478'
+ht-degree: 13%
 ---
 # 開始使用輪廓 {#profiles}
 
@@ -24,6 +24,12 @@ ht-degree: 14%
 >id="acw_recipients_list"
 >title="輪廓"
 >abstract="輪廓是專門接收 Adobe Campaign 所傳送之訊息的記錄。 在此清單中，您可以根據您的權限查看輪廓的詳細資料。 使用篩選選項瀏覽此清單。 您可以編輯和更新一小組輪廓屬性。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用設定檔來建立及個人化對象，並開啟設定檔清單以篩選記錄及檢閱詳細資料，以便您可以監視及管理您有權存取的資料。
+
+>[!ENDSHADEBOX]
 
 ## 什麼是設定檔？ {#what}
 
@@ -55,4 +61,4 @@ ht-degree: 14%
 
 瞭解如何使用Campaign網頁使用者介面存取、管理和探索設定檔。
 
->[!VIDEO](https://video.tv.adobe.com/v/3448375?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3427293?quality=12)

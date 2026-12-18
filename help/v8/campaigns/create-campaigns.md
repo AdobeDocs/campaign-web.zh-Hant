@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 40%
+source-wordcount: '489'
+ht-degree: 37%
 ---
 # 建立您的第一個行銷活動 {#create-first-campaigns}
 
@@ -31,6 +31,12 @@ ht-degree: 40%
 >title="行銷活動屬性"
 >abstract="在此畫面中，您可以檢查和更新行銷活動設定：其標籤、內部名稱、資料夾和說明。 您還可以檢視其指派的使用者。"
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立行銷活動、監視和追蹤行銷活動、定義其排程，以及在跨頻道行銷活動中合併頻道，以便從單一位置執行協調的通訊。
+
+>[!ENDSHADEBOX]
+
 若要建立新的行銷活動，請定義其設定、排程並包含工作流程與傳送。
 
 ## 建立行銷活動。 {#campaign-create}
@@ -41,7 +47,7 @@ ht-degree: 40%
 
    ![在行銷活動功能表中顯示[建立行銷活動]按鈕的熒幕擷圖](assets/create-campaign-button.png)
 
-1. 選取要使用的&#x200B;**範本**，並提供促銷活動的標籤。 [閱讀全文](manage-campaigns.md#manage-campaign-templates)。
+1. Select要使用的&#x200B;**範本**，並提供行銷活動的標籤。 [閱讀全文](manage-campaigns.md#manage-campaign-templates)。
 1. 如有需要，請變更下列&#x200B;**其他選項**：內部名稱、資料夾、工作負責人、說明和性質。
 1. 定義行銷活動的&#x200B;**排程**。 在[本節](#campaign-schedule)中瞭解如何設定行銷活動排程。
 1. 按一下「**建立**」。

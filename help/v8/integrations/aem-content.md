@@ -19,18 +19,24 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '615'
-ht-degree: 5%
+source-wordcount: '649'
+ht-degree: 4%
 ---
 # 使用[!DNL Adobe Experience Manager as a Cloud Service]管理範本{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將Adobe Campaign Web整合與[!DNL Adobe Experience Manager as a Cloud Service]搭配使用、建立範本，以及將其匯入電子郵件傳遞，以便您可以在Adobe Experience Manager中直接管理電子郵件內容。
+
+>[!ENDSHADEBOX]
 
 ## 開始使用 [!DNL Adobe Experience Manager as a Cloud Service]{#create-aem}
 
 Adobe Campaign網頁介面與Adobe Experience Manager的整合，使得直接在Adobe Experience Manager平台中管理電子郵件傳遞內容和表單的工作得以簡化。
 
-![](assets/do-not-localize/book.png) [進一步瞭解Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/getting-started/quick-start.html?lang=zh-Hant)
+![](assets/do-not-localize/book.png)[進一步瞭解Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/getting-started/quick-start.html?lang=en)
 
 ## 在[!DNL Adobe Experience Manager as a Cloud Service]中建立範本{#create-aem-template}
 
@@ -38,15 +44,15 @@ Adobe Campaign網頁介面與Adobe Experience Manager的整合，使得直接在
 
 1. 存取&#x200B;**[!UICONTROL 行銷活動>品牌名稱>主要區域>頁面名稱]**。
 
-1. 按一下「建立&#x200B;**&#x200B;**」，然後從下拉式功能表中選取「**[!UICONTROL 頁面]**」。
+1. 按一下「建立&#x200B;****」，然後從下拉式功能表中選取「**[!UICONTROL 頁面]**」。
 
    ![在下拉式功能表中顯示[建立]按鈕和[頁面]選項的熒幕擷圖。](assets/aem_1.png)
 
-1. 選取&#x200B;**[!UICONTROL Adobe Campaign電子郵件]**&#x200B;範本，並命名您的Newsletter。
+1. Select **[!UICONTROL Adobe Campaign電子郵件]**&#x200B;範本，並命名您的Newsletter。
 
    ![[顯示「Adobe Campaign電子郵件」範本選取範圍與命名欄位的熒幕擷圖。]](assets/aem_2.png)
 
-1. 透過新增元件來自訂您的電子郵件內容，例如來自Adobe Campaign的個人化欄位。 [了解更多](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/authoring/aem-adobe-campaign/campaign.html?lang=zh-Hant#editing-email-content)
+1. 透過新增元件來自訂您的電子郵件內容，例如來自Adobe Campaign的個人化欄位。 [了解更多](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/authoring/aem-adobe-campaign/campaign.html?lang=en#editing-email-content)
 
 1. 電子郵件準備就緒後，請瀏覽至&#x200B;**[!UICONTROL 頁面資訊]**&#x200B;功能表，然後按一下&#x200B;**[!UICONTROL 開始工作流程]**。
 
@@ -84,9 +90,9 @@ Adobe Campaign網頁介面與Adobe Experience Manager的整合，使得直接在
 
 1. 按一下&#x200B;**[!UICONTROL 編輯內容]**。
 
-1. 從&#x200B;**[!UICONTROL 編輯內容]**&#x200B;功能表，按一下&#x200B;**[!UICONTROL 選取AEM內容]**。
+1. 從&#x200B;**[!UICONTROL 編輯內容]**&#x200B;功能表，按一下&#x200B;**[!UICONTROL Select AEM內容]**。
 
-   ![熒幕擷圖顯示[編輯內容]功能表中的[選取AEM內容]選項。](assets/aem_6.png)
+   ![熒幕擷圖顯示[編輯內容]功能表中的[Select AEM內容]選項。](assets/aem_6.png)
 
 1. 瀏覽您的AEM範本，並選取要匯入至Campaign網頁的範本。
 

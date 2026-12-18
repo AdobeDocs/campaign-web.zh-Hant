@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '718'
-ht-degree: 24%
+source-wordcount: '752'
+ht-degree: 23%
 ---
 # 傳遞提醒條件 {#delivery-alerting-criteria}
 
@@ -25,6 +25,12 @@ ht-degree: 24%
 >id="acw_delivery_alerting_criteria"
 >title="傳遞警報條件儀表板"
 >abstract="Campaign Web 使用者介面提供了預先定義的警報標準 (輸送量低的傳遞、準備失敗的傳遞…)，您可以將其新增至儀表板。 您還可以建立符合自己需求的條件。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用預先定義的警示准則並建立您自己的准則，讓您的傳送警示儀表板可以標示傳送量低或準備失敗等問題。
+
+>[!ENDSHADEBOX]
 
 Campaign Web使用者介面提供預先定義的警示准則，例如低輸送量的傳遞或準備失敗的傳遞，您可將其新增至您的儀表板。 您還可以建立符合自己需求的條件。
 

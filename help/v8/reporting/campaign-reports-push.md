@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 23%
+source-wordcount: '579'
+ht-degree: 22%
 ---
 # 推播頻道的行銷活動報表 {#campaign-reports-push-channel}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用傳遞摘要量度、初始目標對象統計資料和執行統計資料來分析推播促銷活動績效，以便您一眼就能看到成功的訊息、錯誤和新隔離。
+
+>[!ENDSHADEBOX]
 
 每個行銷活動報告都會分成不同的Widget，詳細說明行銷活動的成功和錯誤。 推播管道的報表和量度詳情如下。 在[此頁面](campaign-reports.md)瞭解如何存取您的行銷活動報告。
 
@@ -88,7 +94,7 @@ ht-degree: 23%
 
 * **[!UICONTROL 新隔離]**：在傳送失敗（例如無效註冊、郵件拒絕或裝載錯誤）之後被隔離的地址總數，與要傳送的郵件數相關。
 
-  推播通知錯誤型別列在[Adobe Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hant#push-error-types){target="_blank"}中。
+  推播通知錯誤型別列在[Adobe Campaign v8 （使用者端主控台）檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){target="_blank"}中。
 
 +++
 

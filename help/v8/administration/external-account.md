@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '674'
+source-wordcount: '710'
 ht-degree: 2%
 ---
 # 促銷活動特定外部帳戶 {#external-account}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何填寫連線欄位，以設定退信郵件(POP3)、路由及執行個體外部帳戶，讓您的Adobe Campaign環境可以接收回信並與執行個體通訊。
+
+>[!ENDSHADEBOX]
 
 請依照下列步驟，根據您選取的外部帳戶型別進行帳戶設定。
 
@@ -40,7 +46,7 @@ ht-degree: 2%
   * POP3不安全（預設連線埠110）。
   * POP3安全於SSL之上（預設連線埠995）。
 
-* **[!UICONTROL 函式]** — 選取&#x200B;**[!UICONTROL 傳入電子郵件]**&#x200B;設定接收傳入電子郵件的帳戶，或選取&#x200B;**[!UICONTROL SOAP路由器]**&#x200B;處理SOAP要求。
+* **[!UICONTROL 功能]** - Select **[!UICONTROL 傳入電子郵件]**，可設定接收傳入電子郵件的帳戶，或&#x200B;**[!UICONTROL SOAP路由器]**，可處理SOAP要求。
 
 >[!IMPORTANT]
 >
@@ -74,11 +80,11 @@ ht-degree: 2%
 
 1. 建立外部帳戶。 [了解更多](create-external-account.md)
 
-1. 選取&#x200B;**[!UICONTROL 路由]**&#x200B;型別。
+1. Select **[!UICONTROL 路由]**&#x200B;型別。
 
    ![顯示路由外部帳戶型別選擇的熒幕擷圖。](assets/external-account-routing.png){zoomable="yes"}
 
-1. 選取想要的頻道，然後按一下&#x200B;**[!UICONTROL 建立]**。
+1. Select所需的頻道，然後按一下&#x200B;**[!UICONTROL 建立]**。
 
 1. 在外部帳戶&#x200B;**[!UICONTROL 詳細資料]**&#x200B;區段中，預設會選取&#x200B;**[!UICONTROL 外部]**&#x200B;作為&#x200B;**[!UICONTROL 傳遞模式]**。
 
@@ -110,6 +116,6 @@ ht-degree: 2%
 
 * **[!UICONTROL 方法]** — 在Web服務或同盟資料存取(FDA)之間選擇。
 
-  針對FDA，請選取您的FDA帳戶。 請注意，與外部系統的Campaign連線僅限於進階使用者，而且只能從使用者端主控台使用。 [了解更多](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/fda#_blank)
+  針對FDA，請選取您的FDA帳戶。 請注意，與外部系統的Campaign連線僅限於進階使用者，而且只能從使用者端主控台使用。 [了解更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/fda#_blank)
 
 * **[!UICONTROL 建立封存工作流程]** — 對於在訊息中心中註冊的每個執行執行個體，無論您是否有一或多個執行個體，請為與該執行個體相關聯的每個外部帳戶建立個別的封存工作流程。

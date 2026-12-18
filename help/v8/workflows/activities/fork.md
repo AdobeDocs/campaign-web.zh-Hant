@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 51%
+source-wordcount: '219'
+ht-degree: 42%
 ---
 # 分支 {#fork}
 
@@ -27,6 +27,12 @@ ht-degree: 51%
 >id="acw_orchestration_fork_transitions"
 >title="分支活動轉變"
 >abstract="依預設，透過&#x200B;**分支**&#x200B;活動建立二個轉變。 按一下&#x200B;**新增轉變**&#x200B;按鈕以定義額外的傳出轉變，並輸入其標籤。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用「分支」活動建立同時的工作流程分支、新增並標籤出站轉變，並遵循執行查詢或同時傳送電子郵件和簡訊的範例以並行執行工作。
+
+>[!ENDSHADEBOX]
 
 「**分支**」活動是一種&#x200B;**流程控制**&#x200B;活動。 它可讓您建立出站轉變，以同時啟動多個活動。
 

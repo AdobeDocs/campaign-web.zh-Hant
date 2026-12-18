@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
+source-wordcount: '1290'
 ht-degree: 3%
 ---
 # 疑難排解{#troubleshooting}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何尋找動態報告的語言可用性、解釋為何唯一量度總計與個別列不同，以及調查報告開啟次數與資料庫計數之間的差異，以解決常見的報告問題。
+
+>[!ENDSHADEBOX]
 
 您可以在本小節中找到與動態報告相關的常見問題。
 
@@ -115,9 +121,9 @@ P1會在第一天開啟電子郵件兩次，然後在第二天開啟樹狀結構
 ## 如何計算週期性/交易式傳送的計數？ {#counts-recurring-deliveries}
 
 處理循環和交易式傳送時，這些計數將同時歸因於父傳送和子傳送。
-我們以名為&#x200B;**R1**&#x200B;的週期性傳遞為例，設定為每天在第1天(RC1)、第2天(RC2)和第3天(RC3)執行。
-假設只有一個人員會多次開啟所有子傳送。 在此情況下，個別週期性子傳遞會分別將&#x200B;**[!UICONTROL Open]**&#x200B;計數顯示為1。
-但是，由於同一人按一下所有傳遞，因此父項循環傳遞也會有&#x200B;**[!UICONTROL 唯一開啟]**&#x200B;為1。
+我們以名為**R1**的週期性傳遞為例，設定為每天在第1天(RC1)、第2天(RC2)和第3天(RC3)執行。
+假設只有一個人員會多次開啟所有子傳送。 在此情況下，個別週期性子傳遞會分別將**[!UICONTROL Open]**計數顯示為1。
+但是，由於同一人按一下所有傳遞，因此父項循環傳遞也會有**[!UICONTROL 唯一開啟]**&#x200B;為1。
 
 報表應如下所示：
 

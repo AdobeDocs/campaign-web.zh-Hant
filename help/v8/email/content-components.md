@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
-ht-degree: 30%
+source-wordcount: '1556'
+ht-degree: 29%
 ---
 # 使用內容元件 {#content-components}
 
@@ -40,6 +40,12 @@ ht-degree: 30%
 >id="ac_content_components_template"
 >title="關於內容"
 >abstract="內容元件指可用於建立範本版面的空白內容預留位置。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在電子郵件Designer的電子郵件結構中新增內容元件、套用具有容器的獨立樣式，以及設定將收件者導向至其他頁面的按鈕，以便您量身打造電子郵件的每個元素。
+
+>[!ENDSHADEBOX]
 
 建立電子郵件內容時，**[!UICONTROL 內容]**&#x200B;元件可讓您使用原始的空白元件來個人化電子郵件，這些元件一旦放入電子郵件中即可使用。
 
@@ -175,17 +181,17 @@ ht-degree: 30%
    >
    >此選項需要作用中的Adobe Experience Manager as a Cloud Service授權。
 
-   瀏覽資料夾以找出所需的特定資產，或使用搜尋列有效率地尋找資產。 找到資產後，按一下&#x200B;**[!UICONTROL 選取]**。
+   瀏覽資料夾以找出所需的特定資產，或使用搜尋列有效率地尋找資產。 找到資產後，請按一下&#x200B;**[!UICONTROL Select]**。
 
    ![熒幕擷圖顯示電子郵件Designer中的資產選取程式。](assets/email_designer_29.png){zoomable="yes"}
 
-   若要進一步瞭解如何在Adobe Experience Manager中上傳和新增資產，請參閱[Adobe Experience Manager as a Cloud Service檔案](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/assets/manage/add-assets.html?lang=zh-Hant)。
+   若要進一步瞭解如何在Adobe Experience Manager中上傳和新增資產，請參閱[Adobe Experience Manager as a Cloud Service檔案](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/assets/manage/add-assets.html)。
 
    +++
 
    +++**[!UICONTROL 匯入]**
 
-   選取此選項，即可從電腦上傳新影像。 檔案會以公用資源的形式上傳至Adobe Campaign執行個體。
+   Select此選項可從電腦上傳新影像。 檔案會以公用資源的形式上傳至Adobe Campaign執行個體。
 
    +++
 
@@ -201,7 +207,7 @@ ht-degree: 30%
    >
    >安全性限制與「使用者端主控台」中的相同：根據您的使用者許可權，您只能選取您有權存取的資源。
 
-   選取資源，然後按一下&#x200B;**[!UICONTROL 確認]**。
+   Select資源，然後按一下&#x200B;**[!UICONTROL 確認]**。
 
    +++
 

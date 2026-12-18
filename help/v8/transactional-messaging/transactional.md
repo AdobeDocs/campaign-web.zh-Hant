@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '258'
-ht-degree: 13%
+source-wordcount: '294'
+ht-degree: 11%
 ---
 # 關於交易型傳訊 {#transactional-messaging}
 
@@ -25,6 +25,12 @@ ht-degree: 13%
 >id="acw_transacmessages"
 >title="交易型訊息傳遞功能"
 >abstract="交易型傳訊是 Adobe Campaign 中專門用來處理觸發訊息的模組。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用資訊系統中的事件來觸發個人化訊息，以及在何處尋找異動訊息清單、範本和執行歷程記錄，以便傳送通知，例如訂單確認。
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!CONTEXTUALHELP]

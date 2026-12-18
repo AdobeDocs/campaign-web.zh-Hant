@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '800'
-ht-degree: 21%
+source-wordcount: '839'
+ht-degree: 20%
 ---
 # 設定控制組 {#control-group}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何啟用控制組、從主要目標擷取設定檔或新增額外族群，以及比較結果，以便評估行銷活動對收到訊息的收件者的影響。
+
+>[!ENDSHADEBOX]
 
 控制組是從傳送中排除的子族群。 您可以定義控制組以避免傳送訊息給部分對象，並將傳送後的行為與主要目標進行比較。 此選項有助於評估行銷活動的影響。
 
@@ -65,7 +71,7 @@ ht-degree: 21%
 
 例如，若要建立具有100個最新設定檔的控制組，請遵循下列步驟：
 
-1. 選取&#x200B;**年齡**&#x200B;欄位作為排序條件。 保留&#x200B;**遞增**&#x200B;排序選項。
+1. 將&#x200B;**Age**&#x200B;欄位作為排序條件Select。 保留&#x200B;**遞增**&#x200B;排序選項。
 1. 新增&#x200B;**建立日期**&#x200B;欄位。 變更為&#x200B;**遞減**&#x200B;排序選項。
 1. 在&#x200B;**大小限制**&#x200B;區段中將100定義為臨界值。
 
@@ -125,4 +131,4 @@ ht-degree: 21%
 
 傳送後，擷取傳送記錄檔，以比較未接收通訊的設定檔與有效目標之間的行為。 使用傳送記錄來建置新目標定位。
 
-若要檢視已從目標移除的設定檔，請檢查&#x200B;**傳遞記錄**。 在本節[&#128279;](#check-control-group)瞭解更多。
+若要檢視已從目標移除的設定檔，請檢查&#x200B;**傳遞記錄**。 在本節](#check-control-group)瞭解更多[。

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '245'
+source-wordcount: '282'
 ht-degree: 2%
 ---
 # 測試電子郵件轉譯 {#email-rendering}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[!DNL Adobe Campaign]中符合電子郵件轉譯的必要條件、連線您的Litmus帳戶，以及執行可在案頭、行動裝置和Web型使用者端顯示預覽的測試，讓您的訊息以最佳方式顯示給收件者。
+
+>[!ENDSHADEBOX]
 
 在傳送電子郵件之前，請確定您的訊息在各種Web使用者端與裝置間以最佳方式向收件者顯示。
 
@@ -32,13 +38,13 @@ ht-degree: 2%
 若要存取電子郵件呈現功能，請完成下列必要條件：
 
 * 擁有Litmus帳戶。
-* 選取設定檔及/或測試設定檔。 在[本節](preview-content.md)中瞭解如何操作。
+* Select設定檔及/或測試設定檔。 在[本節](preview-content.md)中瞭解如何操作。
 
 然後，請遵循以下步驟。
 
 1. 在[編輯內容](../email/edit-content.md)畫面或[電子郵件Designer](../email/get-started-email-designer.md)中，按一下&#x200B;**[!UICONTROL 模擬內容]**&#x200B;按鈕。
 
-1. 選取&#x200B;**[!UICONTROL 轉譯電子郵件]**&#x200B;按鈕。
+1. Select **[!UICONTROL 轉譯電子郵件]**&#x200B;按鈕。
 
    在電子郵件編輯器中![模擬內容按鈕](assets/simulate-rendering-button.png){zoomable="yes"}
 

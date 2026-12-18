@@ -11,16 +11,22 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
+source-wordcount: '1685'
 ht-degree: 4%
 ---
 # 設計 iOS 豐富的推播傳遞 {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何為iOS選擇豐富推送範本，以及設定音效、徽章、色彩和進階選項，以便您可以傳送包含影像、按鈕和更豐富格式的通知。
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->在設計豐富推送通知之前，您需要設定您的V2聯結器。 如需詳細程式，請參閱[此頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application)。
+>在設計豐富推送通知之前，您需要設定您的V2聯結器。 如需詳細程式，請參閱[此頁面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application)。
 
 ## 定義通知的內容 {#push-message}
 
