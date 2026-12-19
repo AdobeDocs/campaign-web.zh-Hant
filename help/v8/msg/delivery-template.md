@@ -36,10 +36,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 19%
+source-wordcount: '1144'
+ht-degree: 18%
 ---
 # 使用傳遞範本 {#work-with-delivery-templates}
 
@@ -47,6 +47,12 @@ ht-degree: 19%
 >id="acw_delivery_template_for_campaign"
 >title="傳遞範本"
 >abstract="若要加速和改善設計流程，建立傳遞範本以便在各個行銷活動中重複使用自訂內容和設定。 此功能將創意外觀標準化，能夠更快地執行和啟動行銷活動。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取及管理傳遞範本、透過複製範本、轉換傳遞或全新開始建立範本，以及測試範本，讓您可在行銷活動中重複使用內容和設定。
+
+>[!ENDSHADEBOX]
 
 若要加速和改善設計流程，建立傳遞範本以便在各個行銷活動中重複使用自訂內容和設定。 此功能將創意外觀標準化，能夠更快地執行和啟動行銷活動。
 
@@ -172,7 +178,7 @@ Campaign包含每個管道的內建範本：電子郵件、推播和簡訊。 �
 
    ![建立範本按鈕](assets/templates-create-button.png){zoomable="yes"}
 
-1. 選取您要用於範本的管道。
+1. Select您要用於範本的管道。
 1. 預設會使用該管道的內建傳遞範本，協助您建立自己的範本。 使用所選管道右側的專用按鈕，根據需要選擇另一個範本。
 
    新範本的![頻道選擇](assets/templates-channel-browse.png){zoomable="yes"}
@@ -208,7 +214,7 @@ Campaign包含每個管道的內建範本：電子郵件、推播和簡訊。 �
 
    ![模擬內容按鈕](assets/templates-simulate-button.png){zoomable="yes"}
 
-1. 選取一或多個測試設定檔，以檢查您的電子郵件呈現。 您也可以從資料庫中選取真正的設定檔。 [進一步瞭解測試設定檔](../audience/test-profiles.md)
+1. Select一或多個測試設定檔，以檢查您的電子郵件呈現。 您也可以從資料庫中選取真正的設定檔。 [進一步瞭解測試設定檔](../audience/test-profiles.md)
 
 1. 在不同的設定檔之間切換，以根據選取的設定檔取得訊息的個人化表示。 您也可以調整縮放等級，並選擇案頭或行動檢視。
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '286'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # 新增元件{#adding-components}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選擇維度、量度、區段和時段、將其拖曳至面板，以及調整具有列設定和搜尋的自由表格，以便您建立可回答您問題的動態報告。
+
+>[!ENDSHADEBOX]
 
 元件可協助您使用不同的維度、量度和時段來自訂報表。
 

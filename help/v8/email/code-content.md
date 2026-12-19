@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 12%
+source-wordcount: '209'
+ht-degree: 10%
 ---
 # 撰寫您自己電子郵件內容的程式碼 {#code-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用[!UICONTROL 在電子郵件HTML中使用您自己的]程式碼輸入原始Designer，從左側窗格新增個人化，以及使用測試設定檔預覽結果，以便您直接在程式碼中建置電子郵件內容。
+
+>[!ENDSHADEBOX]
 
 使用您自己的&#x200B;**[!UICONTROL 編碼模式]**&#x200B;來匯入原始HTML並編碼您的電子郵件內容。
 

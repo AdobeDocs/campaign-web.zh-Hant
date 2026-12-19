@@ -25,14 +25,20 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 6%
+source-wordcount: '313'
+ht-degree: 5%
 ---
 # 使用電子郵件內容範本 {#use-email-templates}
 
-當[建立電子郵件](../email/create-email.md)時，請使用&#x200B;**[!UICONTROL 建立您的電子郵件]**&#x200B;介面的&#x200B;**[!UICONTROL 選取設計範本]**&#x200B;區段，以從範本開始建立您的內容。
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Email Designer中選擇[!UICONTROL 範例範本]和[!UICONTROL 儲存的範本]、預覽可用的設計並套用設計，以便您開始從範本建立您的電子郵件內容。
+
+>[!ENDSHADEBOX]
+
+當[建立電子郵件](../email/create-email.md)時，請使用&#x200B;**[!UICONTROL 建立您的電子郵件]**&#x200B;介面的&#x200B;**[!UICONTROL Select設計範本]**&#x200B;區段，以從範本開始建立您的內容。
 
 ![電子郵件Designer介面顯示可用的範本](assets/email_designer-templates.png){zoomable="yes"}
 
@@ -62,7 +68,7 @@ ht-degree: 6%
 
    ![電子郵件Designer中已儲存的範本清單](assets/email_designer-saved-templates.png){zoomable="yes"}
 
-1. 從清單中選取範本以顯示其內容。
+1. 從清單中Select範本以顯示其內容。
 
 1. 使用向右和向左箭頭在範本之間導覽（根據您的選取範圍選擇範例或儲存）。
 

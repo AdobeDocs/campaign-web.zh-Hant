@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1266'
-ht-degree: 27%
+source-wordcount: '1301'
+ht-degree: 26%
 ---
 # 傳輸檔案 {#transfer-file}
 
@@ -48,6 +48,12 @@ ht-degree: 27%
 >title="傳輸檔案來源"
 >abstract="輸入所需的檔案名稱。"
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選擇檔案傳輸通訊協定和作業、定義遠端伺服器目的地以及設定檔案歷史化，然後檢閱進階選項和錯誤管理，以可靠地接收或傳送檔案。
+
+>[!ENDSHADEBOX]
+
 **傳輸檔案**&#x200B;活動是&#x200B;**資料管理**&#x200B;活動。 它可讓您接收或傳送檔案、測試檔案是否存在，或列出伺服器上的檔案。 使用的通訊協定可以是伺服器對伺服器通訊協定或 HTTP 通訊協定。
 
 >[!NOTE]
@@ -63,7 +69,7 @@ ht-degree: 27%
    * 針對HTTP通訊協定，選取&#x200B;**[!UICONTROL 網頁下載]**。 這可讓您執行GET或POST操作，以明確的URL、外部帳戶或Adobe Campaign執行個體下載檔案。
    * 對於其他伺服器對伺服器通訊協定和相關動作，請選取&#x200B;**[!UICONTROL 檔案傳輸]**。
 
-1. 選取要對活動執行的動作。 可用的動作取決於您選取的轉移型別。 請展開下列各節以取得詳細資訊。
+1. Select要針對活動執行的動作。 可用的動作取決於您選取的轉移型別。 請展開下列各節以取得詳細資訊。
 
    +++**檔案傳輸**&#x200B;型別活動可用的動作
 

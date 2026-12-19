@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1707'
+source-wordcount: '1740'
 ht-degree: 23%
 ---
 # 電子郵件頻道的行銷活動報告 {#campaign-reports-email-channel}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何分析電子郵件行銷活動傳遞結果、依錯誤型別和網域調查無法傳遞的專案，以及檢閱追蹤指標，以便瞭解收件者如何與您的訊息互動。
+
+>[!ENDSHADEBOX]
 
 每個行銷活動報告都會分成不同的Widget，詳細說明行銷活動的成功和錯誤。 有關電子郵件管道，報表和量度詳情如下。 在[此頁面](campaign-reports.md)中瞭解如何存取您的行銷活動報告。
 

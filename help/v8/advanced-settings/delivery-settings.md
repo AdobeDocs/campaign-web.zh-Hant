@@ -35,12 +35,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3646'
-ht-degree: 40%
+source-wordcount: '3681'
+ht-degree: 39%
 ---
 # 設定傳遞設定 {#del-settings}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定技術傳遞設定，包括型別規則、對象、傳遞、追蹤和重試選項，讓您知道範本定義了哪些引數，以及每個傳遞可能會多載哪些引數。
+
+>[!ENDSHADEBOX]
 
 傳遞設定是在傳遞範本中定義的&#x200B;**技術傳遞引數**。 每個傳遞都能讓這些量度超載。 這些設定可從編輯傳遞或傳遞範本時可用的&#x200B;**設定**&#x200B;按鈕取得。
 

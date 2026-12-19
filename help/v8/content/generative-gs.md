@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 22%
+source-wordcount: '968'
+ht-degree: 21%
 ---
 # 使用產生內容 {#generative-gs}
 
@@ -36,6 +36,12 @@ ht-degree: 22%
 >title="Adobe 生成式 AI 條款"
 >abstract="若要存取此功能，您必須同意 Adobe Experience Cloud 生成式 AI 使用者準則。 檢查此功能的任何輸出以確保其準確性而且適合您的使用案例。"
 >additional-url="https://www.adobe.com/tw/legal/licenses-terms/adobe-gen-ai-user-guidelines.html" text="Adobe 生成式 AI 使用者準則"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定存取Adobe Campaign Web中「產生內容」所需的許可權、套用其護欄和限制，以及使用其功能，以便您可以快速以多種語言產生具影響力的內容。
+
+>[!ENDSHADEBOX]
 
 >[!INFO]
 >

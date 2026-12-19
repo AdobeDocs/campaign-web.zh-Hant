@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 11%
+source-wordcount: '516'
+ht-degree: 10%
 ---
 # 更新資料 {#update-data}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選擇作業型別、識別目標籤錄以及定義欄位和條件，然後複查管理重複專案的進階選項，以便您可以對資料庫中的資料執行大量更新。
+
+>[!ENDSHADEBOX]
 
 **更新資料**&#x200B;活動是&#x200B;**資料管理**&#x200B;活動。 它可讓您對資料庫中的欄位執行大量更新。 數個選項可讓您自訂資料更新。
 

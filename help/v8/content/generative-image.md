@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
+source-wordcount: '1294'
 ht-degree: 2%
 ---
 # 產生影像 {#generative-image}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign Web中設定電子郵件和登入頁面的AI影像產生、檢閱變數和品牌一致性，以及產生推播通知的影像，以產生可與您的對象引起共鳴的品牌上視覺效果。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -50,7 +56,7 @@ ht-degree: 2%
    * **電子郵件**：建立並設定您的電子郵件傳遞後，請按一下&#x200B;**[!UICONTROL 編輯內容]**。 [了解更多](../email/create-email-content.md)
    * **登陸頁面**：建立並設定您的登陸頁面後，請按一下&#x200B;**[!UICONTROL 編輯內容]**。 [了解更多](../landing-pages/create-lp.md)
 
-1. 選取您要變更的資產，並存取&#x200B;**[!UICONTROL 產生內容]**&#x200B;功能表。
+1. Select您要變更的資產，並存取&#x200B;**[!UICONTROL 產生內容]**&#x200B;功能表。
 
    ![熒幕擷圖顯示Adobe Campaign Web中的文字元件選取專案](assets/image-genai-1.png){zoomable="yes"}
 
@@ -60,7 +66,7 @@ ht-degree: 2%
 
 1. 啟用&#x200B;**[!UICONTROL 參考樣式]**&#x200B;選項，以使用AI根據選取的內容個人化新內容。
 
-1. 選取您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
+1. Select您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
 
 1. 描述您要在&#x200B;**[!UICONTROL 提示]**&#x200B;欄位中產生的內容，以微調內容。
 
@@ -70,7 +76,7 @@ ht-degree: 2%
 
 1. 使用&#x200B;**[!UICONTROL 影像設定]**&#x200B;選項量身打造您的提示：
 
-   * **[!UICONTROL 產生式模型]**：從現成可用的&#x200B;**[!UICONTROL Adobe模型]**、**[!UICONTROL 提供特殊功能的「合作夥伴」模型]**&#x200B;或&#x200B;**[!UICONTROL 根據您的品牌資產訓練的自訂模型]**&#x200B;中選取。 [了解更多](generative-models.md)
+   * **[!UICONTROL 產生式模型]**：來自現成可用的&#x200B;**[!UICONTROL Adobe模型]**&#x200B;的Select、適用於特殊功能的&#x200B;**[!UICONTROL 合作夥伴模型]**，或針對您的品牌資產訓練的&#x200B;**[!UICONTROL 自訂模型]**。 [了解更多](generative-models.md)
    * **[!UICONTROL 外觀比例]**：決定資產的寬度和高度。 從常見比例（如16:9、4:3、3:2或1:1）中選擇，或輸入自訂大小。
    * **[!UICONTROL 內容型別]**：將視覺元素的本質分類，區分不同的視覺呈現形式，例如像片、圖形或藝術品。
    * **[!UICONTROL 視覺強度]**：調整影像的強度，控制影像的影響。 較低的設定(2)可建立較柔和的外觀，而較高的設定(10)則使影像更鮮豔。
@@ -104,7 +110,7 @@ ht-degree: 2%
 
 1. 開啟&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;標籤，檢視您的內容如何與您的[品牌指南](../content/brands.md)一致。
 
-1. 找到適當的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適當的內容後，請按一下&#x200B;**[!UICONTROL Select]**。
 
 1. 定義訊息內容後，按一下&#x200B;**[!UICONTROL 模擬內容]**&#x200B;按鈕以控制轉譯，並使用測試設定檔檢查個人化設定。 [了解更多](../preview-test/preview-content.md)
 
@@ -130,7 +136,7 @@ ht-degree: 2%
 
 存取「產生內容」後，您可以調整產生設定，以建立與您的品牌相符的影像，並支援您的推播通知目標。 設定提示和影像引數，以產生針對行動顯示器最佳化的視覺效果。
 
-1. 選取您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
+1. Select您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
 
 1. 說明您要在&#x200B;**[!UICONTROL 提示]**&#x200B;欄位中產生的內容，以微調內容。
 
@@ -138,11 +144,11 @@ ht-degree: 2%
 
    ![產生包含提示欄位和選項的內容](assets/push-img-2.png){zoomable="yes"}
 
-1. 選取&#x200B;**[!UICONTROL 影像]**&#x200B;以僅產生資產。
+1. Select **[!UICONTROL 影像]**&#x200B;僅產生資產。
 
 1. 選擇您的&#x200B;**[!UICONTROL 影像設定]**：
 
-   * **[!UICONTROL 產生式模型]**：從現成可用的&#x200B;**[!UICONTROL Adobe模型]**、**[!UICONTROL 提供特殊功能的「合作夥伴」模型]**&#x200B;或&#x200B;**[!UICONTROL 根據您的品牌資產訓練的自訂模型]**&#x200B;中選取。 [了解更多](generative-models.md)
+   * **[!UICONTROL 產生式模型]**：來自現成可用的&#x200B;**[!UICONTROL Adobe模型]**&#x200B;的Select、適用於特殊功能的&#x200B;**[!UICONTROL 合作夥伴模型]**，或針對您的品牌資產訓練的&#x200B;**[!UICONTROL 自訂模型]**。 [了解更多](generative-models.md)
    * **[!UICONTROL 內容型別]**：將視覺元素的本質分類，區分不同的視覺呈現形式，例如像片、圖形或藝術品。
    * **[!UICONTROL 視覺強度]**：調整影像的強度，控制影像的影響。 較低的設定(2)可建立更柔和、更克制的外觀，而較高的設定(10)則可讓影像更生動、視覺效果更強大。
    * **[!UICONTROL 光線]**：調整影像中的光線，以調整其大氣的形狀，並反白顯示特定的元素。
@@ -172,6 +178,6 @@ ht-degree: 2%
 
 1. 開啟&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;標籤，檢視您的內容如何與您的[品牌指南](brands.md)一致。
 
-1. 找到適當的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適當的內容後，請按一下&#x200B;**[!UICONTROL Select]**。
 
 定義內容、對象和排程後，請準備推送傳送。 [了解更多](../monitor/prepare-send.md)

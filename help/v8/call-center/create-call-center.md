@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '759'
+source-wordcount: '795'
 ht-degree: 4%
 ---
 # 建立和傳送呼叫中心傳遞 {#create-call-center}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立獨立的客服中心傳遞、定義其對象、編輯內容，然後預覽、測試並傳送，以便您產生連絡中心的擷取檔案。
+
+>[!ENDSHADEBOX]
 
 您可以建立獨立的客服中心傳遞，或在行銷活動工作流程的內容中建立一個。 以下步驟詳細說明獨立（一次性）傳送的程式。 如果您在行銷活動工作流程的內容中工作，建立步驟將在[本節](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)中詳細說明。
 
@@ -31,7 +37,7 @@ ht-degree: 4%
 
 請依照下列步驟建立傳遞並設定其屬性：
 
-1. 選取&#x200B;**[!UICONTROL 傳遞]**&#x200B;功能表並按一下&#x200B;**[!UICONTROL 建立傳遞]**&#x200B;按鈕。
+1. Select **[!UICONTROL 傳遞]**&#x200B;功能表，然後按一下&#x200B;**[!UICONTROL 建立傳遞]**&#x200B;按鈕。
 
 1. 選擇&#x200B;**[!UICONTROL 客服中心]**&#x200B;作為頻道，然後按一下&#x200B;**[!UICONTROL 建立傳遞]**&#x200B;以進行確認。
 
@@ -53,7 +59,7 @@ ht-degree: 4%
 
 現在，您需要定義擷取檔案的目標對象。
 
-1. 在傳遞頁面的&#x200B;**[!UICONTROL 對象]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL 選取對象]**。
+1. 從傳遞頁面的&#x200B;**[!UICONTROL 對象]**&#x200B;區段，按一下&#x200B;**[!UICONTROL Select對象]**。
 
    ![顯示客服中心傳遞對象選擇的熒幕擷圖](assets/cc-audience.png){zoomable="yes"}
 
@@ -80,7 +86,7 @@ ht-degree: 4%
 
 1. 指定&#x200B;**[!UICONTROL 檔案名稱]**。 若要瞭解如何個人化檔案名稱，請參閱此[頁面](../personalization/personalize.md)。
 
-1. 選取&#x200B;**[!UICONTROL 檔案格式]**： **文字**、**使用固定寬度資料行的文字**、**CSV (Excel)**&#x200B;或&#x200B;**XML**。
+1. Select **[!UICONTROL 檔案格式]**： **文字**、**使用固定寬度資料行的文字**、**CSV (Excel)**&#x200B;或&#x200B;**XML**。
 
    ![顯示呼叫中心傳遞內容編輯的熒幕擷圖](assets/cc-content.png){zoomable="yes"}
 
@@ -112,7 +118,7 @@ ht-degree: 4%
 
    ![在傳遞內容頁面中顯示模擬內容選項的熒幕擷圖](assets/cc-simulate0.png){zoomable="yes"}
 
-1. 選取一或多個測試設定檔以預覽個人化內容。 您也可以傳送校樣。 [閱讀更多](../direct-mail/send-direct-mail.md#preview-dm)
+1. Select一或多個測試設定檔以預覽個人化內容。 您也可以傳送校樣。 [閱讀更多](../direct-mail/send-direct-mail.md#preview-dm)
 
    ![在傳遞內容頁面中顯示模擬內容選項的熒幕擷圖](assets/cc-simulate.png){zoomable="yes"}
 

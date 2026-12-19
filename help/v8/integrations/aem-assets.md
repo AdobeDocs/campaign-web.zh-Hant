@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: d5ef99fa-df0c-4153-bf94-105ad0724167
     internal-label: Integrations
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '490'
+source-wordcount: '518'
 ht-degree: 3%
 ---
 # 使用[!DNL Adobe Experience Manager Assets as a Cloud Service]管理資產{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用[!DNL Adobe Experience Manager Assets as a Cloud Service]集中資產管理、上傳檔案至資料夾，以及將選取的資產插入電子郵件內容，以便簡化您的創意工作流程。
+
+>[!ENDSHADEBOX]
 
 ## 開始使用 [!DNL Adobe Experience Manager Assets as a Cloud Service] {#get-started-assets-essentials}
 
@@ -49,7 +55,7 @@ ht-degree: 3%
 
 1. 從&#x200B;**[!UICONTROL 上傳檔案]**&#x200B;功能表，按一下&#x200B;**[!UICONTROL 瀏覽]**，並選擇要&#x200B;**[!UICONTROL 瀏覽檔案]**&#x200B;或&#x200B;**[!UICONTROL 瀏覽資料夾]**。
 
-1. 選取您要上傳的檔案。 完成時，按一下&#x200B;**[!UICONTROL 上傳]**。
+1. Select您要上傳的檔案。 完成時，按一下&#x200B;**[!UICONTROL 上傳]**。
 
    ![熒幕擷圖顯示Adobe Experience Manager Assets中的檔案上傳程式](assets/assets_3.png){zoomable="yes"}
 
@@ -65,7 +71,7 @@ ht-degree: 3%
 
    ![熒幕擷圖顯示Adobe Campaign中的資產選擇器功能表](assets/assets_6.png){zoomable="yes"}
 
-1. 選取您先前建立的&#x200B;**[!UICONTROL Assets]**&#x200B;資料夾。 您也可以在搜尋列中搜尋資產或資料夾。
+1. Select您先前建立的&#x200B;**[!UICONTROL Assets]**&#x200B;資料夾。 您也可以在搜尋列中搜尋資產或資料夾。
 
    如有需要，請按一下&#x200B;**[!UICONTROL 管理資產]**，直接存取您的[!DNL Adobe Experience Manager Assets]工作區。
 

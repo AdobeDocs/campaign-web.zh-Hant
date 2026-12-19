@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '90'
-ht-degree: 4%
+source-wordcount: '124'
+ht-degree: 3%
 ---
 # 傳遞總處理能力{#delivery-throughput}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何透過重試增益來讀取每小時訊息處理磁碟區和[!UICONTROL 前5名傳遞]，以便您可以解譯Campaign和Adobe Campaign Enhanced MTA之間的輸送量速度。
+
+>[!ENDSHADEBOX]
 
 此報表包含與傳送或數個傳送的傳遞輸送量相關的資料。 它提供：
 

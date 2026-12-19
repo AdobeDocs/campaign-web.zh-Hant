@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1018'
+source-wordcount: '1053'
 ht-degree: 15%
 ---
 # 建立客群 {#create-audiences}
@@ -25,6 +25,12 @@ ht-degree: 15%
 >id="acw_audiences_list"
 >title="客群"
 >abstract="從此畫面中，您可以存取可作為工作流程和獨立傳遞目標之所有對象的清單。 按一下「**建立**」，在視覺畫布中建立新對象。<br/><br/>除了從頭開始建立簡單的對象之外，您還可以利用工作流程活動來調整對象。 例如，您可將多個客群合併為單一客群，使用外部屬性擴充客群，或根據您選擇的規則將其分成多個客群。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在視覺畫布中建立對象、檢閱自訂運運算元群組的許可權，以及使用工作流程活動建立您的第一個對象，以便在工作流程或傳遞中鎖定設定檔。
+
+>[!ENDSHADEBOX]
 
 <!--
 [!CONTEXTUALHELP]

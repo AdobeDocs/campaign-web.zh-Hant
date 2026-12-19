@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 16%
+source-wordcount: '398'
+ht-degree: 15%
 ---
 # 存取並管理工作流程 {#access-monitor}
 
@@ -22,6 +22,12 @@ ht-degree: 16%
 >id="acw_targeting_workflow_list"
 >title="工作流程"
 >abstract="在此畫面中，您可以存取獨立和行銷活動工作流程的完整清單、檢查其目前狀態、上次/下次執行日期並建立新的工作流程。 瀏覽到「範本」分頁以存取可用的工作流程範本。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從[工作流程]功能表瀏覽獨立工作流程和行銷活動工作流程、檢閱其執行狀態，以及從[範本]索引標籤開啟工作流程範本，以便快速找到您需要的專案。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 工作流程]**&#x200B;功能表提供工作流程完整清單的存取權。 此清單包含從此畫面建立的&#x200B;**獨立工作流程**，以及在行銷活動中建立的&#x200B;**行銷活動工作流程**。
 

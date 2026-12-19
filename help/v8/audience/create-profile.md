@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '601'
-ht-degree: 45%
+source-wordcount: '639'
+ht-degree: 43%
 ---
 # 建立輪廓 {#profiles}
 
@@ -51,6 +51,12 @@ ht-degree: 45%
 >id="acw_recipients_creation_othersfields"
 >title="其他"
 >abstract="本區段提供額外的內建屬性。 若要修改任何資訊，請直接在對應欄位中進行變更，然後按一下螢幕右上角的「**儲存**」按鈕。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Campaign Web中新增設定檔，方法是輸入基本詳細資料、連絡人資訊和郵寄地址，然後儲存記錄，以便設定檔儲存在資料庫中，供日後編輯使用。
+
+>[!ENDSHADEBOX]
 
 若要建立設定檔，請遵循下列步驟：
 

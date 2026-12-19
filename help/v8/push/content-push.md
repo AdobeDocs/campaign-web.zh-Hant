@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
-ht-degree: 37%
+source-wordcount: '1688'
+ht-degree: 36%
 ---
 # 設計推播傳遞 {#content-push}
 
@@ -27,6 +27,12 @@ ht-degree: 37%
 >id="acw_deliveries_push_ios_content"
 >title="推播 iOS 內容"
 >abstract="定義 iOS 裝置的推播通知內容。 若要開始撰寫訊息，請按一下「**編輯內容**」按鈕。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何定義Android或iOS的推播通知內容，以及設定每個平台的進階設定，以便您根據收件者的裝置量身打造訊息。
+
+>[!ENDSHADEBOX]
 
 ## 定義通知的內容 {#push-message}
 

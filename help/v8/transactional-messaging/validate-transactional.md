@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '293'
+source-wordcount: '328'
 ht-degree: 1%
 ---
 # 驗證異動訊息
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用內容範例來模擬交易式訊息內容，並傳送校樣，這樣您就可以在訊息上線之前，透過選取的管道來驗證個人化並體驗訊息。
+
+>[!ENDSHADEBOX]
 
 在建立交易式訊息期間或之後，您可能會想要使用資料範例來驗證內容。
 

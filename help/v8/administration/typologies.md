@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1500'
+source-wordcount: '1533'
 ht-degree: 24%
 ---
 # 使用業務規則 (類型) {#typologies}
@@ -34,6 +34,12 @@ ht-degree: 24%
 >id="acw_business_rules_typology_rules_type"
 >title="篩選"
 >abstract=" 有兩種類型規則可用：<br/><br/>**控制**&#x200B;規則，確保傳送前的訊息品質和有效性，例如字元顯示、簡訊長度、地址格式或 URL 縮短。 <br/><br/>**篩選**&#x200B;規則會根據特定標準 (例如年齡、地點、國家或電話號碼) 來排除目標客群區段。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用型別將商業規則分組、建立型別和型別規則，並將它們套用至訊息，以便您可以控制、篩選和監視傳遞的傳送。
+
+>[!ENDSHADEBOX]
 
 ## 關於型別
 
@@ -139,13 +145,13 @@ ht-degree: 24%
 
    +++階段
 
-   指定在傳遞生命週期的哪個時間點套用規則。 在&#x200B;**[!UICONTROL 階段]**&#x200B;下拉式清單中選取值：
+   指定在傳遞生命週期的哪個時間點套用規則。 Select **[!UICONTROL 階段]**&#x200B;下拉式清單中的值：
 
    * **[!UICONTROL 在鎖定目標開始時]**：發生錯誤時，防止執行個人化步驟。
 
-   * **[!UICONTROL 鎖定目標之後]**：如果您需要知道目標的磁碟區，請選取此階段以套用控制規則。 例如，**[!UICONTROL 檢查校訂大小]**&#x200B;控制項規則會套用到每個目標階段之後。 如果校樣收件者過多，此規則會防止訊息個人化。
+   * **[!UICONTROL 鎖定目標之後]**：如果您需要知道目標的磁碟區以套用控制規則，請完成Select此階段。 例如，**[!UICONTROL 檢查校訂大小]**&#x200B;控制項規則會套用到每個目標階段之後。 如果校樣收件者過多，此規則會防止訊息個人化。
 
-   * **[!UICONTROL 在個人化開始時]**：如果控制項涉及核准訊息個人化，請選取此階段。 訊息個人化會在分析階段中執行。
+   * **[!UICONTROL 在個人化開始時]**：如果控制項涉及核准訊息個人化，則Select會進行此階段。 訊息個人化會在分析階段中執行。
 
    * **[!UICONTROL 在分析結束時]**：套用需要完整訊息個人化的檢查。
 
@@ -200,7 +206,7 @@ ht-degree: 24%
 
    依預設，型別規則順序設為50。 調整此值以管理在同一訊息處理階段執行多個相同型別的規則時，型別規則將執行的順序。 例如，執行順序為20的篩選規則會在執行順序為30的篩選規則之前執行。
 
-1. 選取要與規則關聯的&#x200B;**[!UICONTROL 管道]**。
+1. Select要與規則關聯的&#x200B;**[!UICONTROL 管道]**。
 
 您的規則已準備好在型別中參考，以套用至訊息。
 
@@ -210,11 +216,11 @@ ht-degree: 24%
 
 1. 導覽至&#x200B;**[!UICONTROL 型別]**&#x200B;標籤，並開啟您要參考規則的型別。
 
-1. 選取&#x200B;**[!UICONTROL 型別規則]**&#x200B;索引標籤，然後按一下&#x200B;**[!UICONTROL 新增規則)]**&#x200B;按鈕。
+1. 在&#x200B;**[!UICONTROL 型別規則]**&#x200B;索引標籤上Select，然後按一下&#x200B;**[!UICONTROL 新增規則)]**&#x200B;按鈕。
 
    ![新增型別規則介面](assets/business-rules-reference.png)
 
-1. 選取一或多個型別規則以與型別產生關聯並確認。
+1. Select一或多個型別規則，以與型別建立關聯並確認。
 
    ![儲存型別規則介面](assets/business-rules-typology-save.png)
 

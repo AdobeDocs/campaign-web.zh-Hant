@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '805'
-ht-degree: 23%
+source-wordcount: '842'
+ht-degree: 22%
 ---
 # 將產品建議新增至您的訊息 {#offers-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定優惠方案，以建議並將其插入您的傳遞，這樣您就可以直接從Campaign Web UI將相關優惠方案呈現給收件者，而不需要切換到使用者端主控台。
+
+>[!ENDSHADEBOX]
 
 您可以直接從Campaign Web UI將優惠方案新增至傳送。 這些優惠可從左側的&#x200B;**優惠方案**&#x200B;功能表取得，可讓您存取優惠方案清單。
 
@@ -102,7 +108,7 @@ Adobe Campaign可讓您在互動期間提出一或多個特定優惠方案，即
 
    ![熒幕擷圖顯示用來開啟運算式編輯器的個人化圖示](assets/offer-insert-perso-icon.png){zoomable="yes"}
 
-1. 選取&#x200B;**[!UICONTROL 建議]**&#x200B;功能表。 可用主張會顯示在清單中。
+1. Select **[!UICONTROL 主張]**&#x200B;功能表。 可用主張會顯示在清單中。
 
    >[!NOTE]
    >

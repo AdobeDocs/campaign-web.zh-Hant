@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 42%
+source-wordcount: '422'
+ht-degree: 40%
 ---
 # 開始使用全域報告 {#global-report-gs}
 
@@ -30,6 +30,12 @@ ht-degree: 42%
 >id="acw_campaign_reporting_global_report"
 >title="全域報告"
 >abstract="全域報告是分析行銷活動績效的強大有效方法。 這些報告會為您的行銷活動提供每個頻道關鍵流量和參與量度的整合檢視。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從[!UICONTROL 報告]存取儀表板，並檢閱合併的管道量度，然後依時間範圍、資料夾或查詢規則篩選報告資料，以集中分析重要事項。
+
+>[!ENDSHADEBOX]
 
 **全域報告**&#x200B;是一種有效的工具，可為行銷活動執行個體中的每個管道提供流量和參與量度的整合性總體摘要。 這些報告是由各種小工具所組成，每個小工具都提供有關您的行銷活動或傳遞績效的獨特觀點。
 

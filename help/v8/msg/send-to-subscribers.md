@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # 傳送訊息給服務的訂閱者 {#send-to-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立可識別服務訂閱者的對象，以及如何使用訂閱(nms:subscriptions)目標對應建立傳遞，讓您可以傳送訊息給服務的訂閱者。
+
+>[!ENDSHADEBOX]
 
 您可以在Adobe Campaign中建立訂閱服務，並傳送訊息給訂閱者。 瞭解如何在[此頁面](../audience//manage-services.md#create-service)上建立訂閱服務。
 
@@ -34,7 +40,7 @@ ht-degree: 0%
 
    ![熒幕擷圖顯示Adobe Campaign中訂閱之受眾建立流程的自訂條件。](assets/service-audience-subscribers.png){zoomable="yes"}
 
-1. 選取&#x200B;**[!UICONTROL 確認]**，然後按一下&#x200B;**[!UICONTROL 開始]**&#x200B;以執行工作流程。
+1. Select **[!UICONTROL 確認]**，然後按一下&#x200B;**[!UICONTROL 開始]**&#x200B;以執行工作流程。
 
 1. 建立傳遞。 建立傳遞的步驟已詳載於[此頁面](../msg/gs-messages.md#create-delivery)。
 

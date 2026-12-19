@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '307'
-ht-degree: 21%
+source-wordcount: '342'
+ht-degree: 19%
 ---
 # 關於結構描述 {#schemas}
 
@@ -30,6 +30,12 @@ ht-degree: 21%
 >id="acw_schema"
 >title="結構描述"
 >abstract="Adobe Campaign 使用 XML 型結構描述來定義應用程式內資料的物理和邏輯結構。 在此畫面中，您可以直接從 Web 使用者介面檢視所有現有結構描述、存取結構描述詳細資料、設定自訂表單，以及建立或擴充結構描述。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取和解釋[!DNL Adobe Campaign]結構描述，這些結構描述會定義SQL資料表結構和XML資料結構，並描述資料物件之間的關係，以便您檢視應用程式資料的儲存方式。
+
+>[!ENDSHADEBOX]
 
 **[!DNL Adobe Campaign]** 使用 XML 型結構描述來定義應用程式內資料的物理和邏輯結構。 架構是連結至資料庫表格的XML檔案，其定義：
 

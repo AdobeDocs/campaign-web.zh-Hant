@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5a231f1dc49379d1be5d36e1732660111f851649
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 26%
+source-wordcount: '358'
+ht-degree: 23%
 ---
 # 將中繼資料新增至電子郵件內容 {#email-metadata}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="ac_edition_preheader"
 >title="定義預覽文字"
 >abstract="預覽文字指在檢視來自您的電子郵件用戶端的電子郵件時接在主旨行後面的簡短摘要文字。 在許多情況下，這段文字會提供電子郵件的簡短摘要，並且長度通常只有一個句子。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面：**&#x200B;瞭解如何在電子郵件Designer內文設定中設定[!UICONTROL 預覽文字]、[!UICONTROL 檔案標題]和[!UICONTROL 檔案語言]，改善電子郵件可讀性和協助工具，並指定熒幕閱讀程式使用的語言。
+
+>[!ENDSHADEBOX]
 
 在設計電子郵件時，為了提高可讀性和可存取性，您可以為內容定義其他中繼屬性。 [!DNL Journey Optimizer] [電子郵件Designer](get-started-email-designer.md)可讓您指定下列元素：
 

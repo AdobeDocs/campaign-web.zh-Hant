@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '646'
-ht-degree: 25%
+source-wordcount: '679'
+ht-degree: 24%
 ---
 # 管理列舉 {#enumerations}
 
@@ -37,6 +37,12 @@ ht-degree: 25%
 >id="acw_enumerations_values"
 >title="列舉值的清單"
 >abstract="若要新增數值至列舉，請按一下「**[!UICONTROL 新增數值]**」按鈕，然後依需求進行設定。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用分項清單來標準化Adobe Campaign中的欄位值、建立正確型別的分項清單，以及新增預先定義的值，以協助資料輸入和查詢。
+
+>[!ENDSHADEBOX]
 
 ## 什麼是分項清單？ {#about}
 
@@ -56,7 +62,7 @@ ht-degree: 25%
 
    ![建立列舉畫面，顯示標籤和內部名稱欄位](assets/enumeration-create.png)
 
-1. 選取分項清單&#x200B;**[!UICONTROL 型別]**：
+1. Select分項清單&#x200B;**[!UICONTROL 型別]**：
 
    * **[!UICONTROL 已關閉的]**&#x200B;列舉有固定的值清單，只能從&#x200B;**[!UICONTROL 列舉]**&#x200B;功能表修改它。
    * 「**[!UICONTROL 開放]**」列舉可讓使用者根據此列舉直接在欄位加入新的值。

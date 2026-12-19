@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 28%
+source-wordcount: '1164'
+ht-degree: 27%
 ---
 # 建立和管理您的訂閱服務 {#manage-services}
 
@@ -22,6 +22,12 @@ ht-degree: 28%
 >id="acw_subscriptions_list"
 >title="建立和管理服務"
 >abstract="使用 Adobe Campaign 建立和監視您的服務 (例如電子報)，並確認這些服務訂閱或取消訂閱的情形。 訂閱僅適用於電子郵件和簡訊傳遞。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取訂閱服務、建立電子郵件或簡訊服務，以及設定確認訊息，以便您監視電子報和警示的訂閱和取消訂閱。
+
+>[!ENDSHADEBOX]
 
 使用Adobe Campaign網頁管理及建立您的服務（例如電子報），以及檢查這些服務的訂閱或取消訂閱。
 
@@ -66,11 +72,11 @@ ht-degree: 28%
 
 若要建立訂閱服務，請遵循下列步驟。
 
-1. 選取&#x200B;**[!UICONTROL 建立訂閱服務]**&#x200B;按鈕。
+1. Select **[!UICONTROL 建立訂閱服務]**&#x200B;按鈕。
 
    ![顯示[建立訂閱服務]按鈕的熒幕擷圖](assets/service-create-button.png){zoomable="yes"}
 
-1. 選取頻道： **[!UICONTROL 電子郵件]**&#x200B;或&#x200B;**[!UICONTROL 簡訊]**。
+1. Select a頻道： **[!UICONTROL 電子郵件]**&#x200B;或&#x200B;**[!UICONTROL 簡訊]**。
 
 1. 在服務屬性中，輸入標籤，並視需要定義&#x200B;**[!UICONTROL 其他選項]**。
 
@@ -86,13 +92,13 @@ ht-degree: 28%
 
    ![顯示訂閱服務有效期間設定的熒幕擷圖](assets/service-create-validity-period.png){zoomable="yes"}
 
-1. 當使用者訂閱服務或取消訂閱時，您可以傳送確認訊息。 根據您的使用案例，選取要用於該訊息的範本。 這些範本必須以&#x200B;**[!UICONTROL 訂閱]**&#x200B;目標對應來設定。 [了解更多](#create-confirmation-message)
+1. 當使用者訂閱服務或取消訂閱時，您可以傳送確認訊息。 根據您的使用案例，Select用於該訊息的範本。 這些範本必須以&#x200B;**[!UICONTROL 訂閱]**&#x200B;目標對應來設定。 [了解更多](#create-confirmation-message)
 
    ![顯示確認訊息範本選取範圍的熒幕擷圖](assets/service-create-confirmation-msg.png){zoomable="yes"}
 
 1. 按一下&#x200B;**[!UICONTROL 儲存並檢閱]**。 新服務已新增至&#x200B;**[!UICONTROL 訂閱服務]**&#x200B;清單。
 
-1. 選取與此服務關聯的預設訂閱和取消訂閱登入頁面。
+1. Select是與此服務關聯的預設訂閱和取消訂閱登入頁面。
 
    ![熒幕擷圖顯示訂閱服務的預設登陸頁面設定](assets/service-create-default-lp.png){zoomable="yes"}
 
@@ -170,7 +176,7 @@ ht-degree: 28%
 
 若要評估簡訊和電子郵件通道訂閱服務的成效，請存取指定服務的記錄檔和報告。
 
-1. 從&#x200B;**[!UICONTROL 訂閱服務]**&#x200B;清單中選取現有的服務。 按一下&#x200B;**[!UICONTROL 計算]**&#x200B;以取得訂閱者總數。
+1. 從&#x200B;**[!UICONTROL 訂閱服務]**&#x200B;清單Select現有的服務。 按一下&#x200B;**[!UICONTROL 計算]**&#x200B;以取得訂閱者總數。
 
    ![熒幕擷圖顯示訂閱者計算總數](assets/service-logs-subscribers-count.png){zoomable="yes"}
 

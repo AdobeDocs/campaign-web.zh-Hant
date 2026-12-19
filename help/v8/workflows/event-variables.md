@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '370'
+source-wordcount: '403'
 ht-degree: 1%
 ---
 # 工作流程事件變數 {#event-variables}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用工作流程指令碼物件和事件變數，然後在運算式編輯器中使用它們來擷取先前活動、建置條件或計算檔案名稱中的資料。
+
+>[!ENDSHADEBOX]
 
 有些工作流程活動可讓您在運算式編輯器中編輯指令碼以執行特定動作，例如從先前的活動中擷取資料、建置條件或根據事件變數計算檔案名稱。
 

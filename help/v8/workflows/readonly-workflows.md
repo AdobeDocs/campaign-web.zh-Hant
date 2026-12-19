@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 10%
+source-wordcount: '335'
+ht-degree: 13%
 ---
 # 關於唯讀工作流程 {#readonly-workflows}
 
@@ -25,6 +25,12 @@ ht-degree: 10%
 >id="acw_wf_read_only_canvas"
 >title="此工作流程為唯讀資料"
 >abstract="因為您的權限或是工作流程類型，所以無法編輯此工作流程。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用唯讀行銷活動工作流程和內建的技術工作流程、尋找其存取限制，以及識別哪些暫停和停止動作仍可使用，讓您瞭解可以對每種型別做什麼。
+
+>[!ENDSHADEBOX]
 
 有些工作流程是唯讀的。 內建的技術工作流程一律為唯讀，但此限制也可套用至其他型別的工作流程。
 

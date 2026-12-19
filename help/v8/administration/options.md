@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '592'
+source-wordcount: '623'
 ht-degree: 4%
 ---
 # 設定 [!DNL Campaign] 選項 {#options}
@@ -32,6 +32,12 @@ ht-degree: 4%
 >id="acw_options_create"
 >title="建立選項"
 >abstract="建立選項"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取及篩選[!DNL Campaign]技術選項、建立自訂選項，以及限制傳遞的寄件者電子郵件地址，以便您根據需求量身打造應用程式。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign網頁版包含技術選項，可讓您更明確地設定應用程式。 這些選項中有些是內建的，有些則可視需要手動新增。
 

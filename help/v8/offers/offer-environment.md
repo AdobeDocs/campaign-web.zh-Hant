@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '319'
-ht-degree: 5%
+source-wordcount: '355'
+ht-degree: 4%
 ---
 # 審閱產品建議環境設定 {#offer-environment}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取優惠方案環境、建立新環境，以及設定其屬性、適用性、優惠方案權重和安全性設定，以便您可以組織優惠方案目錄並控制優惠方案的部署方式。
+
+>[!ENDSHADEBOX]
 
 **優惠方案環境**&#x200B;是您用來組織優惠方案目錄和相關優惠方案空間的容器。 有兩種型別的環境：
 

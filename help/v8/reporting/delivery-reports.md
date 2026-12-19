@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 44%
+source-wordcount: '416'
+ht-degree: 40%
 ---
 # 開始使用傳遞報告 {#reports}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_campaign_reporting_deliveries_selection"
 >title="傳遞的彙總報告"
 >abstract="選取至少兩個傳遞，以顯示彙總的資料報告。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從傳遞儀表板存取報告，並選擇要顯示的報告，然後選取特定傳遞或聯絡日期以專注於重要事項，以縮小週期性傳遞結果的範圍。
+
+>[!ENDSHADEBOX]
 
 **傳遞報告**&#x200B;提供了專門針對每個管道的&#x200B;**傳遞**&#x200B;的深入洞察和資料。 這些報表提供關於個別傳送的效能、成效和結果的詳細資訊，並提供全面的總覽。
 

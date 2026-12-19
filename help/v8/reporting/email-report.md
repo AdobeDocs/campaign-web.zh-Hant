@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2481'
-ht-degree: 38%
+source-wordcount: '2514'
+ht-degree: 37%
 ---
 # 以電子郵件寄送傳遞報告 {#email-report}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取電子郵件傳遞摘要、分析指定時間範圍內的傳遞輸送量，以及解譯廣播統計資料，以便您瞭解每個訊息在報告儀表板上的執行方式。
+
+>[!ENDSHADEBOX]
 
 **電子郵件傳遞報告**&#x200B;提供電子郵件通道特定的全面深入分析和資料。 其中會提供有關您的個別傳遞的效能、效益和成果的詳細資訊，為您提供全方位的概觀。
 

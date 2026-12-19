@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 001cd7b1e4d95122acbec01234630963ce58bfeb
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
+source-wordcount: '1551'
 ht-degree: 6%
 ---
 # 設定多語言傳遞 {#multilingual-delivery}
@@ -26,6 +26,12 @@ ht-degree: 6%
 >id="acw_multilingual_file_upload"
 >title="匯入語言變化版本"
 >abstract="使用此對話框，匯入 CSV 檔案，新增語言變化版本。 檔案會自動填入所選語言的所有可用欄位。 您可以拖放檔案，或在確認之前從電腦中選擇檔案。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增語言變體、定義每個變體的內容、管理變體，以及從CSV匯入訊息以推送通知，以便您可以使用每個設定檔的偏好語言傳送訊息。
+
+>[!ENDSHADEBOX]
 
 在Campaign Web UI中，您可以將傳送設定為多語言，這可讓您根據設定檔的偏好語言傳送訊息。 未定義偏好設定，或無變體符合設定檔的語言時，訊息會以預設語言傳送。
 
@@ -167,7 +173,7 @@ ht-degree: 6%
 
    ![在推播通知內容編輯器中顯示[新增語言]按鈕的熒幕擷圖](assets/multilingual-csv.png){zoomable="yes"}
 
-1. 將CSV檔案拖放到上傳區域中以選取檔案，或按一下以瀏覽您的電腦。
+1. 將CSV檔案拖放至上傳區域，或按一下瀏覽電腦，即可Select該檔案。
 
    系統會驗證您的檔案格式與內容。 如果驗證失敗，錯誤訊息會指出哪些欄或資料不正確。 請修正CSV檔案中的問題，然後重新上傳。 請參閱本[章節](#csv-troubleshooting)。
 

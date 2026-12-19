@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 2%
+source-wordcount: '425'
+ht-degree: 1%
 ---
 # 預覽並傳送推播傳遞 {#send-push-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用測試訂閱者預覽推播通知、傳送校樣及傳送傳遞，以便在個人化內容到達主要對象之前檢視其顯示方式。
+
+>[!ENDSHADEBOX]
 
 ## 預覽推播通知傳遞 {#preview-push}
 

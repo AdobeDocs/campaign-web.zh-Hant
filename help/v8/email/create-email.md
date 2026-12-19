@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1695'
-ht-degree: 44%
+source-wordcount: '1735'
+ht-degree: 43%
 ---
 # 建立您的第一個電子郵件 {#first-email}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_homepage_learning_card3"
 >title="開始使用電子郵件"
 >abstract="您可以建立獨立的電子郵件傳遞，或在行銷活動工作流程的環境中建立電子郵件。 了解如何建立傳遞、選取對象以及設計電子郵件內容。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign中建立獨立的電子郵件傳遞、選取忠誠度會員的現有對象，以及自訂預先定義的範本（包含設定檔式內容），以便您可以排程並傳送第一封鎖定目標的電子郵件。
+
+>[!ENDSHADEBOX]
 
 了解如何建立您的第一個目標電子郵件。 在此使用案例，您排程在特定日期傳送電子郵件給銀級和金級忠誠會員。
 
@@ -54,7 +60,7 @@ ht-degree: 44%
 
    ![熒幕擷圖顯示[傳遞]功能表中的[建立傳遞]按鈕](../msg/assets/create-a-delivery.png)
 
-1. 選取&#x200B;**[!UICONTROL 電子郵件]**&#x200B;作為頻道，並從清單中選擇電子郵件傳遞範本。
+1. Select **[!UICONTROL 電子郵件]**&#x200B;為頻道，並從清單中選擇電子郵件傳遞範本。
 
    >[!NOTE]
    >
@@ -92,7 +98,7 @@ ht-degree: 44%
 
 有關如何使用客群的其他說明，請參閱[本章節](../audience/about-recipients.md)。
 
-1. 若要選取電子郵件的對象，請按一下&#x200B;**[!UICONTROL 選取對象]**&#x200B;按鈕，然後從清單中選擇現有對象。
+1. 若要選取電子郵件的對象，請按一下&#x200B;**[!UICONTROL Select對象]**&#x200B;按鈕，然後從清單中選擇現有對象。
 
    在此範例中，我們想使用現有的受眾，鎖定屬於銀級和金級忠誠度等級的客戶。
 

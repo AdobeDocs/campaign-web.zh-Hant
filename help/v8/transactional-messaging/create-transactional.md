@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 18%
+source-wordcount: '1367'
+ht-degree: 17%
 ---
 # 建立異動訊息
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立異動訊息範本、建立連結至事件型別的訊息，以及新增優惠，以便在觸發事件時自動傳送個人化訊息。
+
+>[!ENDSHADEBOX]
 
 在交易式訊息中，事件會觸發個人化訊息的傳送。 若要啟用此功能，請為每個事件型別建立訊息範本。 這些範本包含個人化交易式訊息的所有必要資訊。
 

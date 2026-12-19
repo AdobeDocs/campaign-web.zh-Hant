@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 21%
+source-wordcount: '610'
+ht-degree: 20%
 ---
 # 新增連結和追蹤訊息 {#tracking}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面：**&#x200B;瞭解如何使用電子郵件Designer將連結插入您的電子郵件內容、檢閱從[!UICONTROL 連結]窗格追蹤的URL，以及調整個別連結的追蹤設定，以便您監視收件者的行為。
+
+>[!ENDSHADEBOX]
 
 使用電子郵件Designer新增連結至您的內容並追蹤傳送的訊息，可讓您監控收件者的行為。
 
@@ -30,7 +36,7 @@ ht-degree: 21%
 
 若要將連結插入您的電子郵件內容，請遵循下列步驟：
 
-1. 選取專案，然後按一下內容工具列中的&#x200B;**[!UICONTROL 插入連結]**。
+1. Select元素，然後按一下內容工具列中的&#x200B;**[!UICONTROL 插入連結]**。
 
 1. 選擇您要建立的連結型別：
 

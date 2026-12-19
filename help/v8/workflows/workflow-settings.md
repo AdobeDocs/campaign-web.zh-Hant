@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1087'
+source-wordcount: '1122'
 ht-degree: 26%
 ---
 # 設定工作流程設定 {#workflow-settings}
@@ -22,6 +22,12 @@ ht-degree: 26%
 >id="acw_workflow_creation_properties"
 >title="工作流程屬性"
 >abstract="在此畫面中，選擇用於建立工作流程的範本並指定標籤。 展開「**其他選項**」區段，設定更多設定，例如工作流程內部名稱、其資料夾、時區和監督者群組。 強烈建議選取一個監督者群組，以便在發生錯誤時警告操作者。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定工作流程屬性、設定分段和執行設定，以及定義錯誤管理行為，然後使用初始化指令碼來設定變數或修改特定工作流程的活動屬性。
+
+>[!ENDSHADEBOX]
 
 在畫布中建立工作流程或協調工作流程活動時，請存取與工作流程相關的進階設定。 例如，為工作流程設定特定時區、管理工作流程在發生錯誤時的行為方式，或管理清除工作流程歷史記錄的延遲。
 
@@ -63,7 +69,7 @@ ht-degree: 26%
 >title="細分設定"
 >abstract="在此區段中，您可以選取目標選擇維度來選定工作流程中的輪廓，並選擇保留兩次執行之間的工作流程結果。 此選項應僅用於測試目的，絕不能在生產工作流程中啟用。"
 
-* **[!UICONTROL 目標維度]**：選取目標維度，以用於目標定位設定檔，例如收件者、合約受益者、操作員、訂閱者等。 [進一步瞭解目標維度](../audience/targeting-dimensions.md)。
+* **[!UICONTROL 目標維度]**： Select用來目標定位設定檔的目標維度，例如收件者、合約受益者、操作員、訂閱者等。 [進一步瞭解目標維度](../audience/targeting-dimensions.md)。
 
 * **[!UICONTROL 保留兩個執行之間的臨時母體結果]**：依預設，僅保留工作流程最後執行的工作表。 技術工作流程會清除先前執行的工作表（每天執行）。
 

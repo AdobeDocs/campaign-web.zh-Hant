@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '987'
-ht-degree: 41%
+source-wordcount: '1022'
+ht-degree: 39%
 ---
 # 電子郵件、簡訊、推播、直接郵件活動 {#channel}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何準備傳送所需的目標定位和排程活動、設定頻道活動，以及探索將對象細分與傳送結合以建立多訊息行銷活動的跨頻道範例。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web可讓您跨電子郵件、簡訊、直接郵件和推播頻道，自動執行行銷活動。 您可以將管道活動組合到工作流程畫布中，建立根據客戶行為和資料觸發動作的跨管道工作流程。
 

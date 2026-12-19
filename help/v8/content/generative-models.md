@@ -20,12 +20,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '554'
 ht-degree: 3%
 ---
 # 建立和管理生成模型 {#generative-models}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[!UICONTROL 產生式模型]索引標籤中管理內建、自訂Firefly和協力廠商影像產生模型，並新增自訂模型，以便您能夠擴充AI影像建立選項並改善品牌一致性。
+
+>[!ENDSHADEBOX]
 
 使用內建模型、自訂Firefly模型和協力廠商影像產生提供者，擴展您的AI影像建立功能，以符合您的特定需求並改善品牌一致性。
 

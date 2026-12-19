@@ -27,9 +27,9 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '694'
 ht-degree: 4%
 ---
 # 個人化您的內容 {#add-personalization}
@@ -38,6 +38,12 @@ ht-degree: 4%
 >id="acw_personalization_editor_add_current_date"
 >title="新增目前日期"
 >abstract="此選單提供與日期格式相關的函數，您可以利用這些函數來個人化您的內容。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用運算式編輯器將設定檔資料插入傳遞內容、遵循個人化標籤語法，以及使用傳遞變數，因此您可以量身打造個別收件者的訊息並提升參與度。
+
+>[!ENDSHADEBOX]
 
 傳遞內容的Personalization是一項關鍵功能，可讓您為個別收件者量身打造訊息，讓通訊更具相關性和吸引力。
 

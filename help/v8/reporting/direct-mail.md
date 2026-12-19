@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 19%
+source-wordcount: '743'
+ht-degree: 18%
 ---
 # 外部傳遞報告 {#direct-mail-report}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取直接郵件傳遞概述量度、分析初始目標母體以及解譯傳遞統計資料，以便您瞭解外部傳遞的成功訊息和錯誤。
+
+>[!ENDSHADEBOX]
 
 **外部傳遞報告**&#x200B;提供您外部傳遞的特定全面見解和資料。 其中包含個別傳送的效能、成效和結果的詳細資訊，提供完整的概覽。
 

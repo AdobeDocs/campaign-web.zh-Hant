@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1450'
+source-wordcount: '1490'
 ht-degree: 2%
 ---
 # 產生文字 {#generative-text}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign Web中設定電子郵件和登入頁面的提示和文字設定、調整產生的變化，以及產生符合您品牌和通訊目標的推播通知和SMS訊息文字。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -45,7 +51,7 @@ ht-degree: 2%
    * **電子郵件**：建立並設定您的電子郵件傳遞後，請按一下&#x200B;**[!UICONTROL 編輯內容]**。 [了解更多](../email/create-email-content.md)
    * **登陸頁面**：建立並設定您的登陸頁面後，請按一下&#x200B;**[!UICONTROL 編輯內容]**。 [了解更多](../landing-pages/create-lp.md)
 
-1. 選取&#x200B;**[!UICONTROL 文字元件]**&#x200B;以鎖定特定內容，並存取&#x200B;**[!UICONTROL 產生內容]**&#x200B;功能表。
+1. Select **[!UICONTROL 文字元件]**&#x200B;以鎖定特定內容，並存取&#x200B;**[!UICONTROL 產生內容]**&#x200B;功能表。
 
    ![熒幕擷圖顯示Adobe Campaign Web中的文字元件選取專案](assets/text-genai-1.png){zoomable="yes"}
 
@@ -53,7 +59,7 @@ ht-degree: 2%
 
 瞭解如何使用AI製作清晰的提示、微調設定並產生量身打造的文字，以確保您的訊息符合您的品牌和溝通目標。
 
-1. 選取您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
+1. Select您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
 
 1. 描述您要在&#x200B;**[!UICONTROL 提示]**&#x200B;欄位中產生的內容，以微調內容。
 
@@ -105,7 +111,7 @@ ht-degree: 2%
 
 1. 開啟&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;標籤，檢視您的內容如何與您的[品牌指南](../content/brands.md)一致。
 
-1. 找到適當的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適當的內容後，請按一下&#x200B;**[!UICONTROL Select]**。
 
 1. 插入個人化欄位，以根據設定檔資料自訂您的內容。 然後，按一下&#x200B;**[!UICONTROL 模擬內容]**&#x200B;按鈕以控制轉譯，並使用測試設定檔檢查個人化設定。 [了解更多](../preview-test/preview-content.md)
 
@@ -137,7 +143,7 @@ ht-degree: 2%
 
 存取「產生內容」後，您可以進行產生設定，以建立符合您品牌和傳送目標的行動內容。 自訂文字引數、新增品牌資產，並提供提示以引導AI產生相關變數。
 
-1. 選取您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
+1. Select您的&#x200B;**[!UICONTROL 品牌]**，以確保AI產生的內容符合您的品牌規格。 [進一步瞭解](brands.md)品牌。
 
 1. 說明您要在&#x200B;**[!UICONTROL 提示]**&#x200B;欄位中產生的內容，以微調內容。
 
@@ -152,7 +158,7 @@ ht-degree: 2%
    * **[!UICONTROL 通訊策略]**：選擇最適合您產生文字的通訊樣式。
    * **[!UICONTROL 語言]**：選擇您產生內容的語言。
    * **[!UICONTROL 音調]**：音調應該會與您的對象產生共鳴。 無論您是要提供豐富資訊、好玩或有說服力，AI都能據以調整訊息。
-   * **[!UICONTROL 長度]**：使用範圍滑桿選取內容的長度。
+   * **[!UICONTROL Length]**：使用範圍滑桿來Select內容的長度。
 
      ![文字設定面板](assets/sms-genai-3.png){zoomable="yes"}
 
@@ -194,7 +200,7 @@ ht-degree: 2%
 
 1. 開啟&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;標籤，檢視您的內容如何與您的[品牌指南](brands.md)一致。
 
-1. 找到適當的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適當的內容後，請按一下&#x200B;**[!UICONTROL Select]**。
 
 1. 插入個人化欄位，以根據設定檔資料自訂您的內容。 然後，按一下&#x200B;**[!UICONTROL 模擬內容]**&#x200B;按鈕以控制呈現，並使用測試設定檔檢查個人化設定。 [了解更多](../personalization/personalize.md)
 

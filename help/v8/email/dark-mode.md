@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1519'
-ht-degree: 10%
+source-wordcount: '1557'
+ht-degree: 9%
 ---
 # 管理深色模式內容 {#dark-mode}
 
@@ -48,6 +48,12 @@ ht-degree: 10%
 >id="ac_edition_darkmode_preview"
 >title="切換至深色模式"
 >abstract="切換至深色模式，以預覽它在支援的電子郵件用戶端上的呈現方式。 <br>最終的轉譯結果取決於收件者的電子郵件用戶端。 請注意，所有電子郵件用戶端都不支援深色模式。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何處理深色模式行為和電子郵件使用者端限制、在[!DNL Adobe Campaign]電子郵件Designer中預覽預設呈現，以及定義支援使用者端的自訂樣式，以便在深色模式開啟時讓您的電子郵件保持可讀性。
+
+>[!ENDSHADEBOX]
 
 設計電子郵件時，[!DNL Adobe Campaign] [電子郵件Designer](get-started-email-designer.md)可讓您切換至&#x200B;**[!UICONTROL 深色模式]**&#x200B;檢視。
 
@@ -202,7 +208,7 @@ ht-degree: 10%
 
    ![](assets/dark-mode-simulate.png)
 
-1. 選取&#x200B;**[!UICONTROL 轉譯電子郵件]**&#x200B;並連線至您的Litmus帳戶。 您可以看到各種電子郵件使用者端的最終深色模式演算。 深入瞭解[電子郵件呈現](../preview-test/email-rendering.md)。
+1. Select **[!UICONTROL 轉譯電子郵件]**&#x200B;並連線至您的Litmus帳戶。 您可以看到各種電子郵件使用者端的最終深色模式演算。 深入瞭解[電子郵件呈現](../preview-test/email-rendering.md)。
 
    >[!WARNING]
    >

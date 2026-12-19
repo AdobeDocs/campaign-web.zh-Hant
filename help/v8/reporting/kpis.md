@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1204'
-ht-degree: 37%
+source-wordcount: '1238'
+ht-degree: 36%
 ---
 # 關鍵績效指標 {#kpis}
 
@@ -24,6 +24,12 @@ ht-degree: 37%
 >id="acw_homepage_kpi"
 >title="關鍵績效指標"
 >abstract="「**關鍵績效指標**」區段可讓您使用常見的 KPI 值來檢查平台的服務效率。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用首頁指示器來瞭解傳遞的訊息、電子郵件開啟次數和點進率，並調整報告期間或管道以檢查平台的效能。
+
+>[!ENDSHADEBOX]
 
 <!-- à enlever? -->
 

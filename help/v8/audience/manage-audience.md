@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 26%
+source-wordcount: '453'
+ht-degree: 24%
 ---
 # 開始使用客群 {#monitor-manage}
 
@@ -37,6 +37,12 @@ ht-degree: 26%
 >id="acw_audiences_workflow_error_data_execution"
 >title="對象錯誤"
 >abstract="無法取得對象資料。 請等待工作流程執行結束。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Campaign Web中瀏覽可用的對象及其來源、檢查對象屬性和設定檔計數，以及自訂資料檢視，以便您可以檢查誰屬於每個對象。
+
+>[!ENDSHADEBOX]
 
 對象是您傳送的主要目標：接收訊息的設定檔。 可從&#x200B;**[!UICONTROL 對象]**&#x200B;功能表存取Campaign網頁中可用的對象清單。
 

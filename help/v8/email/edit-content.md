@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '734'
-ht-degree: 33%
+source-wordcount: '777'
+ht-degree: 32%
 ---
 # 設定電子郵件內容 {#edit-content}
 
@@ -41,6 +41,12 @@ ht-degree: 33%
 >title="編輯追蹤"
 >abstract="預設會啟用傳遞追蹤，這表示系統會追蹤訊息內容中包含的所有連結。 您可以從此處停用此選項。"
 >additional-url="https://experienceleague.adobe.com/zh-hant/docs/campaign-web/v8/content/email-design/design-content/message-tracking" text="新增連結和追蹤訊息"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從電子郵件傳遞儀表板設定寄件者詳細資訊和主旨列，然後開啟[電子郵件Designer]以建構和設計電子郵件內文，以便從單一位置設定和編輯您的電子郵件內容。
+
+>[!ENDSHADEBOX]
 
 電子郵件&#x200B;**[!UICONTROL 編輯內容]**&#x200B;畫面可讓您：
 

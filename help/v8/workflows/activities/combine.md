@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '950'
-ht-degree: 66%
+source-wordcount: '984'
+ht-degree: 63%
 ---
 # 組合 {#combine}
 
@@ -22,6 +22,12 @@ ht-degree: 66%
 >id="acw_orchestration_combine"
 >title="組合活動"
 >abstract="「**組合**」活動可讓您對傳入群體執行分段。 您可以組合數個群體、排除其中一部分，或僅保留幾個目標通用的資料。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何為傳入母體設定合併活動、選擇聯合、交集或排除作業，並套用合併目標群組的範例，以便您可以調整工作流程觸及的對象。
+
+>[!ENDSHADEBOX]
 
 **合併**&#x200B;活動是&#x200B;**鎖定目標**&#x200B;活動。 此活動則可讓您對傳入群體執行分段。 您可以組合數個群體、排除其中一部分，或僅保留幾個目標通用的資料。 以下是可用的分段類型：
 
@@ -56,7 +62,7 @@ The **Combine** activity can be placed after any other activity, but not at the 
 
 1. 新增多個活動（例如&#x200B;**建置對象**&#x200B;活動）以形成至少兩個不同的執行分支。
 1. 對上述的任一個分支新增「**組合**」活動。
-1. 選取分段型別： [聯合](#union)、[交集](#intersection)或[排除](#exclusion)。
+1. Select分段型別： [聯合](#union)、[交集](#intersection)或[排除](#exclusion)。
 1. 按一下&#x200B;**「繼續」**。
 1. 在&#x200B;**要加入的集合**&#x200B;區段中，檢查您先前要加入的所有活動。
 
@@ -70,7 +76,7 @@ The **Combine** activity can be placed after any other activity, but not at the 
 在&#x200B;**組合**&#x200B;活動中，選取&#x200B;**調解型別**&#x200B;來設定&#x200B;**聯合**&#x200B;以定義如何處理重複專案：
 
 * **僅金鑰**：這是預設模式。 當來自不同入站轉變的元素具有相同索引鍵時，活動只會保留一個元素。 如果入站群體是同質的，則只能使用此選項。
-* **選取的欄**：選取此選項可定義套用資料協調的欄清單。 首先，選取主集（來源資料），然後選取要用於聯結的欄。
+* **選取的欄**： Select此選項可定義套用資料協調的欄清單。 首先，選取主集（來源資料），然後選取要用於聯結的欄。
 
 ## 交集 {#combine-intersection}
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '424'
+source-wordcount: '460'
 ht-degree: 4%
 ---
 # 報告介面{#reporting-interface}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用面板、視覺效果和元件的標籤，然後套用工具列控制項來管理報表、復原編輯以及插入表格或圖形，讓您安心地瀏覽工作區。
+
+>[!ENDSHADEBOX]
 
 例如，頂端工具列可讓您修改、儲存或列印報告。
 

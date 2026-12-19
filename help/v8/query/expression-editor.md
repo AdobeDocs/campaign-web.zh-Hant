@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2205'
+source-wordcount: '2246'
 ht-degree: 36%
 ---
 # 編輯運算式 {#expression}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從自訂查詢條件開啟運算式編輯器、使用資料庫屬性和值建立運算式，以及使用協助程式函式進行計算和資料操作，以便您可以撰寫進階規則來執行特定查詢。
+
+>[!ENDSHADEBOX]
 
 編輯運算式需要手動輸入條件以形成規則。 此模式可讓您使用進階函式，這些函式可讓您控制用於執行特定查詢的值，例如控制日期、字串、數值欄位和排序。
 
@@ -261,7 +267,7 @@ ht-degree: 36%
 <td>MonthsOld(&lt;date&gt;)</td>
 </tr>
 <tr>
-<td><strong>Oldest</strong></td>
+<td><strong>最早</strong></td>
 <td>傳回範圍中最早的日期</td>
 <td>Oldest(&lt;date， date&gt;)</td>
 </tr>

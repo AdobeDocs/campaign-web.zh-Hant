@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1827'
+source-wordcount: '1862'
 ht-degree: 9%
 ---
 # 協調活動 {#orchestrate}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在視覺化工作流程畫布上新增和連線活動、使用工具列來導覽和操作圖表，以及儲存或捨棄您的變更，以保持工作流程井然有序。
+
+>[!ENDSHADEBOX]
 
 一旦您[建立了工作流程](create-workflow.md)，無論是從工作流程功能表還是在行銷活動中，您都可以開始協調它執行的不同工作。 為此，提供了視覺畫布，可讓您建構工作流程圖表。 在此圖表中，您可以新增各種活動，並依序連線它們。 水平和垂直卷軸會顯示在畫布周圍，讓您直接拖曳至要檢視的區域來導覽大型工作流程。
 

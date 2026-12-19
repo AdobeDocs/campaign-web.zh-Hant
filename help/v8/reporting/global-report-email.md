@@ -21,12 +21,18 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1689'
+source-wordcount: '1723'
 ht-degree: 25%
 ---
 # 電子郵件通道的全域報告 {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在頻道層級分析電子郵件傳遞摘要、檢閱傳遞輸送量，以及依錯誤型別和網域調查無法傳遞的專案，以便您評估行銷活動和傳遞的結果。
+
+>[!ENDSHADEBOX]
 
 全域報表為使用者提供管道層級的流量和參與量度的完整總覽。
 

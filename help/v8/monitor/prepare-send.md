@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '998'
-ht-degree: 33%
+source-wordcount: '1031'
+ht-degree: 32%
 ---
 # 準備並傳送您的電子郵件 {#prepare-send}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何準備電子郵件、立即或依排程傳送、暫停或停止傳送，以及檢查KPI，讓您能夠控制傳遞執行。
+
+>[!ENDSHADEBOX]
 
 ## 準備傳送 {#prepare}
 

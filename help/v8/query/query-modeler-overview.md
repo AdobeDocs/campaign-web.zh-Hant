@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '936'
 ht-degree: 18%
 ---
 # 使用查詢建模工具 {#segment-builder}
@@ -32,6 +32,12 @@ ht-degree: 18%
 >id="acw_deliveries_refine_target"
 >title="調整目標"
 >abstract="這些規則只能在用戶端主控台變更。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何尋找Adobe Campaign Web查詢模型工具、在其中央畫布上建置篩選規則，以及檢閱[!UICONTROL 規則屬性]窗格中的查詢資訊，以便您可以依各種條件篩選資料庫。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web使用者介面具有查詢建模工具，可簡化根據各種條件篩選資料庫的程式。 這可確保在使用者端主控台中建立的查詢完全相容，促進到Web使用者介面的無縫轉換。
 
@@ -83,7 +89,7 @@ Adobe Campaign Web使用者介面具有查詢建模工具，可簡化根據各�
 
 位於畫布右下角的工具列提供可輕鬆操控查詢元件和導覽畫布的選項：
 
-* **多重選取模式**：選取多個篩選元件，以複製並貼至您選擇的位置。
+* **多重選取模式**： Select多重篩選元件，可複製並貼至您選擇的位置。
 * **旋轉**：垂直切換畫布。
 * **符合熒幕大小**：調整畫布縮放等級以符合熒幕。
 * **縮小** / **放大**：縮小或放大畫布。

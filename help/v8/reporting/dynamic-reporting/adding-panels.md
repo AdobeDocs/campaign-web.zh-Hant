@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 1%
+source-wordcount: '409'
+ht-degree: 0%
 ---
 # 新增面板{#adding-panels}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增具有元件和區段的空白面板和自由表格，然後調整欄設定，以在從選取的列建立視覺效果之前整理您的報告資料。
+
+>[!ENDSHADEBOX]
 
 ## 新增空白面板 {#adding-a-blank-panel}
 
@@ -73,7 +79,7 @@ ht-degree: 1%
    * **[!UICONTROL 背景]**：可讓您顯示或隱藏儲存格中的水準進度列。
    * **[!UICONTROL 包含重試]**：可讓您在結果中包含重試。 這僅適用於&#x200B;**[!UICONTROL 已傳送]**&#x200B;和&#x200B;**[!UICONTROL 退回+錯誤]**。
 
-1. 選取一或多個資料列，然後按一下&#x200B;**[!UICONTROL 視覺化]**&#x200B;圖示。 視覺效果會新增，以反映您選取的列。
+1. Select一或多個資料列，然後按一下&#x200B;**[!UICONTROL 視覺化]**&#x200B;圖示。 視覺效果會新增，以反映您選取的列。
 
    ![](assets/dynamic_report_freeform_5.png)
 

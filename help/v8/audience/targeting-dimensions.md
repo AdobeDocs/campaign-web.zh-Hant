@@ -16,9 +16,9 @@ feature_v2:
 subfeature_v2:
   - id: cfc95e9b-b035-4403-a6a9-b27a8a053a37
     internal-label: PI
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '587'
+source-wordcount: '623'
 ht-degree: 12%
 ---
 # 目標選擇和篩選維度 {#targeting-dimensions}
@@ -27,6 +27,12 @@ ht-degree: 12%
 >id="acw_orchestration_build_audience_dimension"
 >title="選取目標市場選擇維度"
 >abstract="目標選擇維度讓您可以定義操作所針對的目標群體，包括收件者、合約受益人、操作者、訂閱者等。 對於電子郵件和簡訊，依預設，目標是從收件者內建表格中選取。 對於推播通知，預設目標市場選擇維度是訂閱者應用程式。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用目標維度來定義工作流程活動處理的母體，以及如何使用篩選維度來套用相關資料中的條件，以便在不變更目標母體的情況下縮小查詢範圍。
+
+>[!ENDSHADEBOX]
 
 目標維度（也稱為目標對應）是作業處理的資料型別。 它定義目標母體，例如設定檔、合約受益人、運運算元或訂閱者。 篩選維度可讓您參照相關條件，將篩選器套用至目標母體，而不變更主要目標維度。
 

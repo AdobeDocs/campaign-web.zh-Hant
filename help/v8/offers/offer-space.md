@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
+source-wordcount: '958'
 ht-degree: 1%
 ---
 # 建立及管理產品建議空間 {#offer-space}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立或修改優惠方案空間、定義其內容欄位和演算函式，然後部署和預覽，以便您可以控制向連絡人公開優惠方案的位置和方式。
+
+>[!ENDSHADEBOX]
 
 **優惠方案空間**&#x200B;定義優惠方案向連絡人公開的位置和方式：它使用哪個管道（電子郵件、直接郵件、簡訊、傳入網路等）、優惠方案可以使用哪些內容欄位，以及如何建立最終呈現。 單一環境可包含多個選件空間 — 每個展示點各一個。
 
@@ -42,8 +48,8 @@ ht-degree: 1%
 本節可讓您：
 
 * 輸入優惠方案空間的&#x200B;**[!UICONTROL 標籤]**。
-* 選取符合說明點（電子郵件、直接郵件、簡訊、網頁等）的&#x200B;**[!UICONTROL 頻道]**。
-* 如果此優惠方案空間除了大量傳遞呼叫外，還必須支援對優惠方案引擎的單一（即時、單一優惠）呼叫，請選取&#x200B;**[!UICONTROL 啟用單一模式]**。
+* Select符合說明點（電子郵件、直接郵件、簡訊、網頁等）的&#x200B;**[!UICONTROL 管道]**。
+* 如果此優惠方案空間除了大量傳遞呼叫外，還必須支援對優惠方案引擎的單一（即時、單一優惠方案）呼叫，Select **[!UICONTROL 啟用單一模式]**。
 
 ### 定義內容欄位 {#content-fields}
 
@@ -61,7 +67,7 @@ ht-degree: 1%
 
 轉譯函式會從內容欄位建立最終優惠方案表示方式。 您可以選擇預設呈現（只輸出原樣內容）或是將欄位與HTML、XML或文字結合的自訂函式。
 
-選取&#x200B;**[!UICONTROL HTML轉譯]**、**[!UICONTROL XML轉譯]**&#x200B;或&#x200B;**[!UICONTROL 文字轉譯]**&#x200B;索引標籤，並啟用&#x200B;**[!UICONTROL 多載轉譯函式]**&#x200B;以啟動它。
+Select **[!UICONTROL HTML轉譯]**、**[!UICONTROL XML轉譯]**&#x200B;或&#x200B;**[!UICONTROL 文字轉譯]**&#x200B;索引標籤，並啟用&#x200B;**[!UICONTROL 多載轉譯函式]**&#x200B;以啟動它。
 
 使用運算式編輯器來編寫演算函式。 您可以參照[運算式編輯器](../query/expression-editor.md)中定義的內容欄位、選件屬性及任何函式。
 
@@ -107,7 +113,7 @@ ht-degree: 1%
 
    ![顯示優惠預覽的熒幕擷圖。](assets/offers-space-3.png){zoomable="yes"}
 
-1. 選取目標設定檔並執行預覽。 相符的選件會連同演算函式產生的表示一併傳回。
+1. Select目標設定檔並執行預覽。 相符的選件會連同演算函式產生的表示一併傳回。
 
 >[!NOTE]
 >

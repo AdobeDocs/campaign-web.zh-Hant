@@ -3,12 +3,18 @@ audience: end-user
 title: 使用Campaign規則產生器建立對象
 description: 瞭解如何使用規則產生器
 exl-id: 167ad4ce-3760-413c-9949-9649245766e3
-source-git-commit: 8de6db4dc4aa20cfb72a9e9c997f4348fccb2c39
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 24%
+source-wordcount: '658'
+ht-degree: 23%
 ---
 # 使用規則產生器 {#segment-builder}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用規則產生器浮動視窗、畫布和規則屬性窗格，以篩選資料庫資料並建立對象，讓您定義傳遞所定位的母體。
+
+>[!ENDSHADEBOX]
 
 規則產生器可讓您透過篩選資料庫中包含的資料，定義傳送所定位的母體。 透過使用&#x200B;**[!UICONTROL 建立對象]**&#x200B;活動的工作流程，或直接在建立傳遞以建立一次性對象時，使用此工具來建立對象。
 
@@ -47,7 +53,7 @@ ht-degree: 24%
 * **程式碼檢視**：顯示SQL中對象的程式碼型版本。
 * **顯示進階屬性**：核取此選項以檢視左側浮動視窗中的完整屬性清單，包括節點、群組、1-1連結和1-N連結。
 * **計算**：更新並顯示查詢所定位的設定檔數目。
-* **選取或儲存篩選器**：使用預先定義的篩選器來篩選查詢，或將查詢儲存為新的篩選器，以供日後重複使用。 [瞭解如何使用預先定義的篩選器](../get-started/predefined-filters.md)。
+* **Select或儲存篩選器**：使用預先定義的篩選器來篩選您的查詢，或將您的查詢儲存為新的篩選器，以供日後重複使用。 [瞭解如何使用預先定義的篩選器](../get-started/predefined-filters.md)。
 
   >[!IMPORTANT]
   >

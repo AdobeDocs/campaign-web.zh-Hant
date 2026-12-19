@@ -9,9 +9,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '723'
+source-wordcount: '759'
 ht-degree: 8%
 ---
 # 核准 {#approval}
@@ -20,6 +20,12 @@ ht-degree: 8%
 >id="acw_orchestration_approval"
 >title="核准活動"
 >abstract="**核准**&#x200B;活動需要操作者的參與。 將任務指派給群組或個別操作者、自訂通知標題和訊息，並定義可能的答案作為輸出分支。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何遵循核准程式、指派操作員或群組，以及自訂通知訊息，然後定義回應分支和選擇性到期日，讓您的工作流程能夠回應每個回覆。
+
+>[!ENDSHADEBOX]
 
 **核准**&#x200B;工作流程活動可讓您將任務指派給群組或個別操作員、自訂通知電子郵件標題和訊息，並將可能的答案（例如「是/否」）定義為輸出分支。
 
@@ -110,7 +116,7 @@ ht-degree: 8%
 
 您可以為相同的核准任務定義多個有效期。
 
-接著，您就可以啟動工作流程。 一旦受指派人回覆，工作流程就會繼續進行與其答案相符的轉變。 [閱讀更多](#process)
+接著，您就可以啟動工作流程。 一旦受指派人回覆，工作流程就會繼續進行與其答案相符的轉變。 [深入了解](#process)
 
 ## 相關主題 {#related}
 

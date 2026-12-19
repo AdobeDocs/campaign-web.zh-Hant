@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1317'
-ht-degree: 96%
+source-wordcount: '1346'
+ht-degree: 94%
 ---
 # 新增功能 {#new}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用Adobe Campaign網頁使用者介面導覽連結[!DNL Adobe CX Enterprise]、工作流程和內容功能，以及查詢模型工具，以定義對象和篩選規則。
+
+>[!ENDSHADEBOX]
 
 我們很高興推出 **Adobe Campaign Web 使用者介面**&#x200B;的新版本。 我們的最新版本包含直覺的功能，旨在簡化個人化跨管道行銷活動的建立，推動卓越的成果，並為您提供跨所有管道的競爭優勢。 Campaign Web 使用者介面 (UI) 將畫布與 Adobe Experience Platform 連結，以提供統一的體驗。
 

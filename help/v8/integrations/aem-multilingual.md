@@ -26,12 +26,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '527'
-ht-degree: 4%
+source-wordcount: '564'
+ht-degree: 3%
 ---
 # 使用 Adobe Experience Manager 建立多語言電子郵件 {#aem-multilingual}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何滿足Adobe Experience Manager語言復本的必要條件、啟用多語言傳遞、在Campaign Web中建立內容變體，以及管理預設語言，以便您傳送包含不同語言內容的電子郵件。
+
+>[!ENDSHADEBOX]
 
 Adobe Experience Manager整合可讓您使用Adobe Experience Manager語言副本來建立多語言電子郵件傳送。 這可讓您管理不同語言的內容變體，並根據收件者語言偏好設定傳送個人化電子郵件。
 
@@ -55,7 +61,7 @@ Adobe Experience Manager整合可讓您使用Adobe Experience Manager語言副�
 
    ![](assets/lg-copy-1.png)
 
-1. 選取包含AEM內容的&#x200B;**[!UICONTROL 電子郵件傳遞]**&#x200B;範本，然後按一下&#x200B;**[!UICONTROL 建立傳遞]**。
+1. Select包含AEM內容的&#x200B;**[!UICONTROL 電子郵件傳遞]**&#x200B;範本，然後按一下&#x200B;**[!UICONTROL 建立傳遞]**。
 
    ![](assets/lg-copy-2.png)
 
@@ -76,21 +82,21 @@ Adobe Experience Manager整合可讓您使用Adobe Experience Manager語言副�
 
 ### 建立內容變體 {#create-variants}
 
-選取您的Adobe Experience Manager內容，並選擇要包含在傳遞中的語言變體。
+Select您的Adobe Experience Manager內容，並選擇要包含在傳送中的語言變體。
 
 1. 按一下&#x200B;**[!UICONTROL 編輯內容]**。
 
-1. 選取&#x200B;**[!UICONTROL 建立內容變體]**。
+1. Select **[!UICONTROL 建立內容變體]**。
 
    ![](assets/lg-copy-4.png)
 
-1. 從清單中選取您的Adobe Experience Manager內容。
+1. 從清單中Select您的Adobe Experience Manager內容。
 
    ![](assets/lg-copy-5.png)
 
 1. 例如，若您的Adobe Experience Manager內容有法文、德文和義大利文的變體，則所有變體都可供選取，則系統會偵測與所選內容相關的所有語言副本（父子關係）。
 
-   選取您要納入傳遞的語言變體。
+   Select您要納入傳遞中的語言變體。
 
    ![](assets/lg-copy-6.png)
 
@@ -114,7 +120,7 @@ Adobe Experience Manager整合可讓您使用Adobe Experience Manager語言副�
 
    ![](assets/lg-copy-9.png)
 
-1. 選取其他語言復本以包含更多變體，然後按一下[儲存]。**&#x200B;**
+1. Select其他語言副本，以包含更多變體，然後按一下&#x200B;**[!UICONTROL 儲存]**。
 
    ![](assets/lg-copy-11.png)
 

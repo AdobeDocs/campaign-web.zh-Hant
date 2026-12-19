@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '346'
-ht-degree: 25%
+source-wordcount: '383'
+ht-degree: 23%
 ---
 # 變更維度 {#change-dimension}
 
@@ -27,6 +27,12 @@ ht-degree: 25%
 >id="acw_orchestration_change_dimension"
 >title="變更維度活動"
 >abstract="此活動可讓您在建立對象時變更目標市場選擇維度。 其會根據資料範本和輸入維度來移動軸。 例如，您可以從「合約」維度切換到「用戶端」維度。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將工作流程切換至新的目標維度、在變更期間保留其記錄，以及透過鎖定購買者的範例來比較轉變資料，以便您可以聯絡正確的收件者。
+
+>[!ENDSHADEBOX]
 
 **變更維度**&#x200B;活動是&#x200B;**鎖定目標**&#x200B;活動。 此活動可讓您在建立工作流程時變更目標維度。 其會根據資料範本和輸入維度來移動軸。 [進一步瞭解目標維度](../../audience/about-recipients.md#targeting-dimensions)。
 

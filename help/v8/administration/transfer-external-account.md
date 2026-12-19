@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ac71499967647b9e0b51b504669e917c157cf62
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '794'
+source-wordcount: '828'
 ht-degree: 5%
 ---
 # 傳輸資料外部帳戶 {#transfer-external-account}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定Amazon Simple Storage Service (S3)、Azure Blob Storage、SFTP、HTTP和FTP的「傳輸資料」外部帳戶，以便使用Adobe Campaign匯入或匯出資料。
+
+>[!ENDSHADEBOX]
 
 ## Amazon簡單儲存服務(S3) {#amazon-simple-storage-service--s3--external-account}
 
@@ -148,7 +154,7 @@ HTTP外部帳戶可讓您設定並測試對Adobe Campaign外部伺服器的存�
 
 * **[!UICONTROL SFTP驗證型別]**
 
-  選取連線的驗證型別。 選項包括：
+  Select連線的驗證型別。 選項包括：
 
   * 密碼
   * 公開金鑰
@@ -187,7 +193,7 @@ FTP外部帳戶可讓您設定並測試對Adobe Campaign外部伺服器的存取
 
 * **[!UICONTROL 加密]**
 
-  選取連線的加密型別。 選項包括：
+  Select連線的加密型別。 選項包括：
 
   * 依據預設
   * POP3 + STARTTLS

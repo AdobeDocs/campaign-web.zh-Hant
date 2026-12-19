@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 19%
+source-wordcount: '609'
+ht-degree: 18%
 ---
 # 外部傳遞管道的行銷活動報告 {#campaign-reports-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何透過傳遞總覽量度、初始對象統計資料和執行結果來分析直接郵件行銷活動績效，以及如何在客服中心和自訂外部管道中重複使用相同的報告。
+
+>[!ENDSHADEBOX]
 
 每個行銷活動報告都會分成不同的Widget，詳細說明行銷活動的成功和錯誤。 對於外部傳遞管道，報表和量度詳情如下。 在[此頁面](campaign-reports.md)中瞭解如何存取您的行銷活動報告。
 

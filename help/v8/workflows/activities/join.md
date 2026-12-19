@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 29%
+source-wordcount: '463'
+ht-degree: 27%
 ---
 # 連接 {#join}
 
@@ -26,6 +26,12 @@ ht-degree: 29%
 >id="acw_orchestration_join"
 >title="連接活動"
 >abstract="**連接&#x200B;**&#x200B;活動可讓您合併多個傳入轉變。 選擇在所有傳入轉變完成(AND)時還是任何傳入轉變完成(OR)時繼續。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何同步工作流程分支與Join，選擇AND或OR是否評估傳入的轉變，並遵循控制何時傳送推播通知的傳遞範例，讓分支依預期彙集。
+
+>[!ENDSHADEBOX]
 
 **加入**&#x200B;活動是&#x200B;**流量控制**&#x200B;活動。 它會同步工作流程的多個執行分支。
 您可以選擇如何評估入站轉變：

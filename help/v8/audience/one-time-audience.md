@@ -14,26 +14,32 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 13%
+source-wordcount: '289'
+ht-degree: 12%
 ---
 # 建立一次性客群 {#one-time}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用查詢模型程式查詢資料庫設定檔、確認產生的母體為傳遞目標，以及選擇性地定義控制群組，以便在不儲存可重複使用的對象的情況下鎖定傳遞目標。
+
+>[!ENDSHADEBOX]
 
 本節說明如何在建立新傳送時建立對象。 在此案例中，透過使用查詢模組化工具查詢資料庫，以傳送對象中包含的設定檔為目標。 產生的對象只會用於此傳送一次，不會儲存在對象清單中。
 
 定義傳送的主要目標時，您也可以：
-* [從&#x200B;**[!UICONTROL 對象]**&#x200B;清單中選取現有的對象](add-audience.md)。
+* 從&#x200B;**[!UICONTROL 對象]**&#x200B;清單[Select現有的對象](add-audience.md)。
 * [從外部檔案載入對象](file-audience.md) （僅適用於電子郵件）。
 
 若要建立傳送的一次性新對象，請遵循下列步驟：
 
 1. 從傳遞建立助理的「**客群**」區段，按一下「**[!UICONTROL 選取客群]**」按鈕。
 
-   [熒幕擷圖顯示傳送建立助理的「對象」區段，其中的「選取對象」按鈕反白顯示](assets/segment-builder0.png){zoomable="yes"}
+   [熒幕擷圖顯示傳送建立助理的「對象」區段，其中的Select對象按鈕強調顯示](assets/segment-builder0.png){zoomable="yes"}
 
-1. 選取&#x200B;**建立您自己的**&#x200B;以開啟查詢模型工具。 查詢建模器可讓您透過篩選資料庫中包含的資料來定義目標母體。 [瞭解如何使用查詢模型工具](../query/query-modeler-overview.md)。
+1. Select **建立您自己的**&#x200B;以開啟查詢模型工具。 查詢建模器可讓您透過篩選資料庫中包含的資料來定義目標母體。 [瞭解如何使用查詢模型工具](../query/query-modeler-overview.md)。
 
    [顯示查詢模組化介面的熒幕擷圖](assets/query-modeler.png){zoomable="yes"}
 

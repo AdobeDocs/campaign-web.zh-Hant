@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 5%
+source-wordcount: '248'
+ht-degree: 4%
 ---
 # 建立外部帳戶 {#create-external-account}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選擇外部帳戶的標籤和型別、設定認證和其他選項，以及測試連線，以便在儲存設定之前先驗證設定。
+
+>[!ENDSHADEBOX]
 
 若要建立新的外部帳戶，請遵循下列步驟。 特定的組態設定取決於您正在建立的外部帳戶型別。
 

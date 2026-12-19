@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '583'
+source-wordcount: '618'
 ht-degree: 5%
 ---
 # 開始並監控工作流程 {#start-monitor}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從畫布啟動工作流程、檢查轉變所攜帶的資料，以及監視活動執行指標，然後檢查記錄、工作和執行命令，以追蹤工作流程如何執行。
+
+>[!ENDSHADEBOX]
 
 建立工作流程並設計要在畫布中執行的任務後，您就可以啟動它並監視其執行方式。
 

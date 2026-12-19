@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: c7d04a2c-412a-4c9d-9d7a-4456eaa5adeb
     internal-label: Governance
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1244'
-ht-degree: 30%
+source-wordcount: '1280'
+ht-degree: 29%
 ---
 # 鎖定電子郵件範本中的內容 {#lock-content-email-templates}
 
@@ -63,6 +63,12 @@ ht-degree: 30%
 >id="ajo_email_locking_read_only"
 >title="唯讀"
 >abstract="此內容為唯讀模式且無法修改。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Email Designer中啟用內容鎖定、鎖定結構和元件，以及識別鎖定的內容，以便防止範本中無意的編輯或刪除內容，同時保持所選區域可編輯。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您鎖定電子郵件範本中的內容，鎖定整個範本或特定結構和元件。 這可防止無意編輯或刪除，讓您更能掌控範本自訂，並改善電子郵件行銷活動的效率和可靠性。
 <!--
@@ -136,7 +142,7 @@ Adobe Campaign可讓您鎖定電子郵件範本中的內容，鎖定整個範本
 
 若要鎖定範本中的結構：
 
-1. 選取要鎖定的結構。
+1. Select您要鎖定的結構。
 
 1. 在&#x200B;**[!UICONTROL 鎖定型別]**&#x200B;下拉式清單中，選擇&#x200B;**[!UICONTROL 鎖定]**。
 
@@ -148,7 +154,7 @@ Adobe Campaign可讓您鎖定電子郵件範本中的內容，鎖定整個範本
 
 鎖定結構後，無法複製或新增其他內容元件或片段。 依照預設，鎖定結構內的所有元件也會鎖定。 若要讓元件在鎖定的結構中可編輯：
 
-1. 選取您要解除鎖定的元件。
+1. Select您要解除鎖定的元件。
 
 1. 開啟&#x200B;**[!UICONTROL 使用特定鎖定]**&#x200B;選項。
 
@@ -165,7 +171,7 @@ Adobe Campaign可讓您鎖定電子郵件範本中的內容，鎖定整個範本
 
 若要鎖定結構內的特定元件：
 
-1. 選取元件並啟用右窗格中的&#x200B;**[!UICONTROL 使用特定鎖定]**&#x200B;選項。
+1. Select元件並啟用右窗格中的&#x200B;**[!UICONTROL 使用特定鎖定]**&#x200B;選項。
 
 1. 從&#x200B;**[!UICONTROL 鎖定型別]**&#x200B;下拉式清單中，選取您偏好的鎖定選項：
 

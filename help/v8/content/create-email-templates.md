@@ -27,9 +27,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1096'
+source-wordcount: '1133'
 ht-degree: 14%
 ---
 # 使用內容範本 {#content-templates}
@@ -38,6 +38,12 @@ ht-degree: 14%
 >id="acw_contenttemplate_menu"
 >title="內容範本"
 >abstract="為了加快和改進設計流程，您可以建立獨立電子郵件範本，以輕鬆地在 Adobe Campaign 中重複使用自訂內容。 這些內容範本可以根據內建或自訂範本從頭開始設計、從現有內容建立，或在內容範本編輯器中匯入。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取內容範本、從頭開始或從現有電子郵件內容建立範本，以及修改、刪除或複製範本，讓行銷使用者可以在自己的電子郵件中重複使用並調整您的設計。
+
+>[!ENDSHADEBOX]
 
 為了加速並改善設計流程，您可以建立獨立的範本，以輕鬆地在[!DNL Adobe Campaign]中重複使用自訂內容。 這些內容範本可根據內建或自訂範本、從現有內容建立或在內容範本編輯器中匯入，從頭開始設計。
 
@@ -109,7 +115,7 @@ ht-degree: 14%
 
 1. 從&#x200B;**[!UICONTROL 內容管理]** > **[!UICONTROL 內容範本]**&#x200B;左側邊欄瀏覽至內容範本清單。
 
-1. 選取&#x200B;**[!UICONTROL 建立範本]**。
+1. Select **[!UICONTROL 建立範本]**。
 
    ![在儀表板中建立內容範本按鈕](assets/content-template-create.png){zoomable="yes"}
 
@@ -148,7 +154,7 @@ ht-degree: 14%
 
 1. 在電子郵件設計工具中，按一下畫面右上方的&#x200B;**[!UICONTROL 更多]**&#x200B;按鈕。
 
-1. 從下拉式功能表中選取&#x200B;**[!UICONTROL 另存為內容範本]**。
+1. Select **[!UICONTROL 從下拉式功能表另存為內容範本]**。
 
    ![在電子郵件設計工具中另存為內容範本選項](assets/email_designer-save-template.png){zoomable="yes"}
 

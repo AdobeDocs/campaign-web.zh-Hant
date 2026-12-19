@@ -37,12 +37,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '986'
-ht-degree: 48%
+source-wordcount: '1019'
+ht-degree: 46%
 ---
 # 建立傳遞 {#create-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立獨立傳遞或工作流程傳遞、新增個人化、預覽和測試傳遞、排程傳送並追蹤追蹤追蹤記錄，讓您可以放心地傳送第一封郵件。
+
+>[!ENDSHADEBOX]
 
 <!-- /NEO-92684 / DOCAC-13767-->
 

@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 7%
+source-wordcount: '290'
+ht-degree: 6%
 ---
 # 探索輪廓的詳細資料 {#profile-view}
 
@@ -21,6 +21,12 @@ ht-degree: 7%
 >id="acw_recipients_subscription_list"
 >title="訂閱清單"
 >abstract="此標籤列出設定檔訂閱的所有服務。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何開啟設定檔、檢查並編輯其內建或自訂屬性，以及在自訂標籤中檢閱其服務訂閱和相關資料，以便在一個位置檢視關於設定檔的所有已知資訊。
+
+>[!ENDSHADEBOX]
 
 若要存取設定檔的詳細資料，請瀏覽至&#x200B;**[!UICONTROL 客戶管理]** > **[!UICONTROL 設定檔]**，然後按一下您要存取的設定檔。
 

@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '682'
 ht-degree: 1%
 ---
 # 稽核軌跡 {#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign網頁使用者介面中使用[!UICONTROL 稽核軌跡]，以檢閱記錄的實體變更和修改記錄，以便您檢視每個動作的執行者及執行時間。
+
+>[!ENDSHADEBOX]
 
 在Adobe Campaign Web使用者介面中，**[!UICONTROL 稽核軌跡]**&#x200B;功能可讓使用者完全瞭解對執行個體內重要實體所做的所有修改，通常是對執行個體的順利操作產生重大影響的修改。
 
@@ -112,7 +118,7 @@ ht-degree: 1%
 
 1. **[!UICONTROL 稽核軌跡]**&#x200B;視窗會開啟，其中包含您實體的清單。 Adobe Campaign Web使用者介面會稽核工作流程、選項、傳送和結構的建立、編輯和刪除動作。
 
-   選取其中一個實體以深入瞭解最後的修改。
+   Select其中一個實體，以進一步瞭解最後的修改。
 
 1. **[!UICONTROL 稽核實體]**&#x200B;視窗提供有關所選實體的詳細資訊，例如：
 

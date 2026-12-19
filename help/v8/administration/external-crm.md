@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '894'
 ht-degree: 1%
 ---
 # CRM 外部帳戶 {#external-crm}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用其驗證和連線設定來設定Microsoft Dynamics CRM和Salesforce外部帳戶，以便您可以將Adobe Campaign連線到外部CRM系統。
+
+>[!ENDSHADEBOX]
 
 使用外部CRM型別帳戶將Adobe Campaign與協力廠商資料庫連線。
 
@@ -84,7 +90,7 @@ Microsoft Dynamics CRM外部帳戶可讓您將您的Campaign執行個體連線�
 
    ![顯示Microsoft Dynamics CRM外部帳戶設定欄位的熒幕擷圖。](assets/crm-microsoft-2.png)
 
-1. 選取要擷取的Microsoft CRM資料表，或透過指定&#x200B;**[!UICONTROL 資料表標籤]**&#x200B;和&#x200B;**[!UICONTROL 資料表內部名稱]**&#x200B;來新增遠端資料表，然後啟用&#x200B;**[!UICONTROL 選取專案]**&#x200B;切換功能。
+1. 指定&#x200B;**[!UICONTROL 資料表標籤]**&#x200B;和&#x200B;**[!UICONTROL 資料表內部名稱]**，以便Microsoft CRM資料表以擷取或新增遠端資料表，然後啟用&#x200B;**[!UICONTROL 選取專案]**&#x200B;切換按鈕。
 
    按一下&#x200B;**[!UICONTROL 下一步]**。
 
@@ -102,7 +108,7 @@ Microsoft Dynamics CRM外部帳戶可讓您將您的Campaign執行個體連線�
 
    ![顯示Microsoft CRM CRM外部帳戶設定欄位的熒幕擷圖。](assets/crm-microsoft-4.png)
 
-1. 選取符合Microsoft CRM分項清單的Adobe Campaign分項清單。
+1. Select是符合Microsoft CRM分項清單的Adobe Campaign分項清單。
 
    若要以Microsoft CRM值取代Adobe Campaign值，請啟用&#x200B;**[!UICONTROL 取代]**&#x200B;選項。
 
@@ -134,7 +140,7 @@ Microsoft Dynamics CRM外部帳戶可讓您將您的Campaign執行個體連線�
 
    ![顯示Salesforce CRM外部帳戶設定欄位的熒幕擷圖。](assets/crm-salesforce-3.png)
 
-1. 選取要擷取的Salesforce資料表，或輸入&#x200B;**[!UICONTROL 資料表標籤]**&#x200B;和&#x200B;**[!UICONTROL 資料表內部名稱]**&#x200B;來新增遠端資料表，然後啟用&#x200B;**[!UICONTROL 選取專案]**&#x200B;切換功能。
+1. Select Salesforce資料表以擷取，或透過輸入&#x200B;**[!UICONTROL 資料表標籤]**&#x200B;和&#x200B;**[!UICONTROL 資料表內部名稱]**&#x200B;新增遠端資料表，然後啟用&#x200B;**[!UICONTROL 選取專案]**&#x200B;切換功能。
 
    按一下&#x200B;**[!UICONTROL 下一步]**。
 
@@ -144,7 +150,7 @@ Microsoft Dynamics CRM外部帳戶可讓您將您的Campaign執行個體連線�
 
    然後，按一下[下一步]&#x200B;**&#x200B;**&#x200B;從Salesforce擷取&#x200B;**潛在客戶**&#x200B;和&#x200B;**連絡人**&#x200B;的網頁連結。
 
-1. 選取連結以匯出至Salesforce網頁連結清單。
+1. Select匯出至Salesforce網頁連結清單的連結。
 
 1. 依照熒幕上的指示，從Adobe Campaign Web使用者介面將&#x200B;**行銷記錄**&#x200B;和&#x200B;**訂閱管理**&#x200B;頁面插入Salesforce CRM。
 
@@ -154,7 +160,7 @@ Microsoft Dynamics CRM外部帳戶可讓您將您的Campaign執行個體連線�
 
    ![顯示Salesforce CRM外部帳戶設定欄位的熒幕擷圖。](assets/crm-salesforce-4.png)
 
-1. 選取符合Adobe Campaign分項清單的Salesforce分項清單。
+1. Select：與Salesforce分項清單相符的Adobe Campaign分項清單。
 
    若要以Salesforce值取代Adobe Campaign值，請啟用&#x200B;**[!UICONTROL 取代]**&#x200B;選項。
 

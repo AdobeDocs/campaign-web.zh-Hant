@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1076'
-ht-degree: 72%
+source-wordcount: '1111'
+ht-degree: 70%
 ---
 # 分割 {#split}
 
@@ -22,6 +22,12 @@ ht-degree: 72%
 >id="acw_orchestration_split"
 >title="分割活動"
 >abstract="**分割**&#x200B;活動可讓您根據不同選擇標準 (例如篩選規則或群體大小) 將傳入群體分割到多個子集。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將傳入的工作流程母體分割成具有篩選規則或大小限制的子集、設定輸出轉變，以及選擇性地產生剩餘記錄的補充，以便處理每個設定檔。
+
+>[!ENDSHADEBOX]
 
 **分割**&#x200B;活動是&#x200B;**鎖定目標**&#x200B;活動，會根據不同的選取條件（例如篩選規則或母體大小），將傳入母體分割成多個子集。
 

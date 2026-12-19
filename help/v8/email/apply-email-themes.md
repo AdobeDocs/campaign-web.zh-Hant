@@ -30,9 +30,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2032'
+source-wordcount: '2073'
 ht-degree: 2%
 ---
 # 對您的電子郵件內容套用主題 {#apply-email-themes}
@@ -41,6 +41,12 @@ ht-degree: 2%
 >id="acw_email_apply_theme"
 >title="對您的電子郵件套用主題"
 >abstract="為您的電子郵件選擇主題，以快速套用符合品牌形象與設計的特定樣式。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在主題限制內運作、從內容範本建立可重複使用的樣式主題，以及將預設或自訂主題套用至電子郵件和範本，讓您更快且更省力地提供品牌一致設計。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

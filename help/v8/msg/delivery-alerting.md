@@ -22,12 +22,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 2%
+source-wordcount: '358'
+ht-degree: 1%
 ---
 # 開始使用傳遞警報 {#gs-delivery-alerting}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取傳遞警示電子郵件通知的內容並設定傳遞警示，讓使用者群組可以監視傳遞執行並快速回應問題。
+
+>[!ENDSHADEBOX]
 
 傳送警報是警報管理系統，可讓使用者群組自動接收電子郵件通知，其中包含其傳送執行的資訊。 收件者會監控Adobe Campaign所處理的進行中傳遞，並在發生問題時採取適當的行動。
 

@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '717'
+source-wordcount: '753'
 ht-degree: 11%
 ---
 # 增量查詢 {#incremental-query}
@@ -35,6 +35,12 @@ ht-degree: 11%
 >id="acw_orchestration_incrementalquery_processeddata"
 >title="增量查詢處理的資料"
 >abstract="增量查詢處理的資料"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用排程的增量查詢執行只鎖定新記錄（排除較早的結果）、設定活動，並遵循每週新聞稿訂閱範例，以避免存取相同的設定檔兩次。
+
+>[!ENDSHADEBOX]
 
 **增量查詢**&#x200B;活動是&#x200B;**鎖定目標**&#x200B;活動，可讓您依排程查詢資料庫。 每次執行此活動時，都會排除先前執行的結果。 這可讓您僅鎖定新元素。
 

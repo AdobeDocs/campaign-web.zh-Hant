@@ -15,12 +15,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '517'
+source-wordcount: '554'
 ht-degree: 2%
 ---
 # 建立設定檔維度{#creating-a-custom-profile-dimension}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用自訂欄位來擴充收件者和傳遞記錄結構描述、將該欄位連結至報告維度，以及使用維度來依您自己的設定檔資料劃分動態報告。
+
+>[!ENDSHADEBOX]
 
 您也可以根據在收件者方案擴充功能期間建立的設定檔資料，來建立和管理報表。
 
@@ -80,7 +86,7 @@ ht-degree: 2%
 
 1. 按一下&#x200B;**[!UICONTROL 新增]**&#x200B;以建立您對應的動態報告維度。
 
-1. 選取&#x200B;**[!UICONTROL 編輯運算式]**&#x200B;並瀏覽收件者結構描述以尋找您先前建立的設定檔欄位。
+1. Select **[!UICONTROL 編輯運算式]**，並瀏覽收件者結構描述以尋找您先前建立的設定檔欄位。
 
    ![](assets/custom_field_6.png)
 

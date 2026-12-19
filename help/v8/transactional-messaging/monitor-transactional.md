@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 15%
+source-wordcount: '333'
+ht-degree: 14%
 ---
 # 監視交易型訊息
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取異動訊息記錄、訊息歷程記錄和事件歷程記錄，以便您可以檢查已發佈訊息的執行和狀態以及觸發這些訊息的事件。
+
+>[!ENDSHADEBOX]
 
 發佈並傳送交易式訊息後，您可以存取與其相關的報表和記錄。
 

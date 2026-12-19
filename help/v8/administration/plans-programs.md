@@ -19,12 +19,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '666'
 ht-degree: 5%
 ---
 # 計劃和專案 {#plan-and-programs}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立及設定計畫、使用自己的設定新增方案，以及將新的或現有的行銷活動連結到方案，以便您可以用清晰的階層來組織行銷工作。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 讓您可以為行銷計劃和專案設定資料夾階層。
 
@@ -81,7 +87,7 @@ Adobe Campaign 讓您可以為行銷計劃和專案設定資料夾階層。
    ![顯示[建立程式]熒幕的熒幕擷圖](assets/program_create.png){zoomable="yes"}
 
    * 輸入&#x200B;**[!UICONTROL 標籤]**。
-   * 選取現有程式以用作&#x200B;**[!UICONTROL 父資料夾]**。
+   * Select現有的程式，以用作&#x200B;**[!UICONTROL 父資料夾]**。
    * 選擇性地在&#x200B;**[!UICONTROL 排程]**&#x200B;區段中設定&#x200B;**[!UICONTROL 日期範圍]**。
 
    >[!TIP]
@@ -116,7 +122,7 @@ Adobe Campaign 讓您可以為行銷計劃和專案設定資料夾階層。
 
 ![熒幕擷圖顯示將行銷活動連結至方案的資料夾選擇](assets/campaign_folder.png){zoomable="yes"}
 
-選取您的&#x200B;**[!UICONTROL 程式]**&#x200B;資料夾，按一下&#x200B;**[!UICONTROL 確認]**&#x200B;按鈕，然後按一下&#x200B;**[!UICONTROL 儲存並關閉]**&#x200B;按鈕。
+Select您的&#x200B;**[!UICONTROL 程式]**&#x200B;資料夾，按一下&#x200B;**[!UICONTROL 確認]**&#x200B;按鈕，然後按一下&#x200B;**[!UICONTROL 儲存並關閉]**&#x200B;按鈕。
 
 ![熒幕擷圖顯示連結至方案的行銷活動](assets/campaign_linked.png){zoomable="yes"}
 

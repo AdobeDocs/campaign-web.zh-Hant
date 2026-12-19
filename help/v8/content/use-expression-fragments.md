@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '161'
-ht-degree: 26%
+source-wordcount: '199'
+ht-degree: 21%
 ---
 # 在運算式編輯器中新增運算式片段 {#expression}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="acw_fragments_list"
 >title="片段"
 >abstract="在目前沙箱上建立的所有運算式片段都顯示在此清單中。 若要使用片段，按一下 + 按鈕將片段 ID 新增至編輯器中。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從[!UICONTROL 片段]功能表選取運算式片段、將其ID插入您的內容，以及瞭解如何跨[!UICONTROL 草稿]傳遞進行編輯同步，以便使用該片段的每個傳遞都保持最新。
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 

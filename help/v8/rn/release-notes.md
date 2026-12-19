@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 38%
+source-wordcount: '373'
+ht-degree: 35%
 ---
 # 發行說明 {#latest-release}
 
@@ -33,6 +33,12 @@ ht-degree: 38%
 >id="acw_homepage_learning_card2"
 >title="發行說明"
 >abstract="Adobe Campaign Web 使用者介面版本會在持續傳遞模型上運作，透過該模型可採用更具擴充性、分階段的方式來部署功能。 因此，Campaign 發行說明每月更新數次，提供最新功能、改進和修正。 我們建議您定期檢查。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用2026年9月Adobe Campaign Web使用者介面版本，包括LINE傳訊支援以及導覽存取、傳遞核准和SMS目標定位的改進，以受益於最新變更。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web 使用者介面版本會在持續傳遞模型上運作，透過該模型可採用更具擴充性、分階段的方式來部署功能。 因此，這些發行說明每月會更新多次。 請定期進行檢查。
 

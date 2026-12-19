@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '469'
 ht-degree: 4%
 ---
 # 使用捕捉器群組 {#trap-group}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用設陷群組，這些設陷群組會在您的目標定位條件之外新增收件者、解譯其報告行為，以及依選擇或條件在傳遞中包含測試設定檔，以驗證發佈並保護您的郵寄清單。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 陷阱群組]** （也稱為&#x200B;**[!UICONTROL 種子清單]**）可用來在您的傳遞中包含特定地址，以透過鎖定不符合定義的目標條件的設定檔來監控和驗證發佈程式。 如此一來，不在傳遞範圍的收件者可以像任何其他目標收件者一樣接收傳遞。
 
@@ -54,15 +60,15 @@ ht-degree: 4%
 
 ### 選取測試設定檔 {#select-test-profiles}
 
-當您選擇&#x200B;**選取測試設定檔**&#x200B;時，請使用&#x200B;**新增測試設定檔**&#x200B;按鈕，如下所示：
+當您選擇&#x200B;**Select測試設定檔**&#x200B;時，請使用&#x200B;**新增測試設定檔**&#x200B;按鈕，如下所示：
 
 [新增測試設定檔按鈕熒幕擷圖](assets/trap-no-test-profile.png){zoomable="yes"}
 
-當您按一下按鈕時，可以存取要新增至&#x200B;**[!UICONTROL 補漏白群組]**&#x200B;的測試設定檔。 選取您要使用的專案。
+當您按一下按鈕時，可以存取要新增至&#x200B;**[!UICONTROL 補漏白群組]**&#x200B;的測試設定檔。 Select即為您想要使用的專案。
 
 您也可以建立新的測試設定檔。 [了解更多](#create-seed)
 
-[選取測試設定檔介面熒幕擷圖](assets/trap-select-test-profiles.png){zoomable="yes"}
+[Select測試設定檔介面熒幕擷圖](assets/trap-select-test-profiles.png){zoomable="yes"}
 
 確認測試設定檔後，請檢查在&#x200B;**[!UICONTROL 補漏白群組]**&#x200B;下是否顯示正確的號碼。
 

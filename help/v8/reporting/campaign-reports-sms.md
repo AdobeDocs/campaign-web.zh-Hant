@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '532'
-ht-degree: 23%
+source-wordcount: '564'
+ht-degree: 22%
 ---
 # 簡訊頻道的行銷活動報告 {#campaign-reports-sms-channel}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何透過傳遞摘要量度、初始目標對象統計資料和執行統計資料來分析SMS行銷活動績效，以追蹤要傳遞的訊息、成功的傳遞、錯誤和新隔離。
+
+>[!ENDSHADEBOX]
 
 每個行銷活動報告都會分成不同的Widget，詳細說明行銷活動的成功和錯誤。 SMS頻道的報表和量度詳情如下。 在[此頁面](campaign-reports.md)瞭解如何存取您的行銷活動報告。
 

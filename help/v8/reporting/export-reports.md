@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '113'
-ht-degree: 26%
+source-wordcount: '146'
+ht-degree: 20%
 ---
 # 匯出您的報告 {#export-reports}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="acw_reporting_email_exportation"
 >title="匯出您的報告"
 >abstract="按一下「**匯出**」按鈕將這些量度匯出為 PDF 或 CSV 格式，讓您可以分享或列印。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從[!UICONTROL 匯出]選擇PDF或CSV輸出、選取目的地資料夾和檔案名稱，以及儲存您可檢視、共用或列印的報告復本。
+
+>[!ENDSHADEBOX]
 
 您可以將報表匯出為PDF或CSV格式，讓您可共用、操作或列印報表。
 

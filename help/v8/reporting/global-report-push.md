@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 22%
+source-wordcount: '658'
+ht-degree: 21%
 ---
 # 推播通道的全域報表 {#campaign-reports-push}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何跨通道讀取推播傳送摘要量度、分析目標對象資料及解譯傳送統計資料，以便您可以追蹤執行個體的成功通知、錯誤和隔離。
+
+>[!ENDSHADEBOX]
 
 全域報表為使用者提供管道層級的流量和參與量度的完整總覽。
 

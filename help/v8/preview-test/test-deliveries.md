@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1215'
+source-wordcount: '1256'
 ht-degree: 13%
 ---
 # 傳送校樣 {#send-test-deliveries}
@@ -30,6 +30,12 @@ ht-degree: 13%
 >id="acw_deliveries_additional_proof_target"
 >title="其他校樣目標"
 >abstract="這些規則只能在用戶端主控台變更。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何準備內容模擬以傳送已定義的對象、選取測試設定檔以接收校樣，以及取代現有的設定檔資料，以便在到達目標對象之前偵測內容或個人化中的錯誤。
+
+>[!ENDSHADEBOX]
 
 定義訊息內容後，您可以傳送校樣到測試設定檔，以預覽和測試訊息。 如果您已插入個人化內容，您可以使用測試設定檔資料檢查此內容在訊息中的顯示方式。
 
@@ -52,7 +58,7 @@ ht-degree: 13%
 
    ![類比電子郵件測試的內容按鈕](assets/simulate-test-button-email.png){zoomable="yes"}
 
-1. 選取您的校訂收件者。
+1. Select您的校訂收件者。
 
    根據訊息通道，校樣可以傳送給下列型別的收件者：
 
@@ -128,7 +134,7 @@ ht-degree: 13%
    >
    >您可以輸入任何電子郵件地址或電話號碼。 這可讓您傳送校樣給任何收件者，即使他們不是[!DNL Adobe Campaign]的使用者亦然。
 
-1. 從您為傳送定義的目標中選取設定檔，以用作替代。 您也可以讓[!DNL Adobe Campaign]從目標中選取隨機設定檔。 來自所選設定檔的設定檔資料將顯示在校樣中。
+1. 從您為傳送定義的目標中Select設定檔，以用作替代。 您也可以讓[!DNL Adobe Campaign]從目標中選取隨機設定檔。 來自所選設定檔的設定檔資料將顯示在校樣中。
 
 1. 確認收件者並重複作業，視需要新增電子郵件地址或電話號碼。
 

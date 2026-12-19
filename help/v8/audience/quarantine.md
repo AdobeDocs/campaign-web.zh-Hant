@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # 隔離管理 {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用隔離功能（將無效地址排除在傳送目標之外），瞭解將地址傳送至隔離區的原因，並找出隔離的電子郵件地址、電話號碼和裝置代號，以保護您的寄件者信譽。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign會管理電子郵件、推播和簡訊通道的隔離地址。
 

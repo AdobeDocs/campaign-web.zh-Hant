@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1282'
 ht-degree: 0%
 ---
 # 產生內容使用案例 {#generative-uc}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用「產生內容」來產生現有行銷活動內容的變體、透過提示調整產生的文字，以及建立類似的影像，使結果與您的訊息、對象以及整體外觀和主題保持一致。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -71,7 +77,7 @@ ht-degree: 0%
 
    此外，請調整內容的&#x200B;**[!UICONTROL 音調]**&#x200B;和&#x200B;**[!UICONTROL 通訊策略]**。
 
-1. 內容準備就緒後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 內容準備就緒後，請按一下&#x200B;**[!UICONTROL Select]**。
 
 ## 產生類似影像
 
@@ -93,7 +99,7 @@ ht-degree: 0%
 
 1. 選擇&#x200B;**[!UICONTROL 產生類似專案]**，探索與目前選項非常相似的影像變化，提供具有類似主題的替代設計。
 
-1. 找到適當的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適當的內容後，請按一下&#x200B;**[!UICONTROL Select]**。
 
 ## 上傳樣式參考
 
@@ -117,9 +123,9 @@ ht-degree: 0%
 
 1. 檢閱&#x200B;**[!UICONTROL 變數建議]**，以找出您偏好的資產。
 
-1. 選取&#x200B;**[!UICONTROL 預覽]**&#x200B;以全熒幕檢視選取的變數。
+1. Select **[!UICONTROL 預覽]**&#x200B;以全熒幕檢視選取的變數。
 
-1. 找到適合的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適合的內容後，按一下&#x200B;**[!UICONTROL Select]**。
 
 ## 跨支援的語言產生內容{#languages}
 
@@ -139,7 +145,7 @@ ht-degree: 0%
 
 1. 以您選取的語言檢閱&#x200B;**[!UICONTROL 變數建議]**。
 
-1. 找到適合的內容後，按一下&#x200B;**[!UICONTROL 選取]**。
+1. 找到適合的內容後，按一下&#x200B;**[!UICONTROL Select]**。
 
 ## 使用參考內容進行產生
 
@@ -163,7 +169,7 @@ ht-degree: 0%
 
 1. 視需要調整您的提示，然後按一下[產生]。**&#x200B;**
 
-1. 檢閱&#x200B;**[!UICONTROL 變數建議]**，然後針對您要使用的變數按一下&#x200B;**[!UICONTROL 選取]**。
+1. 檢閱&#x200B;**[!UICONTROL 變數建議]**，然後按一下您要使用的變數&#x200B;**[!UICONTROL Select]**。
 
 ## 使用您的產生模型 {#generative-model}
 
@@ -181,7 +187,7 @@ ht-degree: 0%
 
 1. 從行銷活動中，按一下&#x200B;**[!UICONTROL 編輯內容]**。
 
-1. 選取要修改的資產，並開啟&#x200B;**[!UICONTROL 產生內容]**&#x200B;功能表。
+1. Select要修改的資產，並開啟&#x200B;**[!UICONTROL 產生內容]**&#x200B;功能表。
 
 1. 在&#x200B;**[!UICONTROL 提示]**&#x200B;欄位中指定您的要求，並適當調整其餘設定。
 
@@ -189,7 +195,7 @@ ht-degree: 0%
 
 1. 視需要調整提示，然後按一下[產生]。**&#x200B;**
 
-1. 檢閱所選語言的&#x200B;**[!UICONTROL 變化建議]**，並在識別出適當的變化後按一下&#x200B;**[!UICONTROL 選取]**。
+1. 檢閱所選語言的&#x200B;**[!UICONTROL 變化建議]**，並在識別出適當的變化後按一下&#x200B;**[!UICONTROL Select]**。
 
 ## 使用Gemini作為文字覆蓋影像的產生模型
 
@@ -199,7 +205,7 @@ ht-degree: 0%
 
 1. 當您的行銷活動準備就緒時，請按一下&#x200B;**[!UICONTROL 編輯內容]**。
 
-1. 選取要做為基本影像使用的資產，並開啟&#x200B;**[!UICONTROL 產生內容]**。
+1. Select要做為基本影像的資產，並開啟&#x200B;**[!UICONTROL 產生內容]**。
 
 1. 按一下&#x200B;**[!UICONTROL 開啟設定]**&#x200B;以調整影像產生選項。
 
@@ -217,7 +223,7 @@ ht-degree: 0%
    * **[!UICONTROL 儲存至AEM資產]**
    * **[!UICONTROL 刪除]**
 
-1. 選取&#x200B;**[!UICONTROL 建立影像覆蓋]**。 從URL新增覆蓋、上傳檔案，或使用&#x200B;**[!UICONTROL 使用AI產生文字覆蓋]**，並在&#x200B;**[!UICONTROL 提示]**&#x200B;中描述覆蓋。
+1. Select **[!UICONTROL 建立影像覆蓋]**。 從URL新增覆蓋、上傳檔案，或使用&#x200B;**[!UICONTROL 使用AI產生文字覆蓋]**，並在&#x200B;**[!UICONTROL 提示]**&#x200B;中描述覆蓋。
 
 1. 按一下&#x200B;**[!UICONTROL 產生]**。
 

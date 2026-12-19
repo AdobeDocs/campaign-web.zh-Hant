@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 50%
+source-wordcount: '308'
+ht-degree: 45%
 ---
 # 設計簡訊傳遞 {#design-sms}
 
@@ -30,6 +30,12 @@ ht-degree: 50%
 >id="acw_deliveries_sms_msg"
 >title="簡訊訊息內容"
 >abstract="定義簡訊內容。 若要撰寫訊息，請按一下「**訊息**」欄位並輸入訊息內容。 使用運算式編輯器來新增個人化資料和動態內容。 您也可以自訂寄件者名稱。 預設情況下，所有簡訊傳遞都會啟用追蹤，讓您能夠測量收件人點按連結的時機。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何自訂寄件者名稱、撰寫個人化訊息內容，以及檢閱追蹤設定，以便您能夠模擬簡訊並儲存它以供傳送。
+
+>[!ENDSHADEBOX]
 
 若要設計SMS傳送的內容，請遵循下列步驟：
 

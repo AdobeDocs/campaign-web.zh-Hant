@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '90'
-ht-degree: 17%
+source-wordcount: '127'
+ht-degree: 12%
 ---
 # 投訴{#complaints}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何尋找回報為垃圾訊息的傳遞、分析Flop表格中的收件者網域結果，以及比較Delivered與On Denylist表格中的傳遞層級申訴，以檢視哪些人傳送已繪製宣告。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 「申訴」]**&#x200B;報表可識別收到最多宣告為垃圾訊息的交付項目。
 

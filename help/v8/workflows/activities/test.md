@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 35%
+source-wordcount: '416'
+ht-degree: 32%
 ---
 # 測試 {#test}
 
@@ -30,6 +30,12 @@ ht-degree: 35%
 >id="acw_orchestration_test_conditions"
 >title="條件"
 >abstract="「**測試**」活動可以有多個輸出轉換。 在工作流程執行期間，將相繼測試每個條件，直到滿足其中一個條件。 如果沒有滿足任何條件，工作流程將沿著「**[!UICONTROL 預設條件]**」的路徑繼續。 如果沒有啟用預設條件，工作流程會在此時停止。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用測試活動設定條件式工作流程轉變、使用事件變數或函式定義運算式，以及遵循根據目標設定檔數目進行分支的範例。
+
+>[!ENDSHADEBOX]
 
 「**測試**」活動是一種&#x200B;**流量控制**&#x200B;活動。 您可以藉此根據指定條件啟用轉變。
 

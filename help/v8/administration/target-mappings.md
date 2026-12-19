@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '918'
-ht-degree: 10%
+source-wordcount: '952'
+ht-degree: 9%
 ---
 # 管理目標對應 {#target-mappings}
 
@@ -30,6 +30,12 @@ ht-degree: 10%
 >id="acw_targetmapping_list"
 >title="目標對應 "
 >abstract="目標對應"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用將通訊通道連結至收件者資料的目標對應、檢查現有的對應，以及建立新的對應，以便您可以鎖定符合您需求的母體。
+
+>[!ENDSHADEBOX]
 
 ## 關於目標對應 {#about}
 
@@ -76,7 +82,7 @@ ht-degree: 10%
    然後，您可以：
 
    * 將現有訂閱者應用程式的&#x200B;**[!UICONTROL 結構描述]**&#x200B;欄位保留空白。 Adobe Campaign會根據收件者範本，自動產生您所需的儲存空間結構。 您可以使用&#x200B;**[!UICONTROL 指定其他欄位]**，將自訂欄位新增至產生的結構描述。
-   * 選取現有的訂戶應用程式結構描述。 在此情況下，**[!UICONTROL 指定其他欄位]**&#x200B;已停用，因為結構描述已存在，且&#x200B;**[!UICONTROL 篩選維度]**&#x200B;和&#x200B;**[!UICONTROL 目標維度]**&#x200B;欄位會根據選取的結構描述自動填入。
+   * Select現有的訂閱者應用程式結構描述。 在此情況下，**[!UICONTROL 指定其他欄位]**&#x200B;已停用，因為結構描述已存在，且&#x200B;**[!UICONTROL 篩選維度]**&#x200B;和&#x200B;**[!UICONTROL 目標維度]**&#x200B;欄位會根據選取的結構描述自動填入。
 
    行動目標對應一律會使用專屬的儲存空間結構，並將排除記錄檔分開儲存。 以下&#x200B;**[!UICONTROL 儲存體]**&#x200B;區段中說明的&#x200B;**[!UICONTROL 排除專案]**&#x200B;選項不適用於行動目標對應。
 
@@ -84,9 +90,9 @@ ht-degree: 10%
    >
    >結構描述尾碼不能包含空格。
 
-1. 選取目標母體。 您可以：
+1. Select目標母體。 您可以：
 
-   * **[!UICONTROL 直接使用目標維度]**：從可用維度清單中直接選取要定位的維度。
+   * **[!UICONTROL 直接使用目標維度]**：從可用維度清單直接Select要定位的維度。
    * **[!UICONTROL 使用連結的資料]**：從目標維度（例如訂閱）開始，然後切換到您要鎖定的目標維度（例如收件者）。
 
    ![顯示母體選項的目標對應屬性畫面](assets/target-mappings-properties.png)
@@ -131,7 +137,7 @@ ht-degree: 10%
 
     * **[!UICONTROL 將排除專案和訊息儲存在相同資料表中]**
     * **[!UICONTROL 僅儲存郵件]**：不儲存排除專案。
-    * **[!UICONTROL 將排除專案和訊息儲存在不同的資料表]**：選取要用來在&#x200B;**[!UICONTROL 拒絕結構描述]**&#x200B;欄位中儲存排除記錄的結構描述。
+    * **[!UICONTROL 將排除專案和訊息儲存在不同的資料表]**： Select結構描述，用來在&#x200B;**[!UICONTROL 拒絕結構描述]**&#x200B;欄位中儲存排除記錄檔。
 
   * **[!UICONTROL 追蹤記錄]**：選擇儲存追蹤記錄和預設流量來源的位置。
   * **[!UICONTROL 其他欄位]**：指定要儲存在傳送記錄檔中的其他欄位清單。 這些欄位可永久儲存目標個別成員（例如`recipient/@firstName`）的資訊，或儲存工作流程期間計算的其他資料（例如`[targetData/@offeCode]`）。

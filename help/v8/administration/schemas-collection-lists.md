@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 3%
+source-wordcount: '220'
+ht-degree: 2%
 ---
 # 新增集合清單 {#collection-lists}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將集合連結新增至收件者結構描述畫面定義，並選取相關的自訂清單，例如購買，以便相關資料顯示在設定檔畫面的專用索引標籤中。
+
+>[!ENDSHADEBOX]
 
 **自訂清單清單**&#x200B;區段可讓您定義集合連結，例如購買。 然後，相關資料會透過專用索引標籤顯示在設定檔畫面中。
 
@@ -28,13 +34,13 @@ ht-degree: 3%
 
 1. 瀏覽至&#x200B;**[!UICONTROL 結構描述]**&#x200B;功能表，並使用篩選器找到可編輯的結構描述。
 
-1. 選取清單中的結構描述名稱以開啟它，然後按一下結構描述詳細資料檢視中的&#x200B;**[!UICONTROL 熒幕版本]**&#x200B;按鈕以存取熒幕定義。
+1. Select清單中的結構描述名稱以開啟它，然後按一下結構描述詳細資料檢視中的&#x200B;**[!UICONTROL 畫面版本]**&#x200B;按鈕以存取畫面定義。
 
-1. 按一下省略符號圖示，然後選擇&#x200B;**[!UICONTROL 選取自訂清單]**。
+1. 按一下省略符號圖示，然後選擇&#x200B;**[!UICONTROL Select自訂清單]**。
 
    ![集合清單建立](assets/schemas-collection1.png)
 
-1. 選取其中一個可用的自訂清單，例如購買專案，然後按一下[確認]。**&#x200B;**
+1. Select其中一個可用的自訂清單（例如購買），然後按一下&#x200B;**[!UICONTROL 確認]**。
 
    ![集合清單建立](assets/schemas-collection2.png)
 

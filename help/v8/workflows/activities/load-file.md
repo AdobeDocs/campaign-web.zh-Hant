@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1281'
-ht-degree: 36%
+source-wordcount: '1319'
+ht-degree: 35%
 ---
 # 載入檔案 {#load-file}
 
@@ -37,6 +37,12 @@ ht-degree: 36%
 >id="acw_orchestration_loadfile_outboundtransition_reject"
 >title="拒絕管理拒絕的傳出轉變"
 >abstract="拒絕管理拒絕的傳出轉變"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何上傳範例來定義外部檔案匯入、選取目標檔案來源，以及指定如何處理載入錯誤以將外部資料帶入工作流程。
+
+>[!ENDSHADEBOX]
 
 **載入檔案**&#x200B;活動為&#x200B;**資料管理**&#x200B;活動。 使用此活動來處理儲存在外部檔案中的設定檔和資料。 設定檔和資料未新增至資料庫，但輸入檔案中的所有欄位都可用於[個人化](../../personalization/gs-personalization.md)，或更新設定檔或任何其他表格。
 
@@ -72,7 +78,7 @@ ht-degree: 36%
 
 1. 新增&#x200B;**載入檔案**&#x200B;活動至您的工作流程。
 
-1. 選取要用來定義預期檔案結構的範例檔案。 若要這麼做，請按一下&#x200B;**[!UICONTROL 範例檔案]**&#x200B;區段中的&#x200B;**選取檔案**&#x200B;按鈕，並選取要使用的本機檔案。
+1. Select用來定義預期檔案結構的範例檔案。 若要這麼做，請按一下&#x200B;**[!UICONTROL 範例檔案]**&#x200B;區段中的&#x200B;**Select檔案**&#x200B;按鈕，並選取要使用的本機檔案。
 
    >[!NOTE]
    >
@@ -132,7 +138,7 @@ ht-degree: 36%
 
 1. 在&#x200B;**[!UICONTROL 目標檔案]**&#x200B;區段中，指定擷取要在伺服器上載的檔案時要執行的動作。
 
-   * **[!UICONTROL 從本機電腦上傳檔案]**：選取要從您的電腦上傳的檔案。
+   * **[!UICONTROL 從本機電腦上傳檔案]**： Select要從您的電腦上傳的檔案。
 
    * **[!UICONTROL 已在轉變中指定]**：上傳從先前活動（例如&#x200B;**[!UICONTROL 傳輸檔案]**）即將到來的入站轉變中指定的檔案。
 

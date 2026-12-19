@@ -24,12 +24,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 18%
+source-wordcount: '655'
+ht-degree: 17%
 ---
 # 關於工作流程活動 {#workflow-activities}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何針對對象作業選擇目標定位活動、針對操控母體資料的資料管理活動，以及針對傳訊選擇管道和流程控制活動，以便您針對每個工作流程選擇正確的建置區塊。
+
+>[!ENDSHADEBOX]
 
 工作流程活動可歸類為三個類別。 可用的活動可能會依據內容而有所不同。
 

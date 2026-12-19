@@ -14,9 +14,9 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1002'
+source-wordcount: '1039'
 ht-degree: 21%
 ---
 # 存取和管理您的行銷活動 {#manage-campaigns}
@@ -25,6 +25,12 @@ ht-degree: 21%
 >id="acw_campaign_schedule"
 >title="行銷活動排程"
 >abstract="設定或修改您的行銷活動排程。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何瀏覽及篩選行銷活動詳細目錄、使用行銷活動控制面板，以及透過範本刪除、複製或重複使用行銷活動，讓行銷活動保持井然有序，並更快設定新行銷活動。
+
+>[!ENDSHADEBOX]
 
 若要存取和管理您的行銷活動，請按一下左側導覽的&#x200B;**[!UICONTROL 行銷活動]**&#x200B;功能表。 有兩個索引標籤可供使用：
 
@@ -126,7 +132,7 @@ ht-degree: 21%
 若要建立行銷活動範本，請遵循下列步驟：
 
 1. 按一下&#x200B;**[!UICONTROL 行銷活動]**&#x200B;功能表，瀏覽至&#x200B;**範本**&#x200B;標籤，然後按一下&#x200B;**[!UICONTROL 建立範本]**&#x200B;按鈕。
-1. 選取要使用的&#x200B;**範本**。 這可讓您以先前建立的範本為基礎建立新範本。
+1. Select要使用的&#x200B;**範本**。 這可讓您以先前建立的範本為基礎建立新範本。
 1. 提供範本的標籤。
 1. 如有需要，請變更下列&#x200B;**其他選項**：內部名稱、資料夾、工作負責人、說明和性質。
 1. 定義行銷活動的&#x200B;**排程**。 在[本節](create-campaigns.md#campaign-schedule)中瞭解如何設定行銷活動排程。

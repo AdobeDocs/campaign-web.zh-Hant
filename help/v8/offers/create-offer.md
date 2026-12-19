@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1057'
+source-wordcount: '1094'
 ht-degree: 3%
 ---
 # 建立及發佈產品建議 {#create-offer}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取優惠方案目錄、建立具備資格和內容的優惠方案、預覽、核准和部署優惠方案，以及將其用於傳遞，以便您可以向收件者呈現相關主張。
+
+>[!ENDSHADEBOX]
 
 **優惠方案**&#x200B;是個別主張，有其自己的適用期間、目標篩選器、權重和內容。 優惠方案會透過&#x200B;**類別**&#x200B;在優惠方案目錄中組織，並透過&#x200B;**優惠方案空間**&#x200B;呈現給收件者。
 
@@ -41,7 +47,7 @@ ht-degree: 3%
 
 1. 在選件清單中，按一下&#x200B;**[!UICONTROL 建立選件]**。
 
-1. 選取&#x200B;**[!UICONTROL 範本]**&#x200B;以從中建立優惠（例如，空白優惠或匿名優惠範本）。
+1. Select要從其中建立優惠方案的&#x200B;**[!UICONTROL 範本]** （例如，空白優惠方案或匿名優惠方案範本）。
 
    ![顯示優惠方案建立的熒幕擷圖。](assets/offers-offer-1.png){zoomable="yes"}
 
@@ -97,7 +103,7 @@ ht-degree: 3%
 
    ![顯示優惠預覽的熒幕擷圖。](assets/offers-offer-3.png){zoomable="yes"}
 
-1. 選取目標設定檔，並選取預覽應針對的優惠方案空間（若相關）。
+1. Select目標設定檔，以及（若相關）預覽應針對的優惠方案空間。
 
    在優惠方案空間上定義的演算函式會套用至優惠方案內容，且產生的表示會隨即顯示。
 

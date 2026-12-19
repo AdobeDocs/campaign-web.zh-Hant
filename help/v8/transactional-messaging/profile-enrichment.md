@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '470'
+source-wordcount: '506'
 ht-degree: 11%
 ---
 # 使用輪廓資料來擴充交易型訊息{#profile-enrichment}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立交易式訊息、定義事件型別、設定擴充設定及定義內容，以便在驗證和傳送之前使用Adobe Campaign資料庫資料個人化訊息。
+
+>[!ENDSHADEBOX]
 
 此功能可讓您將Adobe Campaign資料庫欄位連結至訊息內容，以個人化異動訊息。 您可以選取目標對應、擴充欄和調和索引鍵，以確保準確且即時的個人化，同時維持績效臨界值。
 
@@ -50,7 +56,7 @@ ht-degree: 11%
 
 然後，您需要將事件定義為以設定檔為基礎，以定位Adobe Campaign資料庫中包含的資料。
 
-1. 在&#x200B;**事件型別**&#x200B;區段中，選取&#x200B;**選取事件型別**，然後選擇您要使用現有的事件型別或是建立您自己的事件型別。
+1. 在&#x200B;**事件型別**&#x200B;區段中，選取&#x200B;**Select事件型別**，然後選擇您要使用現有的事件型別或是建立您自己的事件型別。
 
    >[!NOTE]
    >

@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 29%
+source-wordcount: '431'
+ht-degree: 26%
 ---
 # 使用動態 JavaScript 頁面 {#dynamic-javascript-pages}
 
@@ -30,6 +30,12 @@ ht-degree: 29%
 >id="acw_dynamic_javascript_pages_create"
 >title="建立動態 JavaScript 頁面"
 >abstract="定義動態 JavaScript 頁面的命名空間、名稱和標籤，然後使用 JavaScript 程式碼編寫其內容。 命名空間和名稱在建立完成後即無法修改。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用動態JavaScript頁面來產生伺服器端內容、管理清單中的現有頁面，以及建立具有其身分和JavaScript內容的頁面，讓您能夠建置自訂API或匯出。
+
+>[!ENDSHADEBOX]
 
 ## 關於動態JavaScript頁面 {#about}
 

@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '593'
+source-wordcount: '629'
 ht-degree: 12%
 ---
 # 自動化傳遞 {#automated-delivery}
@@ -21,6 +21,12 @@ ht-degree: 12%
 >id="acw_orchestration_automated-delivery"
 >title="自動化傳遞活動"
 >abstract="**自動化傳遞&#x200B;**&#x200B;活動用於自動化：在您的工作流程中建立或重新使用傳遞，然後選擇要執行的動作 (準備、準備並開始、傳送校樣等)。 您可以選取在工作流程外部建立的現有明確傳遞，或在每次活動執行時從範本建立新的傳遞。"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何為自動傳遞活動選擇傳遞來源、選取要執行的動作，以及設定外站轉變，並使用選擇性指令碼來調整活動以符合您自己的邏輯。
+
+>[!ENDSHADEBOX]
 
 **自動傳遞**&#x200B;活動可讓您直接在您的工作流程中建立、設定及執行傳遞動作。 當您想要依排程執行預先定義的交貨，或作為自動化流程的一部份，或當您想要在每次活動執行時從樣版產生新交貨時，使用此選項。
 

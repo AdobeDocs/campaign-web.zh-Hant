@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 54%
+source-wordcount: '233'
+ht-degree: 45%
 ---
 # 結束 {#end}
 
@@ -30,6 +30,12 @@ ht-degree: 54%
 >id="acw_orchestration_signal"
 >title="外部訊號"
 >abstract="結束活動參數中外部訊號區段的預留位置。 僅適用於協調的行銷活動。 請勿刪除"
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用選擇性的「結束」活動來標籤工作流程的結束，並使用集合來聯結選取的先前活動作為入站轉變，讓您的畫布清楚顯示程式結束的位置。
+
+>[!ENDSHADEBOX]
 
 **End**&#x200B;活動是&#x200B;**流量控制**&#x200B;活動。 它可讓您以圖形方式標籤工作流程的結尾。 此活動為選用。
 

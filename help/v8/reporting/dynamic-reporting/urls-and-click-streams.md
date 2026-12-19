@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '119'
-ht-degree: 6%
+source-wordcount: '158'
+ht-degree: 5%
 ---
 # URL 和點擊流量{#urls-and-click-streams}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在傳遞、行銷活動或方案間尋找經常點按的URL，並使用「最常造訪的連結」表格來比較點按總次數與點按內容的收件者，以便您檢視哪些連結表現最好。
+
+>[!ENDSHADEBOX]
 
 **URL和點按資料流**&#x200B;會顯示傳遞期間最多點按的URL，或若是連結至行銷活動或方案的多個傳遞。
 
